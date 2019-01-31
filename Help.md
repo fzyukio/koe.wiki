@@ -7,7 +7,7 @@ Acoustic communication is fundamental to the behaviour of many species. If we wa
 Often, acoustic communication is structured as a temporal sequence of distinct acoustic units (e.g. syllables), where information is encoded in the types of units and sometimes their temporal arrangement (syntax). In such cases, this is the flowchart for acoustic analysis:
 
  
-[[bioacoustic-process-pp]]
+![Bioacoustics process](https://i.ibb.co/YXmS36F/bioacoustic-process-pp.png)
 
 Classification is a key step, because once you have a dataset of labelled units, you can analyse repertoire size and sequence structure and compare between individuals, sexes, sites, and seasons.
 Manual classification by human eye and ear remains the primary and most reliable method for most species, but is hindered by a lack of tools, especially for large and diverse datasets.
@@ -15,7 +15,7 @@ That’s where Koe comes in. By facilitating large-scale, high-resolution classi
 Overview of Koe workflow
 We designed the Koe  workflow to be intuitive and flexible. Here is a suggested workflow:
  
-[[workflow]]
+![Koe workflow](https://i.ibb.co/b3fKmdy/workflow.png)
 
 Raw recordings are imported and divided into “songs” (vocalisation bouts), which are in turn segmented into their constituent acoustic units. 
 You can extract a wide array of acoustic features from units. These features are used to calculate unit similarity and expedite classification in two ways: through interactive ordination, and similarity indices.
@@ -30,7 +30,7 @@ Data in any program view can be exported as csv.
 
 In Koe, on the left of the screen is a sidebar with program controls. At the top of the sidebar are User account controls for logging out / switching user; beneath that are controls specific to the active view. And beneath that is the workflow navigation pane with buttons to access different program views, labelled according to their function. 
  
-[[Side Bar]]
+![Sidebar](https://i.ibb.co/zPyLHm3/Side-Bar.png)
 
 
 
@@ -39,17 +39,17 @@ In Koe, on the left of the screen is a sidebar with program controls. At the top
 Go to koe.io.ac.nz, click on sign up to register an account. Use invitation code FRIEND-OF-KOE.
 
 
-  
-[[SignUpClicker]]
+![](https://i.ibb.co/LJrxG0Q/Sign-Up-Clicker.png)
  
+![](https://i.ibb.co/djYwTSj/Sign-Up-Code.png)
 
-[[SignUpCode]]
 
 # Create a new database 
 Under Manage your database, click New database to create a new database.
  
 
-[[Manage Database]]
+![](https://i.ibb.co/0fSKJj6/Manage-Database.png)
+
 # Add collaborators to a database
 You can add collaborators at any stage. Under Manage your database (1), choose a database (2), click Add collaborator (3) and type the Koe username or Koe account email address of your intended collaborator. Once added, you can set their permission level by double-clicking the Permission cell next to their username (4). From lowest to highest permission level: View, Annotate, Import data, Copy files, Add files, Modify segmentation, Delete files, Assign user. Each subsequent permission level extends the permissions of the previous level as per the table below:
 
@@ -65,14 +65,12 @@ Assign user	User can assign additional users, delete files, modify segmentation,
 
  
 
-[[ManageDatabaseAddCollaborators]]
+![](https://i.ibb.co/drg4pMf/Manage-Database-Add-Collaborators.png)
 
 # Upload songs
 If you have already-divided song files on your computer, you can upload these directly. On the navigation pane, click Upload songs and select up to 100 WAV files at once to upload. 
 
- 
-
-[[UploadSongs]]
+ ![](https://i.ibb.co/t8hLv6c/Upload-Songs.png)
 
 
 For raw recordings that need to be divided into songs, see next step.
@@ -80,98 +78,97 @@ For raw recordings that need to be divided into songs, see next step.
 # Upload raw recordings and divide into songs
 On the navigation pane, click Upload & split raw recording to upload a raw recording and divide it into song selections. 
  
-[[UploadRaw1]]
+![](https://i.ibb.co/m67XVZS/Upload-Raw1.png)
 
 After selecting a file to upload, an Upload raw recording dialogue appears with Track name and Record date fields. The track name is automatically filled in based on the wav file name. For example, Raw_Recording_001.wav will by default appear as Raw_Recording_001. You can modify the track name if you wish by clicking in this field (4).
 By default, the record date is set as the date of recording upload to Koe. Click the field to modify the date (5). Then click Submit track info (6).
 
 
- 
-
-[[UploadRawRecordingDateScreen]]
+ ![](https://i.ibb.co/sW1HrHS/Upload-Raw-Recording-Date-Screen.png)
 
 
 For recordings with more than one channel, select the desired channel (7). Play the recording with the playback controls (8), looking for songs to segment. To play from the beginning, click Play button. You can also play from a specific timepoint by clicking that point (9), then clicking Play. Adjust spectrogram zoom (10), colour map (11), playback speed (12) and spectrogram contrast (13) with the controls below the spectrogram. 
 
  
-[[SplitRawVer2]]
+![](https://i.ibb.co/TbM0kvF/Split-Raw-Ver2.png)
 
 To create a song selection simply drag over the spectrogram to create a selection box (14). 
 
- 
-[[Click and Drag song sel]]
+ ![](https://i.ibb.co/zZv1WcG/Click-and-Drag-song-sel.png)
 Click the selection box to play it. Adjust the selection box endpoints by holding Shift and dragging the box handles that appear. 
 For each selection you make, a row appears in the table beneath. Fill in annotation columns as desired (15) by double-clicking.  
  
-[[NamingSchemeAndAnnot]]
+![](https://i.ibb.co/tbsN2zP/Naming-Scheme-And-Annot.png)
 
 You can set an automatic naming scheme (16) for segmented songs. Click the Naming pattern box to create a naming scheme with any combination of the following components: Track name, Year, Month, Day, Order. You can also add custom components to the scheme, such as text strings, if you wish. Click Rename all to apply the naming scheme to all existing song selections.
 Once you’ve finished making song selections, click Save to upload the songs to the database. The raw recording will not be saved, only songs – so make sure you finish partitioning all songs in one go.
 Segment songs into units
 On the navigation pane, click View all songs. You will see your list of songs; click on a song filename to open the song. 
  
-[[Click a filename]]
+![](https://i.ibb.co/fvvjKJ5/Click-a-filename.png)
 
 Much like the previous program view, you can play the song and adjust spectrogram appearance and playback speed. Drag over units on the spectrogram to segment. Mouse over a selection box to highlight that unit’s row in the table. Click a selection box for playback. Fill in annotation columns as desired. Then click Save segmentation to save to the database.
 You can return to this view to alter segmentation at any time.
 
  
-[[Segmentation view]]
-
+![](https://i.ibb.co/X7S5V6G/Segmentation-view.png)
 
 # Extract unit features
 You can extract a wide array of acoustic features from units. These features are used to calculate unit similarity, which is used for constructing ordination and calculating similarity indices. You can also export extracted features as a data matrix (csv). 
 Under Extract features and compare > Extract unit features, select the desired set of features and aggregation methods, type a name for the data matrix (e.g. “All features”) then click Submit. 
 
- 
-
-[[ChoosingFeatureSet3]]
+ ![](https://i.ibb.co/TczFB5s/Choosing-Feature-Set3.png)
 
 The Koe server will process your request and send a notification email when your extraction job finishes. (Typically this will take only a minute or two). You can see what sets of features you have previously extracted under the Existing data matrices dropdown in this view.
 Here are the features offered, with descriptions of each (coming soon): 
 
-spectral flatness	
-spectral bandwidth	
-spectral centroid	
-spectral contrast	
-tonnetz	
-spectral rolloff	
-chroma stft	
-chroma cqt	
-chroma cens	
-mfcc	
-zero crossing rate	
-total energy	
-aggregate entropy	
-average entropy	
-average power	
-max power	
-max frequency	
-frequency modulation	
-amplitude modulation	
-goodness of pitch	
-amplitude	
-normalise	
-entropy	
-mean frequency	
-spectral continuity	
-duration	
-frame entropy	
-average frame power	
-max frame power	
-dominant frequency	
+Feature | Description
+--- | ---
+spectral flatness|
+spectral bandwidth|
+spectral centroid|
+spectral contrast|
+tonnetz|
+spectral rolloff|
+chroma stft|
+chroma cqt|
+chroma cens|
+mfcc|
+zero crossing rate|
+total energy|
+aggregate entropy|
+average entropy|
+average power|
+max power|
+max frequency|
+frequency modulation|
+amplitude modulation|
+goodness of pitch|
+amplitude|
+normalise|
+entropy|
+mean frequency|
+spectral continuity|
+duration|
+frame entropy|
+average frame power|
+max frame power|
+dominant frequency|	
 
 
 
 
 Most of these features are frame-based, with the result that units of different lengths are represented by unequal-length feature sequences. It is therefore necessary to aggregate these sequences to arrive at the same dimensional representation for each unit, so that units can be compared.
 Aggregation methods offered:
-Mean	
-Median	
-Standard Deviation	
-Divcon_3_mean	
-Divcon_5_mean	
-Divcon_7_mean	
+
+Aggregation method | Description
+--- | ---
+Mean|
+Median|
+Standard Deviation|
+Divcon_3_mean|
+Divcon_5_mean|
+Divcon_7_mean|	
 
 To export extracted feature matrices as .csv for external use, click ‘Export measurements’.
 Construct ordination

@@ -231,7 +231,7 @@ Click on **Classify & manage units > Unit table** to see all your units as an in
  
 ![](https://i.ibb.co/wWpzWN6/Unit-Table-1.png)
 
-Much like in Excel, you can click on a cell to select it, or move around the grid with the arrow keys. Page Up and Page Down will page through one screen-height at a time. To hear a syllable, simply click on its spectrogram, or press spacebar with spectrogram cell selected. There is a speed slider at the top of the sidebar for slowing down playback; this helps our human ears hear details not apparent at full speed. Single-click on a cell to select cell contents (e.g. to copy to the clipboard), or double-click on a cell to alter cell content, if it is editable (editable cells contain a pencil icon).
+Much like in *Excel*, you can click on a cell to select it, or move around the grid with the arrow keys. `Page Up` and `Page Down` will page through one screen-height at a time. To hear a syllable, simply click on its spectrogram, or press `spacebar` with spectrogram cell selected. There is a speed slider at the top of the sidebar for slowing down playback; this helps our human ears hear details not apparent at full speed. Single-click on a cell to select cell contents (e.g. to copy to the clipboard), or double-click on a cell to alter cell content, if it is editable (editable cells contain a pencil icon).
 
 Unit table columns (re-order columns simply by dragging their headers):
 
@@ -256,7 +256,7 @@ Date|The date of the raw recording
 Sort by a column by clicking on its header (e.g. **Duration**). To sort by multiple columns at once, `Shift+click` subsequent headers.
 
 ## Classifying
-Select multiple rows of the same type by clicking their checkboxes or pressing spacebar with the checkbox cell selected. When you have finished selecting rows, press Ctrl+Shift+L to bulk label all selected rows at the fine-scale level. Ctrl+Shift+F bulk labels at the broad-scale “Family” level, and Ctrl+Shift+S bulk labels at the intermediate “Subfamily” level. 
+Select multiple rows of the same type by clicking their checkboxes or pressing spacebar with the checkbox cell selected. When you have finished selecting rows, press `Ctrl+Shift+L` to bulk label all selected rows at the fine-scale level. `Ctrl+Shift+F` bulk labels at the broad-scale “Family” level, and `Ctrl+Shift+S` bulk labels at the intermediate “Subfamily” level. 
 
 Alternatively, click the menu button on the right-hand side of the **Label**, **Subfamily** or **Family** column header and select **Bulk set value**:
 

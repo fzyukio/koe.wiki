@@ -273,7 +273,7 @@ You can also classify an individual unit by double-clicking the label, subfamily
 # Exemplars
 Every new label class you create gets automatically added to the Exemplars view, which functions as a class catalogue to reference during classification. This view has one row per type, with up to 10 randomly-selected exemplars for each row. Go to Classify & manage units > Exemplars  to see your exemplars. Click on spectrograms to play the sound, and change playback speed with the speed slider, just as in other views. Click ‘Next 10 random exemplars’ to randomly select the next batch. 
  
-![](exemplars-3.png)
+![](https://i.ibb.co/gTPWXNQ/exemplars-3.png)
 
 You can have Koe open in as many tabs or windows as you want, so it’s easy to have exemplars in one tab and unit table in another, to help you label by comparison. If you make changes in one tab, refresh your other tabs to see the changes.
 

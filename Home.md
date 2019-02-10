@@ -3,6 +3,8 @@ _Koe_ (Japanese for 'voice') is web-based software for analysing animal vocalisa
 
 You can use it on any device at koe.io.ac.nz, which makes it ideal for collaboration, education, and citizen science. For a quick overview and demonstration of program features, see [this video](https://www.youtube.com/watch?v=0RaLAJim_PA).
 
+[![Koe overview video](https://img.youtube.com/vi/0RaLAJim_PA/0.jpg)](https://www.youtube.com/watch?v=0RaLAJim_PA)
+
 # Why use _Koe_?
 Acoustic communication is fundamental to the behaviour of many species. If we want to understand animal behaviour we need tools that allow us to objectively examine the details of vocalisations. What information are they sharing, and how is it encoded?
 

@@ -1,4 +1,35 @@
+Table of Contents
+=================
+<!--ts-->
+   * [What is <em>Koe</em>?](#what-is-koe)
+   * [Why use <em>Koe</em>?](#why-use-koe)
+   * [Overview of <em>Koe</em> workflow](#overview-of-koe-workflow)
+   * [Navigating <em>Koe</em>](#navigating-koe)
+   * [Create an account](#create-an-account)
+   * [Create a new database](#create-a-new-database)
+   * [Add collaborators to a database](#add-collaborators-to-a-database)
+   * [Upload songs](#upload-songs)
+   * [Upload raw recordings and divide into songs](#upload-raw-recordings-and-divide-into-songs)
+   * [Segment songs into units](#segment-songs-into-units)
+   * [Extract unit features](#extract-unit-features)
+   * [Construct ordination](#construct-ordination)
+   * [View interactive ordination and classify units](#view-interactive-ordination-and-classify-units)
+   * [Calculate similarity](#calculate-similarity)
+   * [View interactive unit table and classify units](#view-interactive-unit-table-and-classify-units)
+      * [Sorting by columns](#sorting-by-columns)
+      * [Classifying](#classifying)
+   * [Exemplars](#exemplars)
+   * [Filtering](#filtering)
+   * [View all songs](#view-all-songs)
+   * [Mine sequence structure](#mine-sequence-structure)
+   * [Visualise sequence structure as a network](#visualise-sequence-structure-as-a-network)
+   * [Exporting your data](#exporting-your-data)
+   * [Copy songs to another database](#copy-songs-to-another-database)
+   * [Make database subsets](#make-database-subsets)
+<!--te-->
 # What is _Koe_?
+[Back to TOC](#table-of-contents)
+
 _Koe_ (Japanese for 'voice') is web-based software for analysing animal vocalisations. It features tools for visualising, segmenting, measuring, classifying, filtering and exporting acoustic units, and analysing sequence structure (syntax). It is an end-to-end acoustic database solution suitable for any animal species with distinct acoustic units.
 
 You can use it on any device at koe.io.ac.nz, which makes it ideal for collaboration, education, and citizen science. For a quick overview and demonstration of program features, see [this video](https://www.youtube.com/watch?v=0RaLAJim_PA):
@@ -6,11 +37,12 @@ You can use it on any device at koe.io.ac.nz, which makes it ideal for collabora
 [![Koe overview video](https://img.youtube.com/vi/0RaLAJim_PA/0.jpg)](https://www.youtube.com/watch?v=0RaLAJim_PA)
 
 # Why use _Koe_?
+[Back to TOC](#table-of-contents)
+
 Acoustic communication is fundamental to the behaviour of many species. If we want to understand animal behaviour we need tools that allow us to objectively examine the details of vocalisations. What information are they sharing, and how is it encoded?
 
 Often, acoustic communication is structured as a temporal sequence of distinct acoustic units (e.g. syllables), where information is encoded in the types of units and sometimes their temporal arrangement (syntax). In such cases, this is the flowchart for acoustic analysis:
 
- 
 ![Bioacoustics process](https://i.ibb.co/YXmS36F/bioacoustic-process-pp.png)
 
 Classification is a key step, because once you have a dataset of labelled units, you can analyse repertoire size and sequence structure and compare between individuals, sexes, sites, and seasons.
@@ -20,6 +52,7 @@ Manual classification by human eye and ear remains the primary and most reliable
 That’s where _Koe_ comes in. By facilitating large-scale, high-resolution classification and analysis of acoustic units, _Koe_ opens up many possibilities for bioacoustics research.
 
 # Overview of _Koe_ workflow
+[Back to TOC](#table-of-contents)
 
 We designed the _Koe_  workflow to be intuitive and flexible. Here is a suggested workflow:
  
@@ -42,15 +75,15 @@ Once units have been classified, songs can be visualised as sequences of unit la
 Data in any program view can be exported as csv.
 
 # Navigating _Koe_
+[Back to TOC](#table-of-contents)
 
 In _Koe_, on the left of the screen is a sidebar with program controls. At the top of the sidebar are User account controls for logging out / switching user; beneath that are controls specific to the active view. And beneath that is the workflow navigation pane with buttons to access different program views, labelled according to their function. 
  
 ![Sidebar](https://i.ibb.co/gdV4Pjc/Side-Bar-SMALLER.png)
 
-
-
-
 # Create an account
+[Back to TOC](#table-of-contents)
+
 Go to koe.io.ac.nz, click on **sign up to register an account**. Use invitation code `FRIEND-OF-KOE`.
 
 
@@ -59,13 +92,17 @@ Go to koe.io.ac.nz, click on **sign up to register an account**. Use invitation 
 ![](https://i.ibb.co/djYwTSj/Sign-Up-Code.png)
 
 
-# Create a new database 
+# Create a new database
+[Back to TOC](#table-of-contents)
+
 Under Manage your database, click **New database** to create a new database.
  
 
 ![](https://i.ibb.co/0fSKJj6/Manage-Database.png)
 
 # Add collaborators to a database
+[Back to TOC](#table-of-contents)
+
 You can add collaborators at any stage. Under Manage your database (1), choose a database (2), click **Add collaborator** (3) and type the _Koe_ username or _Koe_ account email address of your intended collaborator. Once added, you can set their permission level by double-clicking the **Permission** cell next to their username (4). From lowest to highest permission level: View, Annotate, Import data, Copy files, Add files, Modify segmentation, Delete files, Assign user. Each subsequent permission level extends the permissions of the previous level as per the table below:
 
 Level|Permissions
@@ -85,6 +122,8 @@ Assign user|User can assign additional users, delete files, modify segmentation,
 ![](https://i.ibb.co/drg4pMf/Manage-Database-Add-Collaborators.png)
 
 # Upload songs
+[Back to TOC](#table-of-contents)
+
 If you have already-divided song files on your computer, you can upload these directly. On the navigation pane, click **Upload songs** and select up to 100 WAV files at once to upload. 
 
  ![](https://i.ibb.co/t8hLv6c/Upload-Songs.png)
@@ -93,6 +132,8 @@ If you have already-divided song files on your computer, you can upload these di
 For raw recordings that need to be divided into songs, see next step.
 
 # Upload raw recordings and divide into songs
+[Back to TOC](#table-of-contents)
+
 On the navigation pane, click **Upload & split raw recording** to upload a raw recording and divide it into song selections. 
  
 ![](https://i.ibb.co/m67XVZS/Upload-Raw1.png)
@@ -101,7 +142,6 @@ After selecting a file to upload, an **Upload raw recording** dialogue appears w
 
 
 ![](https://i.ibb.co/sW1HrHS/Upload-Raw-Recording-Date-Screen.png)
-
 
 For recordings with more than one channel, select the desired channel (7). Play the recording with the playback controls (8), looking for songs to segment. To play from the beginning, click **Play** button. You can also play from a specific timepoint by clicking that point (9), then clicking **Play**. Adjust spectrogram zoom (10), colour map (11), playback speed (12) and spectrogram contrast (13) with the controls below the spectrogram. 
 
@@ -122,6 +162,8 @@ You can set an automatic naming scheme (16) for segmented songs. Click the **Nam
 Once you’ve finished making song selections, click **Save** to upload the songs to the database. The raw recording will not be saved, only songs – so make sure you finish partitioning all songs in one go.
 
 # Segment songs into units
+[Back to TOC](#table-of-contents)
+
 On the navigation pane, click **View all songs**. You will see your list of songs; click on a song filename to open the song. 
  
 ![](https://i.ibb.co/fvvjKJ5/Click-a-filename.png)
@@ -133,6 +175,8 @@ You can return to this view to alter segmentation at any time.
 ![](https://i.ibb.co/X7S5V6G/Segmentation-view.png)
 
 # Extract unit features
+[Back to TOC](#table-of-contents)
+
 You can extract a wide array of acoustic features from units. These features are used to calculate unit similarity, which is used for constructing ordination and calculating similarity indices. You can also export extracted features as a data matrix (csv).
 
 Under **Extract features and compare > Extract unit features**, select the desired set of features and aggregation methods, type a name for the data matrix (e.g. “All features”) then click **Submit**. 
@@ -191,6 +235,7 @@ Divcon_7_mean|
 To export extracted feature matrices as `.csv` for external use, click **Export measurements**.
 
 # Construct ordination
+[Back to TOC](#table-of-contents)
 
 _Koe_ can produce interactive two- or three-dimensional ordination plots, based on the unit features extracted in the previous step. Notably, two-dimensional plots can be used to classify units directly on the plot, which greatly expedites the classification process (see next section). To construct an ordination, go to **Extract features and compare > Construct ordination** and choose a data matrix from the Existing data matrices dropdown list (1). 
 
@@ -200,6 +245,8 @@ Choose an ordination method (2): **PCA** (Principal Components Analysis), **ICA*
 Choose (3) the desired number of dimensions: two or three. Then click **Submit** (4). The _Koe_ server will process your request and send a notification email when your ordination construction job finishes. (Typically this will take only a few minutes). 
 
 # View interactive ordination and classify units
+[Back to TOC](#table-of-contents)
+
 Click **Classify & manage units > Ordination**. If you have constructed several ordinations, choose the one you want from the Current ordination dropdown list in the active view controls on the side bar.
 For 2D ordinations, a plot will be generated like the below. 
 
@@ -223,11 +270,15 @@ As you add more classes, they each acquire a distinctive point type. Toggle clas
 You can also view selections as an interactive unit table by clicking **View table**. More information on the unit table below.
 
 # Calculate similarity
+[Back to TOC](#table-of-contents)
+
 A second method for expediting classification is to use unit similarity indices. In the unit table (below) the similarity index is used to sort your units by spectral similarity, assisting rapid manual classification by grouping syllables in clusters that can be labelled in bulk.
 
 You have two input options for calculating a similarity index: one is to use an extracted feature set, and the other is to use the coordinates of a constructed ordination. Go to **Extract features and compare > Calculate similarity** and select an option from Existing data matrices (for the former option) or Existing ordinations (for the latter).  For optimal results we recommend using an existing t-SNE ordination as the input for the similarity index. Then click **Submit**. The _Koe_ server will process your request and send a notification email when your similarity calculation job finishes. (Typically this will take only a few minutes). 
 
 # View interactive unit table and classify units
+[Back to TOC](#table-of-contents)
+
 Click on **Classify & manage units > Unit table** to see all your units as an interactive unit table. 
 
  
@@ -255,9 +306,13 @@ Note|Write notes about a row
 Date|The date of the raw recording
 
 ## Sorting by columns
+[Back to TOC](#table-of-contents)
+
 Sort by a column by clicking on its header (e.g. **Duration**). To sort by multiple columns at once, `Shift+click` subsequent headers.
 
 ## Classifying
+[Back to TOC](#table-of-contents)
+
 Select multiple rows of the same type by clicking their checkboxes or pressing spacebar with the checkbox cell selected. When you have finished selecting rows, press `Ctrl+Shift+L` to bulk label all selected rows at the fine-scale level. `Ctrl+Shift+F` bulk labels at the broad-scale “Family” level, and `Ctrl+Shift+S` bulk labels at the intermediate “Subfamily” level. 
 
 Alternatively, click the menu button on the right-hand side of the **Label**, **Subfamily** or **Family** column header and select **Bulk set value**:
@@ -276,6 +331,8 @@ You can also classify an individual unit by double-clicking the label, subfamily
 ![](https://i.ibb.co/1LGTDdZ/Double-click-cell-to-name.png)
 
 # Exemplars
+[Back to TOC](#table-of-contents)
+
 Every new label class you create gets automatically added to the **Exemplars** view, which functions as a class catalogue to reference during classification. This view has one row per type, with up to 10 randomly-selected exemplars for each row. Go to **Classify & manage units > Exemplars** to see your exemplars. Click on spectrograms to play the sound, and change playback speed with the speed slider, just as in other views. Click **Next 10 random exemplars** to randomly select the next batch. 
  
 ![](https://i.ibb.co/gTPWXNQ/exemplars-3.png)
@@ -283,6 +340,8 @@ Every new label class you create gets automatically added to the **Exemplars** v
 You can have _Koe_ open in as many tabs or windows as you want, so it’s easy to have exemplars in one tab and unit table in another, to help you label by comparison. If you make changes in one tab, refresh your other tabs to see the changes.
 
 # Filtering
+[Back to TOC](#table-of-contents)
+
 The filter box at the top of each program view is a quick and powerful way to filter your data. It takes regular expressions (see https://www.computerhope.com/jargon/r/regex.htm for a crash course on using regex), but it can also be used simply with no technical expertise. Simply mouse over a column header, click the dropdown arrow that appears, and select **Filter**. 
 
 ![](https://i.ibb.co/mhG32KG/Using-the-filter.png)
@@ -313,6 +372,8 @@ will return rows with exactly ‘squeak’ (nothing before or after).
 is a handy way of finding rows with blank labels.
 
 # View all songs
+[Back to TOC](#table-of-contents)
+
 Click on **View all songs**. Here you can see all your songs, with one row per song. You will see the song sequence structure as a sequence of unit labels.
 
 To illustrate, the figure below shows a song (upper panel) and how it is represented in **View all songs** as a string of labels (lower panel). 
@@ -327,14 +388,13 @@ Click the play button at the start of a sequence to play the entire song. Use th
 will filter for all songs with a `trill` unit immediately followed by a `dragon` unit. This is useful for finding songs with a shared pattern and exploring syntax.
 
 # Mine sequence structure
+[Back to TOC](#table-of-contents)
 
 As one way of exploring rules that may govern song structure (i.e. syntax), _Koe_ uses the cSPADE (constrained Sequential Pattern Discovery using Equivalence classes) algorithm ([Zaki, 2001](https://link.springer.com/article/10.1023/A:1007652502315)) to discover commonly-occurring sequences in a set of songs.
 
 Following  [Zaki (2001)](https://link.springer.com/article/10.1023/A:1007652502315),  we  consider a sequence, [α] to be an ordered list of q acoustic units denoted as [(α1)(α2)...(αq)]. A sequence rule is written [A] ⇒ [B] (i.e. sequence A ‘implies’ sequence B, where [B] is a supersequence of [A]).   _Koe_’s implementation of cSPADE  considers only the next unit when considering potential patterns in the sequence (i.e. [B] is constrained to be one unit longer than [A]).
 
- 
 ![](https://i.ibb.co/6DHTNNv/c-SPADE-table.png)
-
 
 Credible rules have a large *confidence factor*, a large level of *support* and a value of *lift* greater than one (as defined below).
 
@@ -346,8 +406,6 @@ Credible rules have a large *confidence factor*, a large level of *support* and 
 
 To demonstrate cSPADE, consider the ten songs shown in the figure below to be a population of songs.  
 
- 
-
 ![](https://i.ibb.co/5xJ6y8C/Half-of-Song-View.png)
  
 The rule 
@@ -357,7 +415,7 @@ The rule
 has a *suppor*t of 0.4 since the supersequence occurs in four of the 10 songs. The rule has a *confidence* of 0.8, because in four of the five songs that contain `[(Stutter)(Waah(magpie))]` the transition to `(Pipe(B6))` occurs.  The proportion of songs with `(Pipe(B6))` is 0.6, so the *lift* of this rule is 1.33. That is, while 60% of the 10 songs contain `(Pipe(B6))`, 80% of those songs with `[(Stutter)(Waah(magpie))]` are directly followed by `(Pipe(B6))`.
 
 # Visualise sequence structure as a network
- 
+[Back to TOC](#table-of-contents)
 
 ![](https://i.ibb.co/W5m4whM/c-SPADE-and-Network.png)
 
@@ -381,16 +439,19 @@ Distance (10%-400%)| Determines how ‘spread out’ the nodes are
 Nodes can also be dragged around with the mouse to optimise network appearance.
 
 # Exporting your data
+[Back to TOC](#table-of-contents)
+
 You can export the data from each view as a CSV file by clicking **Export entire table (csv)** or **Export filtered subset (csv)** on the active controls pane.
 
 # Copy songs to another database
+[Back to TOC](#table-of-contents)
+
 First make sure you have created the database which you want to copy songs to. Then, under **View all songs**, select the songs you want to copy (1), and click **Copy to another database** (2). Type the name of the database to copy to (3) then click **Yes** (4)
 
- 
 ![](https://i.ibb.co/Lz1Ltz2/Copy-Songs-to-new-database.png)
 
-
-
 # Make database subsets
+[Back to TOC](#table-of-contents)
+
 You can make collections of units as convenient subsets for running through analyses. Under **Classify & manage units > Unit table**, select all the units you want to be in the collection, then click **Make a Collection from selected units** on the active controls pane. Type a name for the collection, then click **Set**. Note that a Collection is not separate from the parent database – any changes you make to the Collection will be reflected in the parent database. 
 If you want to create a subset that you can modify independently from the parent database, go to **View all songs** and copy songs to another database. Then you can edit freely without affecting the original database.

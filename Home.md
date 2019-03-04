@@ -468,3 +468,26 @@ First make sure you have created the database which you want to copy songs to. T
 
 You can make collections of units as convenient subsets for running through analyses. Under **Classify & manage units > Unit table**, select all the units you want to be in the collection, then click **Make a Collection from selected units** on the active controls pane. Type a name for the collection, then click **Set**. Note that a Collection is not separate from the parent database – any changes you make to the Collection will be reflected in the parent database. 
 If you want to create a subset that you can modify independently from the parent database, go to **View all songs** and copy songs to another database. Then you can edit freely without affecting the original database.
+
+# Tutorial -- step-by-step walkthrough of analyses in Fukuzawa et al. (2019) URL OF PAPER HERE
+
+Filter demo
+
+![](https://i.ibb.co/XJPx6h2/Case-Study-Filter-Before.png)
+
+![](https://i.ibb.co/6sWwQHp/Case-Study-Filter-After.png)
+https://ibb.co/F714cSx
+
+Making subsets
+
+![]()
+![]()
+![]()
+![]()
+
+Exporting subsets as csv from Exemplars view
+
+![](https://i.ibb.co/1vDwYBW/Export-Entire-Table-with-Clickerhand.png)
+
+![]()
+![]()

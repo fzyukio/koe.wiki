@@ -8,6 +8,7 @@ Table of Contents
    * [Create an account](#create-an-account)
    * [Create a new database](#create-a-new-database)
    * [Add collaborators to a database](#add-collaborators-to-a-database)
+   * [Set database restore points]
    * [Upload songs](#upload-songs)
    * [Upload raw recordings and divide into songs](#upload-raw-recordings-and-divide-into-songs)
    * [Segment songs into units](#segment-songs-into-units)
@@ -121,7 +122,7 @@ Assign user|User can assign additional users, delete files, modify segmentation,
 
 ![](https://i.ibb.co/drg4pMf/Manage-Database-Add-Collaborators.png)
 
-# Set restore points for label data
+# Set database restore points
 [Back to TOC](#table-of-contents)
 
 Changes are saved to the database as soon as they happen. If you want to be able to revert to a previous state you will want to save database restore points. 

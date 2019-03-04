@@ -8,7 +8,7 @@ Table of Contents
    * [Create an account](#create-an-account)
    * [Create a new database](#create-a-new-database)
    * [Add collaborators to a database](#add-collaborators-to-a-database)
-   * [Set database restore points]
+   * [Set database restore points](#set-database-restore-points)
    * [Upload songs](#upload-songs)
    * [Upload raw recordings and divide into songs](#upload-raw-recordings-and-divide-into-songs)
    * [Segment songs into units](#segment-songs-into-units)

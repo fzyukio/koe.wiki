@@ -129,7 +129,7 @@ Changes are saved to the database as soon as they happen. If you want to be able
 
 Under Manage your database, select the database you want to set a restore point for, then click **Quick save** or **Full save** to create a restore point. **Quick save** saves label data associated with each unit. **Full save** saves both label data and segmentation start/end points.
 
-Please note that restore points do not affect which songs are in the database or which units are segmented. For example, if you make a save and then delete five songs, reverting will not restore the songs to the database. Similarly, if you delete segmentation for units, reverting will not make them segmented again. What reverting _will_ do is restore the label data and (for a full save) the segmentation start/end points for *existing* units.
+Please note that restore points do not affect which songs are in the database or which units are segmented. For example, if you make a save and then delete songs, reverting will not restore the songs to the database. Similarly, if you add songs, reverting will not remove the added songs. In the same way, if you add/delete units, reverting will not remove/restore the segmentation. What reverting _will_ do is restore the label data and (for a full save) the segmentation start/end points for *currently existing* units.
 
 If you want to preserve all aspects of a database at a certain point, like a traditional 'Save As', then copy everything to a new database, as described in **Copy songs to another database** below.  
 

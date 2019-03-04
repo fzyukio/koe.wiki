@@ -474,7 +474,7 @@ If you want to create a subset that you can modify independently from the parent
 Filter demo
 
 ![](https://i.ibb.co/JKzvjgp/Case-Study-Filter-Before.png)
-
+![](https://i.ibb.co/1THhyz6/Down-Arrow.png)
 ![](https://i.ibb.co/RSTk3GC/Case-Study-Filter-After.png)
 https://ibb.co/F714cSx
 

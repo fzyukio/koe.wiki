@@ -500,7 +500,7 @@ Type `sex:M` in the filter box to filter for all units sung by males. Select the
 Then click **Make a Collection from selected units** on the active controls pane. Type a name for the collection (e.g. "Bellbirds_Males", then click **Set**.
 ![](https://i.ibb.co/QDPfky8/Case-Study-Diversity-MFSubset-3.png)
 ![](https://i.ibb.co/rwn7zBW/Grey-Down-Arrow.png)
-![](https://i.ibb.co/By6C63r/Case-Study-Diversity-MFSubset-4.png)
+![](https://i.ibb.co/X4sndkh/Case-Study-Diversity-MFSubset-4.png)
 
 **Deselect** the selected rows by clicking the checkbox header or typing `ctrl`+**`**.
 

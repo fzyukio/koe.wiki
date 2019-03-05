@@ -483,6 +483,17 @@ Data can be explored quickly using Koe's filter, which can combine different cri
 ##Making subsets
 
 ![](https://i.ibb.co/TKdPBfQ/Case-Study-Diversity1.png)
+![](https://i.ibb.co/rwn7zBW/Grey-Down-Arrow.png)
+
+
+![](https://i.ibb.co/jr8Yb1d/Case-Study-Diversity-MFSubset-1.png)
+![](https://i.ibb.co/fXhHLG4/Case-Study-Diversity-MFSubset-2.png)
+![](https://i.ibb.co/QDPfky8/Case-Study-Diversity-MFSubset-3.png)
+
+
+![](https://i.ibb.co/QDPfky8/Case-Study-Diversity-MFSubset-3.png)
+
+
 ![](https://i.ibb.co/Jt8g6qz/Case-Study-Diversity-All-Mal.png)
 ![](https://i.ibb.co/hBtGFYD/Case-Study-Diversity-All-Fem.png)
 

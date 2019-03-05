@@ -471,14 +471,20 @@ If you want to create a subset that you can modify independently from the parent
 
 # Tutorial -- step-by-step walkthrough of analyses in Fukuzawa et al. (2019) URL OF PAPER HERE
 
-Filter demo
+Data can be explored quickly using Koe's filter, which can combine different criteria specified by a regular expression. For example, `duration:<100; sex:F; label:Downsqueak` returns only units with duration shorter than 100ms, vocalised by female birds, and label containing *Downsqueak*. Below, we use the filter to compare male and female unit diversity across the whole metapopulation, then between males at two sites. 
+
+##Filter demo
 
 ![](https://i.ibb.co/JKzvjgp/Case-Study-Filter-Before.png)
 ![](https://i.ibb.co/rwn7zBW/Grey-Down-Arrow.png)
 ![](https://i.ibb.co/RSTk3GC/Case-Study-Filter-After.png)
 
 
-Making subsets
+##Making subsets
+
+![](https://i.ibb.co/TKdPBfQ/Case-Study-Diversity1.png)
+![](https://i.ibb.co/Jt8g6qz/Case-Study-Diversity-All-Mal.png)
+![](https://i.ibb.co/hBtGFYD/Case-Study-Diversity-All-Fem.png)
 
 ![]()
 ![]()

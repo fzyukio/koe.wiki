@@ -530,13 +530,3 @@ Let's export this *Exemplars* view data, too. Click **Export entire table (csv)*
 
 
 ![]()
-![]()
-![]()
-![]()
-
-Exporting subsets as csv from Exemplars view
-
-![](https://i.ibb.co/1vDwYBW/Export-Entire-Table-with-Clickerhand.png)
-
-![]()
-![]()

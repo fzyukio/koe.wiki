@@ -479,26 +479,28 @@ Data can be explored quickly using Koe's filter, which can combine different cri
 ![](https://i.ibb.co/rwn7zBW/Grey-Down-Arrow.png)
 ![](https://i.ibb.co/RSTk3GC/Case-Study-Filter-After.png)
 
-Below, we use the filter to compare male and female unit diversity across the whole metapopulation, then between males at two sites. 
+**Below, we use the filter to compare male and female unit diversity across the whole metapopulation, then between males at two sites.** 
 
-##What is the overall unit diversity for male and female bellbirds across all seven sites? 
+## What is the overall unit diversity for male and female bellbirds across all seven sites? 
 
-*Exemplars* view displays the catalogue and count of unit classes, revealing 754 fine-scale classes in all. 
+*Exemplars* view displays the catalogue of unit classes, with a count of classes top left.
+ 
 ![](https://i.ibb.co/TKdPBfQ/Case-Study-Diversity1.png)
+This reveals 754 fine-scale classes in all. 
 
-In Unit table view we made subset collections by sex. 
+**Now we want to see how many are sung by males, how many by females, and how many are shared between the sexes.**
 
+Under **Classify & manage units > Unit table**, make subset 'collections' by sex as follows: 
 
-
-
+Type `sex:M` in the filter box to filter for all units sung by males. Select the checkbox header to select all filtered rows.
 ![](https://i.ibb.co/jr8Yb1d/Case-Study-Diversity-MFSubset-1.png)
 ![](https://i.ibb.co/rwn7zBW/Grey-Down-Arrow.png)
 ![](https://i.ibb.co/fXhHLG4/Case-Study-Diversity-MFSubset-2.png)
-![](https://i.ibb.co/rwn7zBW/Grey-Down-Arrow.png)
+
+Then click **Make a Collection from selected units** on the active controls pane. Type a name for the collection (e.g. "Bellbirds_Males", then click **Set**.
 ![](https://i.ibb.co/QDPfky8/Case-Study-Diversity-MFSubset-3.png)
-
-
-
+![](https://i.ibb.co/rwn7zBW/Grey-Down-Arrow.png)
+![](https://i.ibb.co/4fjxcPC/Case-Study-Diversity-MFSubset-4.png)
 
 ![](https://i.ibb.co/Jt8g6qz/Case-Study-Diversity-All-Mal.png)
 ![](https://i.ibb.co/hBtGFYD/Case-Study-Diversity-All-Fem.png)

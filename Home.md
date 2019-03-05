@@ -485,7 +485,7 @@ Data can be explored quickly using Koe's filter, which can combine different cri
 
 *Exemplars* view displays the catalogue of unit classes, with a count of classes top left.
  
-![](https://i.ibb.co/TKdPBfQ/Case-Study-Diversity1.png)
+![](https://i.ibb.co/4JD2zm1/Case-Study-Diversity1.png)
 This reveals 754 fine-scale classes in all. 
 
 **Now we want to see how many are sung by males, how many by females, and how many are shared between the sexes.**

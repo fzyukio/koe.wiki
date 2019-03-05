@@ -469,29 +469,35 @@ First make sure you have created the database which you want to copy songs to. T
 You can make collections of units as convenient subsets for running through analyses. Under **Classify & manage units > Unit table**, select all the units you want to be in the collection, then click **Make a Collection from selected units** on the active controls pane. Type a name for the collection, then click **Set**. Note that a Collection is not separate from the parent database – any changes you make to the Collection will be reflected in the parent database. 
 If you want to create a subset that you can modify independently from the parent database, go to **View all songs** and copy songs to another database. Then you can edit freely without affecting the original database.
 
-# Tutorial -- step-by-step walkthrough of analyses in Fukuzawa et al. (2019) URL OF PAPER HERE
+# Tutorial of analyses
 
-Data can be explored quickly using Koe's filter, which can combine different criteria specified by a regular expression. For example, `duration:<100; sex:F; label:Downsqueak` returns only units with duration shorter than 100ms, vocalised by female birds, and label containing *Downsqueak*. Below, we use the filter to compare male and female unit diversity across the whole metapopulation, then between males at two sites. 
+Here we give a detailed walk-through tutorial of the analyses performed in Fukuzawa et al. (2019) [URL OF PAPER HERE]. To follow along in Koe with the same dataset, go to Koe (https://koe.io.ac.nz), sign in (if you aren't already), select **Bellbirds_Case_Study** dataset from the **Current database** dropdown on the navigation pane.
 
-##Filter demo
+Data can be explored quickly using Koe's filter, which can combine different criteria specified by a regular expression. For example, `duration:<100; sex:F; label:Downsqueak` returns only units with duration shorter than 100ms, vocalised by female birds, and label containing *Downsqueak*. 
 
 ![](https://i.ibb.co/JKzvjgp/Case-Study-Filter-Before.png)
 ![](https://i.ibb.co/rwn7zBW/Grey-Down-Arrow.png)
 ![](https://i.ibb.co/RSTk3GC/Case-Study-Filter-After.png)
 
+Below, we use the filter to compare male and female unit diversity across the whole metapopulation, then between males at two sites. 
 
-##Making subsets
+##What is the overall unit diversity for male and female bellbirds across all seven sites? 
 
+*Exemplars* view displays the catalogue and count of unit classes, revealing 754 fine-scale classes in all. 
 ![](https://i.ibb.co/TKdPBfQ/Case-Study-Diversity1.png)
-![](https://i.ibb.co/rwn7zBW/Grey-Down-Arrow.png)
+
+In Unit table view we made subset collections by sex. 
+
+
 
 
 ![](https://i.ibb.co/jr8Yb1d/Case-Study-Diversity-MFSubset-1.png)
+![](https://i.ibb.co/rwn7zBW/Grey-Down-Arrow.png)
 ![](https://i.ibb.co/fXhHLG4/Case-Study-Diversity-MFSubset-2.png)
+![](https://i.ibb.co/rwn7zBW/Grey-Down-Arrow.png)
 ![](https://i.ibb.co/QDPfky8/Case-Study-Diversity-MFSubset-3.png)
 
 
-![](https://i.ibb.co/QDPfky8/Case-Study-Diversity-MFSubset-3.png)
 
 
 ![](https://i.ibb.co/Jt8g6qz/Case-Study-Diversity-All-Mal.png)

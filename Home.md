@@ -502,10 +502,16 @@ Then click **Make a Collection from selected units** on the active controls pane
 ![](https://i.ibb.co/rwn7zBW/Grey-Down-Arrow.png)
 ![](https://i.ibb.co/By6C63r/Case-Study-Diversity-MFSubset-4.png)
 
-**Deselect** the selected rows by clicking the checkbox header or typing `ctrl+```` o exactly the sam
+**Deselect** the selected rows by clicking the checkbox header or typing `ctrl`+**`**.
 
-Go back to *Exemplars* view
+Now let's make a subset for units sung by **females** in exactly the same way: type `sex:F` in the filter, select all filtered units, click **Make a Collection from selected units**, then type a name for the collection (e.g. "Bellbirds_Females"). 
+
+Go back to *Exemplars* view. Click on **Current database** in the active controls pane and select the male subset:
 ![](https://i.ibb.co/Jt8g6qz/Case-Study-Diversity-All-Mal.png)
+
+
+
+Now do the same for the female subset:
 ![](https://i.ibb.co/hBtGFYD/Case-Study-Diversity-All-Fem.png)
 
 ![]()
@@ -519,10 +525,3 @@ Exporting subsets as csv from Exemplars view
 
 ![]()
 ![]()
-
-&ast
-&ast
-&ast
-&ast
-&ast
-&ast

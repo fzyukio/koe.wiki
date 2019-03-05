@@ -506,13 +506,28 @@ Then click **Make a Collection from selected units** on the active controls pane
 
 Now let's make a subset for units sung by **females** in exactly the same way: type `sex:F` in the filter, select all filtered units, click **Make a Collection from selected units**, then type a name for the collection (e.g. "Bellbirds_Females"). 
 
-Go back to *Exemplars* view. Click on **Current database** in the active controls pane and select the male subset:
-![](https://i.ibb.co/Jt8g6qz/Case-Study-Diversity-All-Mal.png)
+Go back to *Exemplars* view. Click on **Current database** in the active controls pane and select the male subset Collection you made:
+![](https://i.ibb.co/nQLTxNS/Case-Study-Diversity-All-Mal.png)
+
+The class count at the top left shows there are 517 fine-scale classes for males.
+
+Let's export the *Exemplars* view data as a `.csv` file. Click **Export entire table (csv)** on the active controls pane.
+
+![](https://i.ibb.co/1vDwYBW/Export-Entire-Table-with-Clickerhand.png)
+
+
+Now repeat the process for the female subset:
+![](https://i.ibb.co/71kmqch/Case-Study-Diversity-All-Fem.png)
+
+The class count shows there are 415 fine-scale classes for females.
+
+Let's export this *Exemplars* view data, too. Click **Export entire table (csv)** on the active controls pane.
+
+![](https://i.ibb.co/1vDwYBW/Export-Entire-Table-with-Clickerhand.png).
 
 
 
-Now do the same for the female subset:
-![](https://i.ibb.co/hBtGFYD/Case-Study-Diversity-All-Fem.png)
+
 
 ![]()
 ![]()

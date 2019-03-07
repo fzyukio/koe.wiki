@@ -557,9 +557,9 @@ Call it something that makes sense to you:
 
 Open the LBI male collection in *Exemplars* view (*Classify & manage units* > *Exemplars*)
 
-![](https://i.ibb.co/dtNQL6K/Case-Study-Diversity-LBI-M.png)
+![](https://i.ibb.co/dGTk9LP/Case-Study-Diversity-LBI-M.png)
 
-This view reveals **141** male fine-scale unit classes on LBI.
+This view reveals **124** male fine-scale unit classes on LBI.
 
 Let's export the *Exemplars* view data as a `.csv` file. Click **Export entire table (csv)** on the active controls pane.
 ![](https://i.ibb.co/mNRnGfq/Export-Entire-Table-with-Clickerhand.png)
@@ -583,7 +583,7 @@ The two downloaded `.csv` files will be in the downloads bar at the bottom of yo
 ![](https://i.ibb.co/XFcD1PH/Downloaded-CSVs-Bottom.png)
 
 The files contain two columns: 1) the list of classes present in the collection, and 2) the counts of those classes.
-![](https://i.ibb.co/0jBx8vL/Two-Lists-Side-By-Side.png)
+![](https://i.ibb.co/1qP8gYB/Two-Lists-Side-By-Side.png)
 
 
 There are several ways to find the classes shared between the two lists. You could do it in _Excel_ with formulas. Here we will read the two lists into _R_ and use `intersect` to find the classes common to both lists.
@@ -619,45 +619,7 @@ Shared_classes <- intersect(LBI_Males_List, TAW_Males_List)```
 The output looks like this:
 
 ```
-> Shared_classes
 
- [1] "Alarmy(short+up)"  "Chump" 
-
- [3] "Click"  "Cough(clickhigh)" 
-
- [5] "Cough(short)"  "Down(slightcurve+click)" 
-
- [7] "Downsqueak(chumpbit)_Pipe(high)" "Flatsqueak(downhook)" 
-
- [9] "Ghh_Chump"  "Pipe(A#[6])" 
-
-[11] "Pipe(A#[6]+)"  "Pipe(A#[6]bent)" 
-
-[13] "Pipe(A[6])"  "Pipe(A[6]+)" 
-
-[15] "Pipe(B[6])"  "Pipe(B[6]+)" 
-
-[17] "Pipe(C[7])"  "Pipe(D#[6])" 
-
-[19] "Pipe(D#[6]+)"  "Pipe(D[6])" 
-
-[21] "Pipe(D[6]+)"  "Pipe(D[6]bent)" 
-
-[23] "Pipe(D[7])"  "Pipe(E[6])" 
-
-[25] "Pipe(F#[6])"  "Pipe(F#[6]+)" 
-
-[27] "Pipe(F#[7]+)"  "Pipe(G#[6]+)" 
-
-[29] "Pipe(G[6])"  "Pipe(G[6]+)" 
-
-[31] "Pipe_Upslope_Pipe"  "Stutter" 
-
-[33] "Stutter_Stutter(LBITAW+nownow)"  "Stutter_Stutter_Stutter" 
-
-[35] "Tink"  "UNKNOWN" 
-
-[37] "Upsqueak(cleanglass)" 
 
 ```
 

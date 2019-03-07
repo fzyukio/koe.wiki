@@ -619,12 +619,30 @@ Shared_classes <- intersect(LBI_Males_List, TAW_Males_List)```
 The output looks like this:
 
 ```
-
+> Shared_classes
+ [1] "Chump"                           "Click"                          
+ [3] "Cough(clickhigh)"                "Cough(short)"                   
+ [5] "Down(slightcurve+click)"         "Downsqueak(chumpbit)_Pipe(high)"
+ [7] "Ghh_Chump"                       "Pipe(A#[6])"                    
+ [9] "Pipe(A#[6]+)"                    "Pipe(A#[6]bent)"                
+[11] "Pipe(A[6])"                      "Pipe(A[6]+)"                    
+[13] "Pipe(B[6])"                      "Pipe(B[6]+)"                    
+[15] "Pipe(C[7])"                      "Pipe(D#[6])"                    
+[17] "Pipe(D#[6]+)"                    "Pipe(D[6])"                     
+[19] "Pipe(D[6]+)"                     "Pipe(D[6]bent)"                 
+[21] "Pipe(D[7])"                      "Pipe(E[6])"                     
+[23] "Pipe(F#[6])"                     "Pipe(F#[6]+)"                   
+[25] "Pipe(F#[7]+)"                    "Pipe(G#[6]+)"                   
+[27] "Pipe(G[6])"                      "Pipe(G[6]+)"                    
+[29] "Pipe_Upslope_Pipe"               "Stutter"                        
+[31] "Stutter_Stutter(LBITAW+nownow)"  "Stutter_Stutter_Stutter"        
+[33] "Tink"                            "UNKNOWN"                        
+[35] "Upsqueak(cleanglass)"       
 
 ```
 
-There are 37 Tawharanui male unit classes shared with Hauturu (36% of the male Tawharanui population repertoire; 37/104 = 36%).
+There are 35 Tawharanui male unit classes shared with Hauturu (34% of the male Tawharanui population repertoire; 35/104 = 34%).
 
-In other words, since colonization 64% of the unit classes sung by males at Tawharanui appear to have been innovated.
+In other words, since colonization 66% of the unit classes sung by males at Tawharanui appear to have been innovated.
 
 

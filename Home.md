@@ -526,11 +526,10 @@ Let's export this *Exemplars* view data, too. Click **Export entire table (csv)*
 ![](https://i.ibb.co/1vDwYBW/Export-Entire-Table-with-Clickerhand.png).
 
 ```
-of code 
+LBI_Males <- read.csv("C:/Downloads/koe-exemplars-2019-03-07_15-26-57.csv",header=TRUE)
 
-does it work or not
+TAW_Males <- read.csv("C:/Downloads/koe-exemplars-2019-03-07_15-27-07.csv",header=TRUE)```
 
-```
 
 `\``
 

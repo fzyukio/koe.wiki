@@ -582,6 +582,9 @@ The two downloaded `.csv` files will be in the downloads bar at the bottom of yo
 
 ![](https://i.ibb.co/XFcD1PH/Downloaded-CSVs-Bottom.png)
 
+The files contain two columns: 1) the list of classes present in the collection, and 2) the counts of those classes.
+![](https://i.ibb.co/0jBx8vL/Two-Lists-Side-By-Side.png)
+
 
 There are several ways to find the classes shared between the two lists. You could do it in _Excel_ with formulas. Here we will read the two lists into _R_ and use `intersect` to find the classes common to both lists.
 

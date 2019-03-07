@@ -27,6 +27,7 @@ Table of Contents
    * [Exporting your data](#exporting-your-data)
    * [Copy songs to another database](#copy-songs-to-another-database)
    * [Make database subsets](#make-database-subsets)
+   * [Analysis Tutorial: Case Study](
 <!--te-->
 # What is _Koe_?
 [Back to TOC](#table-of-contents)
@@ -470,7 +471,8 @@ You can make collections of units as convenient subsets for running through anal
 If you want to create a subset that you can modify independently from the parent database, go to **View all songs** and copy songs to another database. Then you can edit freely without affecting the original database.
 
 
-# Tutorial of analyses
+# Analysis Tutorial: Case Study
+[Back to TOC](#table-of-contents)
 
 Here we give a detailed walk-through tutorial of the analyses performed in Fukuzawa et al. (2019) [URL OF PAPER HERE]. To follow along in Koe with the same dataset, go to Koe (https://koe.io.ac.nz), sign in (if you aren't already), select **Bellbirds_Case_Study** dataset from the **Current database** dropdown on the navigation pane.
 

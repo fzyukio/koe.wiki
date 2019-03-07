@@ -27,7 +27,7 @@ Table of Contents
    * [Exporting your data](#exporting-your-data)
    * [Copy songs to another database](#copy-songs-to-another-database)
    * [Make database subsets](#make-database-subsets)
-   * [Analysis Tutorial: Case Study](
+   * [Analysis Tutorial: Case Study](#analysis-tutorial-case-study)
 <!--te-->
 # What is _Koe_?
 [Back to TOC](#table-of-contents)

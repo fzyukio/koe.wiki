@@ -469,11 +469,12 @@ First make sure you have created the database which you want to copy songs to. T
 You can make collections of units as convenient subsets for running through analyses. Under **Classify & manage units > Unit table**, select all the units you want to be in the collection, then click **Make a Collection from selected units** on the active controls pane. Type a name for the collection, then click **Set**. Note that a Collection is not separate from the parent database – any changes you make to the Collection will be reflected in the parent database. 
 If you want to create a subset that you can modify independently from the parent database, go to **View all songs** and copy songs to another database. Then you can edit freely without affecting the original database.
 
+
 # Tutorial of analyses
 
 Here we give a detailed walk-through tutorial of the analyses performed in Fukuzawa et al. (2019) [URL OF PAPER HERE]. To follow along in Koe with the same dataset, go to Koe (https://koe.io.ac.nz), sign in (if you aren't already), select **Bellbirds_Case_Study** dataset from the **Current database** dropdown on the navigation pane.
 
-Data can be explored quickly using Koe's filter, which can combine different criteria specified by a regular expression. For example, `duration:<100; sex:F; label:Downsqueak` returns only units with duration shorter than 100ms, vocalised by female birds, and label containing *Downsqueak*. 
+Data can be explored quickly using Koe's filter, which can combine different criteria specified by a regular expression. For example, `duration:<100; sex:F; label:Downsqueak` returns only units with duration shorter than 100ms, vocalised by female birds, and label containing *Downsqueak*. Try it:
 
 ![](https://i.ibb.co/JKzvjgp/Case-Study-Filter-Before.png)
 ![](https://i.ibb.co/rwn7zBW/Grey-Down-Arrow.png)
@@ -483,54 +484,180 @@ Data can be explored quickly using Koe's filter, which can combine different cri
 
 ## What is the overall unit diversity for male and female bellbirds across all seven sites? 
 
-*Exemplars* view displays the catalogue of unit classes, with a count of classes top left.
- 
+*Exemplars* view (*Classify & manage units* > *Exemplars*) displays the catalogue of unit classes, with a count of classes top left.
+
 ![](https://i.ibb.co/4JD2zm1/Case-Study-Diversity1.png)
-This reveals 754 fine-scale classes in all. 
+This reveals **754** fine-scale classes in all. 
 
 **Now we want to see how many are sung by males, how many by females, and how many are shared between the sexes.**
 
-Under **Classify & manage units > Unit table**, make subset 'collections' by sex as follows: 
+Go to *Classify & manage units* > *Unit table* 
 
-Type `sex:M` in the filter box to filter for all units sung by males. Select the checkbox header to select all filtered rows.
-![](https://i.ibb.co/jr8Yb1d/Case-Study-Diversity-MFSubset-1.png)
-![](https://i.ibb.co/rwn7zBW/Grey-Down-Arrow.png)
-![](https://i.ibb.co/fXhHLG4/Case-Study-Diversity-MFSubset-2.png)
+![](https://i.ibb.co/fXjGTrj/Case-Study-Diversity-MFSubset-1-2.png)
 
-Then click **Make a Collection from selected units** on the active controls pane. Type a name for the collection (e.g. "Bellbirds_Males", then click **Set**.
+Make subset 'collections' by sex as follows: 
+Type `sex:M` in the filter box to filter for all units sung by males, then select the checkbox header to select all filtered rows.
+
+![](https://i.ibb.co/9N3nHgL/Case-Study-Diversity-MFSubset-2-2.png)
+Then click **Make a Collection from selected units** on the active controls pane. 
+
 ![](https://i.ibb.co/QDPfky8/Case-Study-Diversity-MFSubset-3.png)
-![](https://i.ibb.co/rwn7zBW/Grey-Down-Arrow.png)
+
+Type a name for the collection (e.g. "Bellbirds_Males", then click **Set**.
 ![](https://i.ibb.co/X4sndkh/Case-Study-Diversity-MFSubset-4.png)
 
-**Deselect** the selected rows by clicking the checkbox header or typing `ctrl`+**`**.
+**Deselect** the selected rows by clicking the checkbox header or typing 
 
-Now let's make a subset for units sung by **females** in exactly the same way: type `sex:F` in the filter, select all filtered units, click **Make a Collection from selected units**, then type a name for the collection (e.g. "Bellbirds_Females"). 
+`ctrl`+`.
 
-Go back to *Exemplars* view. Click on **Current database** in the active controls pane and select the male subset Collection you made:
+Now let's make a subset for units sung by *females* in exactly the same way: type `sex:F` in the filter, select all filtered units, click **Make a Collection from selected units**, then type a name for the collection (e.g. "Bellbirds_Females").
+
+
+Next, go back to *Exemplars* view. Click on **Current database** in the active controls pane and select the male subset Collection you made:
+
 ![](https://i.ibb.co/nQLTxNS/Case-Study-Diversity-All-Mal.png)
 
-The class count at the top left shows there are 517 fine-scale classes for males.
-
-Let's export the *Exemplars* view data as a `.csv` file. Click **Export entire table (csv)** on the active controls pane.
-
-![](https://i.ibb.co/1vDwYBW/Export-Entire-Table-with-Clickerhand.png)
-
+The class count at the top left shows there are **517** fine-scale classes for males.
 
 Now repeat the process for the female subset:
+
 ![](https://i.ibb.co/71kmqch/Case-Study-Diversity-All-Fem.png)
 
-The class count shows there are 415 fine-scale classes for females.
+The class count shows there are **415** fine-scale classes for females.
+
+If there are 754 fine-scale classes overall, with 517 sung by males and 415 sung by females, there must be **178** (24%) sung by both (517 + 415 – 754 = 178).
+
+Let’s try another example:
+
+## How many male unit types are now shared between Tawharanui and source population Hauturu?
+
+In 2005, bellbirds from Hauturu (also known as Little Barrier Island; LBI) naturally recolonized Tawharanui Peninsula (TAW) following pest control. At that point, repertoires of source and founder populations were indistinguishable (Brunton et al., 2008). After a decade of potential cultural divergence, it is of interest to assess the **current degree of repertoire overlap between the sites**.
+
+Let’s do this for males.
+
+All our songs have filenames that start with a three-character site name (`LBI` and `TAW` in this case) followed by an `_`
+
+In *Unit table*  view (*Classify & manage units* > *Unit table*), make collections containing units sung by males from LBI:   `sex:M; song:LBI_`
+
+
+![](https://i.ibb.co/Rv6fk4W/Filtering-Making-Collections-LBI.png)
+
+Call it something that makes sense to you:
+
+![](https://i.ibb.co/hCGJ47q/Name-Collection1.png)
+
+
+… and Tawharanui: `sex:M; song:TAW_`
+
+![](https://i.ibb.co/c24y9Cg/Filtering-Making-Collections-TAW.png)
+
+![](https://i.ibb.co/5L0Mfcc/Name-Collection2.png)
+
+Open the LBI male collection in *Exemplars* view (*Classify & manage units* > *Exemplars*)
+
+![](https://i.ibb.co/dtNQL6K/Case-Study-Diversity-LBI-M.png)
+
+This view reveals **141** male fine-scale unit classes on LBI.
+
+Let's export the *Exemplars* view data as a `.csv` file. Click **Export entire table (csv)** on the active controls pane.
+![](https://i.ibb.co/mNRnGfq/Export-Entire-Table-with-Clickerhand.png)
+
+
+Open the Tawharanui (TAW) male collection in *Exemplars* view (**Classify & manage units > Exemplars**)
+
+![](https://i.ibb.co/fpNMZ75/Case-Study-Diversity-TAW-M.png)
+
+
+We find 104 male fine-scale unit classes on TAW.
 
 Let's export this *Exemplars* view data, too. Click **Export entire table (csv)** on the active controls pane.
 
-![](https://i.ibb.co/1vDwYBW/Export-Entire-Table-with-Clickerhand.png).
+
+![](https://i.ibb.co/mNRnGfq/Export-Entire-Table-with-Clickerhand.png)
+
+
+The two downloaded `.csv` files will be in the downloads bar at the bottom of your browser. (You can also find them in your Downloads folder on your computer).
+
+![](https://i.ibb.co/XFcD1PH/Downloaded-CSVs-Bottom.png)
+
+
+There are several ways to find the classes shared between the two lists. You could do it in _Excel_ with formulas. Here we will read the two lists into _R_ and use `intersect` to find the classes common to both lists.
+
+Read in the LBI and TAW csv files (*Note*: replace filepaths with your own), and store them as objects `LBI_Males` and `TAW_Males`:
 
 ```
+
 LBI_Males <- read.csv("C:/Downloads/koe-exemplars-2019-03-07_15-26-57.csv",header=TRUE)
 
-TAW_Males <- read.csv("C:/Downloads/koe-exemplars-2019-03-07_15-27-07.csv",header=TRUE)```
+TAW_Males <- read.csv("C:/Downloads/koe-exemplars-2019-03-07_15-27-07.csv",header=TRUE)
+
+```
+
+We only want the first column (the list of classes) from each file. Extract the first column and store as `LBI_Males_List` and `TAW_Males_List`.
+
+```
+
+LBI_Males_List <- LBI_Males[,1]
+
+TAW_Males_List <- TAW_Males[,1]
+
+```
+
+Now find the list of shared classes between the two lists:
+
+```
+
+Shared_classes <- intersect(LBI_Males_List, TAW_Males_List)```
+
+```
+
+The output looks like this:
+
+```
+> Shared_classes
+
+ [1] "Alarmy(short+up)"  "Chump" 
+
+ [3] "Click"  "Cough(clickhigh)" 
+
+ [5] "Cough(short)"  "Down(slightcurve+click)" 
+
+ [7] "Downsqueak(chumpbit)_Pipe(high)" "Flatsqueak(downhook)" 
+
+ [9] "Ghh_Chump"  "Pipe(A#[6])" 
+
+[11] "Pipe(A#[6]+)"  "Pipe(A#[6]bent)" 
+
+[13] "Pipe(A[6])"  "Pipe(A[6]+)" 
+
+[15] "Pipe(B[6])"  "Pipe(B[6]+)" 
+
+[17] "Pipe(C[7])"  "Pipe(D#[6])" 
+
+[19] "Pipe(D#[6]+)"  "Pipe(D[6])" 
+
+[21] "Pipe(D[6]+)"  "Pipe(D[6]bent)" 
+
+[23] "Pipe(D[7])"  "Pipe(E[6])" 
+
+[25] "Pipe(F#[6])"  "Pipe(F#[6]+)" 
+
+[27] "Pipe(F#[7]+)"  "Pipe(G#[6]+)" 
+
+[29] "Pipe(G[6])"  "Pipe(G[6]+)" 
+
+[31] "Pipe_Upslope_Pipe"  "Stutter" 
+
+[33] "Stutter_Stutter(LBITAW+nownow)"  "Stutter_Stutter_Stutter" 
+
+[35] "Tink"  "UNKNOWN" 
+
+[37] "Upsqueak(cleanglass)" 
+
+```
+
+There are 37 Tawharanui male unit classes shared with Hauturu (36% of the male Tawharanui population repertoire; 37/104 = 36%).
+
+In other words, since colonization 64% of the unit classes sung by males at Tawharanui appear to have been innovated.
 
 
-`\``
-
-![]()

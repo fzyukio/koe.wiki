@@ -646,3 +646,4 @@ There are 35 Tawharanui male unit classes shared with Hauturu (34% of the male T
 In other words, since colonization 66% of the unit classes sung by males at Tawharanui appear to have been innovated.
 
 
+![Male (front) and female (back) NZ bellbirds (_Anthornis melanura_)](https://i.ibb.co/ZNT7vyJ/Bellbirds-On-Stick.jpg)

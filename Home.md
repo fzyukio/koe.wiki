@@ -472,11 +472,17 @@ You can make collections of units as convenient subsets for running through anal
 If you want to create a subset that you can modify independently from the parent database, go to **View all songs** and copy songs to another database. Then you can edit freely without affecting the original database. To achieve this, do the following:
 
 1.[create a new database](#create-a-new-database) under _Manage your database_.
+
 2. Go to _View all songs_
+
 3. Under the **Current database** dropdown list on the controls pane, choose the database you want to copy songs *from*.
+
 4. Select the songs you want to copy by checking their checkboxes
+
 5. Click **Copy to another database** on the active controls pane
+
 6. Type the name of the newly created database you want to copy songs *to*
+
 7. Click **set**
 
 # Analysis Tutorial: Case Study using NZ bellbird song

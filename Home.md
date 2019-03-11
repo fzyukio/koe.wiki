@@ -471,10 +471,15 @@ You can make collections of units as convenient subsets for running through anal
 If you want to create a subset that you can modify independently from the parent database, go to **View all songs** and copy songs to another database. Then you can edit freely without affecting the original database.
 
 
-# Analysis Tutorial: Case Study
+# Analysis Tutorial: Case Study using NZ bellbird song
 [Back to TOC](#table-of-contents)
 
-Here we give a detailed walk-through tutorial of the analyses performed in Fukuzawa et al. (2019) [URL OF PAPER HERE]. To follow along in Koe with the same dataset, go to Koe (https://koe.io.ac.nz), sign in (if you aren't already), select **Bellbirds_Case_Study** dataset from the **Current database** dropdown on the navigation pane.
+![](https://i.ibb.co/ZNT7vyJ/Bellbirds-On-Stick.jpg)
+**NZ bellbird (_Anthornis melanura_) male (front) and female (back)**.
+
+Here we give a detailed walk-through tutorial of the analyses performed in Fukuzawa _et al._ in prep. To follow along in Koe with the same dataset, go to Koe (https://koe.io.ac.nz), sign up for an account (if you haven't already), sign in, select **Bellbirds_Case_Study** dataset from the **Current database** dropdown on the navigation pane.
+
+**Please note: by accessing the datasets in this tutorial you agree not to use the data in any form of publication, except by express consent of the authors Wesley Webb and Yukio Fukuzawa.**
 
 Data can be explored quickly using Koe's filter, which can combine different criteria specified by a regular expression. For example, `duration:<100; sex:F; label:Downsqueak` returns only units with duration shorter than 100ms, vocalised by female birds, and label containing *Downsqueak*. Try it:
 

@@ -27,7 +27,25 @@ Table of Contents
    * [Exporting your data](#exporting-your-data)
    * [Copy songs to another database](#copy-songs-to-another-database)
    * [Make database subsets](#make-database-subsets)
-   * [Analysis Tutorial: Case Study](#analysis-tutorial-case-study)
+   * [Analysis Tutorial: Case Study of NZ bellbird song](#analysis-tutorial-case-study-of-nz-bellbird-song)
+		   * [Getting started](#getting-started)
+		   * [Trying out the filter](#trying-out-the-filter)
+	   * [What is the overall unit diversity for male and female bellbirds across all seven sites?](#what-is-the-overall-unit-diversity-for-male-and-female-bellbirds-across-all-seven-sites)
+	      * [Find the total number of classes](#find-the-total-number-of-classes)
+	      * [Make a database subset for males](#make-a-database-subset-for-males)
+	      * [Make a database subset for females](#make-a-database-subset-for-females)
+	      * [Find how many classes are sung by males](#find-how-many-classes-are-sung-by-males)
+	      * [Find how many classes are sung by females](#find-how-many-classes-are-sung-by-females)
+	      * [Calculate male-female repertoire overlap](#calculate-male-female-repertoire-overlap)
+      * [How many male unit types are now shared between Tawharanui and source population Hauturu?]()
+	      * [Make a subset for males on LBI]()
+	      * [Make a subset for males on TAW]()
+	      * [Find repertoire size for males on LBI]()
+	      * [Find repertoire size for males on TAW]()
+	      * [Calculate LBI-TAW repertoire overlap]()
+      * [Evaluating song structure in bellbirds]()
+
+
 <!--te-->
 # What is _Koe_?
 [Back to TOC](#table-of-contents)

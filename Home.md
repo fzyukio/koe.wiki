@@ -1,4 +1,4 @@
-![](https://i.ibb.co/VBKDxNf/Koe-Logo-In-Circle-with-Word-next-to-it-SMALLER2.png)
+![](https://i.ibb.co/TwsRZnt/Koe-Logo-In-Circle-with-Word-next-to-it-SMALLER3.png)
 
 Table of Contents
 =================

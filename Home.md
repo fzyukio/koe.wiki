@@ -87,21 +87,21 @@ We designed the _Koe_  workflow to be intuitive and flexible. Here is a suggeste
  
 ![_Koe_ workflow](https://i.ibb.co/w4tNkZ5/workflow-SMALL.png)
 
-Raw recordings are imported and divided into “songs” (vocalisation bouts), which are in turn segmented into their constituent acoustic units. 
+* **Import** raw recordings and divide into “songs” (vocalisation bouts), then **segment songs** into their constituent acoustic units. 
 
-You can extract a wide array of acoustic features from units. These features are used to calculate unit similarity and expedite classification in two ways: through interactive ordination, and similarity indices.
+* You can **extract acoustic features** from units. These features are used to calculate unit similarity and expedite classification in two ways: through interactive ordination, and similarity indices.
 
-Interactive ordination is a major time saver for classification. The user can encircle groups of points on the ordination to see spectrograms, hear playback, and bulk-label groups of units. Harnessing the interactive ordination in conjunction with human audio-visual perception, this technique offers a major advance in both speed and robustness over existing acoustic classification methods.
+* **Interactive ordination** is a major time saver for classification. The user can encircle groups of points on the ordination to see spectrograms, hear playback, and bulk-label groups of units. Harnessing the interactive ordination in conjunction with human audio-visual perception, this technique offers a major advance in both speed and robustness over existing acoustic classification methods.
 
-Units can also be viewed as an interactive unit table. A key feature of the unit table is the similarity index, which lets you sort by acoustic similarity. Because similar-sounding units are grouped together, units can easily be selected in bulk and classified.
+* Units can also be viewed as an **interactive unit table**. A key feature of the unit table is the **similarity index**, which lets you sort by acoustic similarity. Because similar-sounding units are grouped together, units can easily be selected in bulk and classified.
 
-A catalogue of class exemplars is generated automatically, displaying up to 10 randomly chosen exemplars for each class, which serves as a useful reference during classification.
+* A **catalogue of class exemplars** is generated automatically, displaying up to 10 randomly chosen exemplars for each class, which serves as a useful reference during classification.
 
-_Koe_ gives you full control of your databases, allowing you to add collaborators and set permission levels. This makes it straightforward to conduct a classification validation experiment: grant judges labelling access to your database, and once they have independently classified the units, compile their labels to examine concordance.
+* _Koe_ gives you full control of your databases, allowing you to **add collaborators** and set permission levels. This makes it straightforward to conduct a classification validation experiment: grant judges labelling access to your database, and once they have independently classified the units, compile their labels to examine concordance.
 
-Once units have been classified, songs can be visualised as sequences of unit labels; you can filter by sequence to identify all instances of a specific song type, for example. You can also mine sequence structure in detail with association rule algorithms and network visualisations.
+* Once units have been classified, songs can be visualised as sequences of unit labels; you can filter by sequence to identify all instances of a specific song type, for example. You can also **mine sequence structure** in detail with association rule algorithms and network visualisations.
 
-Data in any program view can be exported as csv.
+* **Export data** from any program view as csv.
 
 # Navigating _Koe_
 [Back to table of contents](#table-of-contents)
@@ -451,9 +451,9 @@ To demonstrate cSPADE, consider the ten songs shown in the figure below to be a 
  
 The rule 
 
-[(*Stutter*)(*Waah(magpie)*)] ⇒ [(*Stutter*)(*Waah(magpie)*)(*Pipe(B6)*)]
+[(`Stutter`)(`Waah(magpie)`)] ⇒ [(`Stutter`)(`Waah(magpie)`)(`Pipe(B6)`)]
 
-has a *support* of 0.4 since the supersequence occurs in four of the 10 songs. The rule has a *confidence* of 0.8, because in four of the five songs that contain [(*Stutter*)(*Waah(magpie)*)] the transition to (*Pipe(B6)*) occurs.  The proportion of songs with (*Pipe(B6)*) is 0.6, so the *lift* of this rule is 1.33. That is, while 60% of the 10 songs contain (*Pipe(B6)*), 80% of those songs with [(*Stutter*)(*Waah(magpie)*)] are directly followed by (*Pipe(B6)*).
+has a *support* of 0.4 since the supersequence occurs in four of the 10 songs. The rule has a *confidence* of 0.8, because in four of the five songs that contain [(`Stutter`)(`Waah(magpie)`)] the transition to (`Pipe(B6)`) occurs.  The proportion of songs with (`Pipe(B6)`) is 0.6, so the *lift* of this rule is 1.33. That is, while 60% of the 10 songs contain (`Pipe(B6)`), 80% of those songs with [(`Stutter`)(`Waah(magpie)`)] are directly followed by (`Pipe(B6)`).
 
 # Visualise sequence structure as a network
 [Back to table of contents](#table-of-contents)
@@ -530,24 +530,26 @@ To follow along in *Koe* with the same dataset:
 
 1. Click [here](https://drive.google.com/open?id=1hiYB_-ZUsgZ4FeQVFGWm0WciqUtBFYPm) to download a zip file of database labels. 
 
-2. Go to _Koe_ (https://koe.io.ac.nz).
+2. Go to _Koe_ ([https://koe.io.ac.nz](https://koe.io.ac.nz)).
 
 3. Sign in (if you aren't already).
 
 4. Navigate to _Manage your database_. 
 
-5. Select the **Bellbirds_Case_Study** database from the **Database** panel by clicking the round checkbox next to its name. 
+5. Select the **Bellbirds_Case_Study** database from the **Database** panel by clicking the round checkbox next to its name.
+ 
+7. Click **Load ZIP** beneath the **Saved versions** panel.
 
-[[[ALTER PICTURE TO SHOW SELECTING CORRECT DATABASE, AND MATCHING NUMBERS]]]
-![](https://i.ibb.co/0fSKJj6/Manage-Database.png)
+8. Locate the zip file you downloaded in step 1. 
 
-6. Click **Load ZIP** beneath the **Saved versions** panel
+9. Click **Open**.
 
-7. Locate the zip file you downloaded in step 1 and click **Open**
+![](https://i.ibb.co/r7L9y3J/Loading-Label-Zip.png)
+
 
 You have now loaded the label data for the units in the database and will be able to see unit labels.
 
-**Please note: by accessing the datasets in this tutorial you agree not to use the data in any form of publication, except by express consent of the authors Wesley Webb and Yukio Fukuzawa.**
+***Please note: by accessing the datasets in this tutorial you agree not to use the data in any form of publication, except by express consent of the authors Wesley Webb and Yukio Fukuzawa.***
 
 
 
@@ -646,7 +648,6 @@ If there are **754** fine-scale classes overall, with **517** sung by males and 
 Here's another slightly more involved question:
 
 ## How many male unit types are now shared between Tawharanui and source population Hauturu?
-
 [Back to table of contents](#table-of-contents)
 
 ![](https://i.ibb.co/KsVqhL2/LBI-TAW-Headerimage.png)
@@ -1077,5 +1078,14 @@ occurs in 15% of songs.
 
 
 ## Tutorial conclusions
-These examples have illustrated a few of the analyses possible with *Koe*.
+[Back to table of contents](#table-of-contents)
 
+These examples have illustrated a some simple ways to assess unit repertoire size and repertoire sharing, and demonstrated how to examine sequence structure using the cSPADE algorithm and network visualisations.  _Koe_ enables other kinds of analyses too, especially by exporting the data from each view for use in external programs.
+
+Some more examples of the types of questions you could answer using the classification data from _Koe_ in combination with other software like *Excel* or *R*:
+
+* **What is the distribution of gap lengths between units in songs?**
+
+* **Do males or females have higher number of unit types per song?**
+
+* **Does the degree of unit sharing between sites depend on geographic distance?**

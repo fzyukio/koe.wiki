@@ -61,7 +61,7 @@ Table of Contents
 
 _Koe_ (Japanese for 'voice') is web-based software for analysing animal vocalisations. It features tools for visualising, segmenting, measuring, classifying, filtering and exporting acoustic units, and analysing sequence structure (syntax). It is an end-to-end acoustic database solution suitable for any animal species with distinct acoustic units.
 
-You can use it on any device at koe.io.ac.nz, which makes it ideal for collaboration, education, and citizen science. For a quick overview and demonstration of program features, see [this video](https://www.youtube.com/watch?v=0RaLAJim_PA):
+You can use it on any device at [koe.io.ac.nz](koe.io.ac.nz), which makes it ideal for collaboration, education, and citizen science. For a quick overview and demonstration of program features, see [this video](https://www.youtube.com/watch?v=0RaLAJim_PA):
 
 [![Koe overview video](https://img.youtube.com/vi/0RaLAJim_PA/0.jpg)](https://www.youtube.com/watch?v=0RaLAJim_PA)
 

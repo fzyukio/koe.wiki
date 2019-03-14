@@ -2,7 +2,6 @@
 
 Table of Contents
 =================
-- [Table of Contents](#table-of-contents)
 - [What is _Koe_?](#what-is--koe--)
 - [Why use _Koe_?](#why-use--koe--)
 - [Overview of _Koe_ workflow](#overview-of--koe--workflow)
@@ -56,8 +55,16 @@ Table of Contents
   * [Tutorial conclusions](#tutorial-conclusions)
 
 
+![](https://i.ibb.co/TwsRZnt/Koe-Logo-In-Circle-with-Word-next-to-it-SMALLER3.png)
+
+Table of Contents
+=================
+<!--ts-->
+  
+<!--te-->
+
 # What is _Koe_?
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 _Koe_ (Japanese for 'voice') is web-based software for analysing animal vocalisations. It features tools for visualising, segmenting, measuring, classifying, filtering and exporting acoustic units, and analysing sequence structure (syntax). It is an end-to-end acoustic database solution suitable for any animal species with distinct acoustic units.
 
@@ -66,7 +73,7 @@ You can use it on any device at koe.io.ac.nz, which makes it ideal for collabora
 [![Koe overview video](https://img.youtube.com/vi/0RaLAJim_PA/0.jpg)](https://www.youtube.com/watch?v=0RaLAJim_PA)
 
 # Why use _Koe_?
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 Acoustic communication is fundamental to the behaviour of many species. If we want to understand animal behaviour we need tools that allow us to objectively examine the details of vocalisations. What information are they sharing, and how is it encoded?
 
@@ -81,7 +88,7 @@ Manual classification by human eye and ear remains the primary and most reliable
 That’s where _Koe_ comes in. By facilitating large-scale, high-resolution classification and analysis of acoustic units, _Koe_ opens up many possibilities for bioacoustics research.
 
 # Overview of _Koe_ workflow
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 We designed the _Koe_  workflow to be intuitive and flexible. Here is a suggested workflow:
  
@@ -104,14 +111,14 @@ Once units have been classified, songs can be visualised as sequences of unit la
 Data in any program view can be exported as csv.
 
 # Navigating _Koe_
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 In _Koe_, on the left of the screen is a sidebar with program controls. At the top of the sidebar are User account controls for logging out / switching user; beneath that are controls specific to the active view. And beneath that is the workflow navigation pane with buttons to access different program views, labelled according to their function. 
  
 ![Sidebar](https://i.ibb.co/gdV4Pjc/Side-Bar-SMALLER.png)
 
 # Create an account
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 Go to koe.io.ac.nz, click on **sign up to register an account**. Use invitation code `FRIEND-OF-KOE`.
 
@@ -122,7 +129,7 @@ Go to koe.io.ac.nz, click on **sign up to register an account**. Use invitation 
 
 
 # Create a new database
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 Under Manage your database, click **New database** to create a new database.
  
@@ -130,7 +137,7 @@ Under Manage your database, click **New database** to create a new database.
 ![](https://i.ibb.co/0fSKJj6/Manage-Database.png)
 
 # Add collaborators to a database
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 You can add collaborators at any stage. Under Manage your database (1), choose a database (2), click **Add collaborator** (3) and type the _Koe_ username or _Koe_ account email address of your intended collaborator. Once added, you can set their permission level by double-clicking the **Permission** cell next to their username (4). From lowest to highest permission level: View, Annotate, Import data, Copy files, Add files, Modify segmentation, Delete files, Assign user. Each subsequent permission level extends the permissions of the previous level as per the table below:
 
@@ -151,7 +158,7 @@ Assign user|User can assign additional users, delete files, modify segmentation,
 ![](https://i.ibb.co/drg4pMf/Manage-Database-Add-Collaborators.png)
 
 # Set database restore points
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 Changes are saved to the database as soon as they happen. If you want to be able to revert to a previous state you will want to save database restore points. 
 
@@ -163,7 +170,7 @@ If you want to preserve all aspects of a database at a certain point, like a tra
 
 
 # Upload songs
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 If you have already-divided song files on your computer, you can upload these directly. On the navigation pane, click **Upload songs** and select up to 100 WAV files at once to upload. 
 
@@ -173,7 +180,7 @@ If you have already-divided song files on your computer, you can upload these di
 For raw recordings that need to be divided into songs, see next step.
 
 # Upload raw recordings and divide into songs
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 On the navigation pane, click **Upload & split raw recording** to upload a raw recording and divide it into song selections. 
  
@@ -203,7 +210,7 @@ You can set an automatic naming scheme (16) for segmented songs. Click the **Nam
 Once you’ve finished making song selections, click **Save** to upload the songs to the database. The raw recording will not be saved, only songs – so make sure you finish partitioning all songs in one go.
 
 # Segment songs into units
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 On the navigation pane, click **View all songs**. You will see your list of songs; click on a song filename to open the song. 
  
@@ -216,7 +223,7 @@ You can return to this view to alter segmentation at any time.
 ![](https://i.ibb.co/X7S5V6G/Segmentation-view.png)
 
 # Extract unit features
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 You can extract a wide array of acoustic features from units. These features are used to calculate unit similarity, which is used for constructing ordination and calculating similarity indices. You can also export extracted features as a data matrix (csv).
 
@@ -276,7 +283,7 @@ Divcon_7_mean|
 To export extracted feature matrices as `.csv` for external use, click **Export measurements**.
 
 # Construct ordination
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 _Koe_ can produce interactive two- or three-dimensional ordination plots, based on the unit features extracted in the previous step. Notably, two-dimensional plots can be used to classify units directly on the plot, which greatly expedites the classification process (see next section). To construct an ordination, go to **Extract features and compare > Construct ordination** and choose a data matrix from the Existing data matrices dropdown list (1). 
 
@@ -286,7 +293,7 @@ Choose an ordination method (2): **PCA** (Principal Components Analysis), **ICA*
 Choose (3) the desired number of dimensions: two or three. Then click **Submit** (4). The _Koe_ server will process your request and send a notification email when your ordination construction job finishes. (Typically this will take only a few minutes). 
 
 # View interactive ordination and classify units
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 Click **Classify & manage units > Ordination**. If you have constructed several ordinations, choose the one you want from the Current ordination dropdown list in the active view controls on the side bar.
 For 2D ordinations, a plot will be generated like the below. 
@@ -311,14 +318,14 @@ As you add more classes, they each acquire a distinctive point type. Toggle clas
 You can also view selections as an interactive unit table by clicking **View table**. More information on the unit table below.
 
 # Calculate similarity
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 A second method for expediting classification is to use unit similarity indices. In the unit table (below) the similarity index is used to sort your units by spectral similarity, assisting rapid manual classification by grouping syllables in clusters that can be labelled in bulk.
 
 You have two input options for calculating a similarity index: one is to use an extracted feature set, and the other is to use the coordinates of a constructed ordination. Go to **Extract features and compare > Calculate similarity** and select an option from Existing data matrices (for the former option) or Existing ordinations (for the latter).  For optimal results we recommend using an existing t-SNE ordination as the input for the similarity index. Then click **Submit**. The _Koe_ server will process your request and send a notification email when your similarity calculation job finishes. (Typically this will take only a few minutes). 
 
 # View interactive unit table and classify units
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 Click on **Classify & manage units > Unit table** to see all your units as an interactive unit table. 
 
@@ -347,12 +354,12 @@ Note|Write notes about a row
 Date|The date of the raw recording
 
 ## Sorting by columns
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 Sort by a column by clicking on its header (e.g. **Duration**). To sort by multiple columns at once, `Shift+click` subsequent headers.
 
 ## Classifying
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 Select multiple rows of the same type by clicking their checkboxes or pressing spacebar with the checkbox cell selected. When you have finished selecting rows, press `Ctrl+Shift+L` to bulk label all selected rows at the fine-scale level. `Ctrl+Shift+F` bulk labels at the broad-scale “Family” level, and `Ctrl+Shift+S` bulk labels at the intermediate “Subfamily” level. 
 
@@ -372,7 +379,7 @@ You can also classify an individual unit by double-clicking the label, subfamily
 ![](https://i.ibb.co/1LGTDdZ/Double-click-cell-to-name.png)
 
 # Exemplars
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 Every new label class you create gets automatically added to the **Exemplars** view, which functions as a class catalogue to reference during classification. This view has one row per type, with up to 10 randomly-selected exemplars for each row. Go to **Classify & manage units > Exemplars** to see your exemplars. Click on spectrograms to play the sound, and change playback speed with the speed slider, just as in other views. Click **Next 10 random exemplars** to randomly select the next batch. 
  
@@ -381,7 +388,7 @@ Every new label class you create gets automatically added to the **Exemplars** v
 You can have _Koe_ open in as many tabs or windows as you want, so it’s easy to have exemplars in one tab and unit table in another, to help you label by comparison. If you make changes in one tab, refresh your other tabs to see the changes.
 
 # Filtering
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 The filter box at the top of each program view is a quick and powerful way to filter your data. It takes regular expressions (see https://www.computerhope.com/jargon/r/regex.htm for a crash course on using regex), but it can also be used simply with no technical expertise. Simply mouse over a column header, click the dropdown arrow that appears, and select **Filter**. 
 
@@ -413,7 +420,7 @@ will return rows with exactly ‘squeak’ (nothing before or after).
 is a handy way of finding rows with blank labels.
 
 # View all songs
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 Click on **View all songs**. Here you can see all your songs, with one row per song. You will see the song sequence structure as a sequence of unit labels.
 
@@ -429,7 +436,7 @@ Click the play button at the start of a sequence to play the entire song. Use th
 will filter for all songs with a `trill` unit immediately followed by a `dragon` unit. This is useful for finding songs with a shared pattern and exploring syntax.
 
 # Mine sequence structure
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 As one way of exploring rules that may govern song structure (i.e. syntax), _Koe_ uses the cSPADE (constrained Sequential Pattern Discovery using Equivalence classes) algorithm ([Zaki, 2001](https://link.springer.com/article/10.1023/A:1007652502315)) to discover commonly-occurring sequences in a set of songs.
 
@@ -451,14 +458,14 @@ To demonstrate cSPADE, consider the ten songs shown in the figure below to be a 
  
 The rule 
 
-`[(Stutter)(Waah(magpie))] ⇒ [(Stutter)(Waah(magpie))(Pipe(B6))]`
+[(*Stutter*)(*Waah(magpie)*)] ⇒ [(*Stutter*)(*Waah(magpie)*)(*Pipe(B6)*)]
 
-has a *suppor*t of 0.4 since the supersequence occurs in four of the 10 songs. The rule has a *confidence* of 0.8, because in four of the five songs that contain `[(Stutter)(Waah(magpie))]` the transition to `(Pipe(B6))` occurs.  The proportion of songs with `(Pipe(B6))` is 0.6, so the *lift* of this rule is 1.33. That is, while 60% of the 10 songs contain `(Pipe(B6))`, 80% of those songs with `[(Stutter)(Waah(magpie))]` are directly followed by `(Pipe(B6))`.
+has a *support* of 0.4 since the supersequence occurs in four of the 10 songs. The rule has a *confidence* of 0.8, because in four of the five songs that contain [(*Stutter*)(*Waah(magpie)*)] the transition to (*Pipe(B6)*) occurs.  The proportion of songs with (*Pipe(B6)*) is 0.6, so the *lift* of this rule is 1.33. That is, while 60% of the 10 songs contain (*Pipe(B6)*), 80% of those songs with [(*Stutter*)(*Waah(magpie)*)] are directly followed by (*Pipe(B6)*).
 
 # Visualise sequence structure as a network
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
-![](https://i.ibb.co/W5m4whM/c-SPADE-and-Network.png)
+![](https://i.ibb.co/QpyGwQj/c-SPADEand-Network-1.png)
 
 Two-unit associations from cSPADE can be visualised using a directed network. The network models the direction and strength of association between pairs of units, across a population of songs. Units are represented by nodes (vertices) which are joined by lines (edges) if the units occur consecutively (by default _Koe_ shows only those sequences that occur in at least 1% of songs).  The order of units is indicated by arrow direction, and strength of association between units (lift) is represented by edge thickness. Visually cluttered networks can be simplified using the filter, e.g. to show only associations with high lift.
 
@@ -480,19 +487,19 @@ Distance (10%-400%)| Determines how ‘spread out’ the nodes are
 Nodes can also be dragged around with the mouse to optimise network appearance.
 
 # Exporting your data
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 You can export the data from each view as a CSV file by clicking **Export entire table (csv)** or **Export filtered subset (csv)** on the active controls pane.
 
 # Copy songs to another database
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 First make sure you have created the database which you want to copy songs to. Then, under **View all songs**, select the songs you want to copy (1), and click **Copy to another database** (2). Type the name of the database to copy to (3) then click **Yes** (4)
 
 ![](https://i.ibb.co/Lz1Ltz2/Copy-Songs-to-new-database.png)
 
 # Make database subsets (collections)
-[Back to TOC](#table-of-contents)
+[Back to table of contents](#table-of-contents)
 
 You can make collections of units as convenient subsets for running through analyses. Under **Classify & manage units > Unit table**, select all the units you want to be in the collection, then click **Make a Collection from selected units** on the active controls pane. Type a name for the collection, then click **Set**. Note that a Collection is not separate from the parent database – any changes you make to the Collection will be reflected in the parent database. Therefore you should take care when naming the collection so that you will remember which parent it belongs to.
  
@@ -512,15 +519,50 @@ If you want to create a subset that you can modify independently from the parent
 
 7. Click **copy**
 
-# Analysis Tutorial: Case Study using NZ bellbird song
-[Back to TOC](#table-of-contents)
+
+
+# Analysis Tutorial: Case Study of NZ bellbird song
+
+[Back to table of contents](#table-of-contents)
+
 
 ![](https://i.ibb.co/ZNT7vyJ/Bellbirds-On-Stick.jpg)
-**NZ bellbird (_Anthornis melanura_) male (front) and female (back)**.
+										**NZ bellbird (_Anthornis melanura_) male (front) and female (back)**.
 
-Here we give a detailed walk-through tutorial of the analyses performed in Fukuzawa _et al._ in prep. To follow along in Koe with the same dataset, go to Koe (https://koe.io.ac.nz), sign up for an account (if you haven't already), sign in, select **Bellbirds_Case_Study** dataset from the **Current database** dropdown on the navigation pane.
+Here we give a detailed walk-through tutorial of the analyses performed in Fukuzawa et al. (2019) [URL OF PAPER HERE]. 
+
+### Getting started
+
+To follow along in *Koe* with the same dataset:
+
+1. Click [here](https://drive.google.com/open?id=1hiYB_-ZUsgZ4FeQVFGWm0WciqUtBFYPm) to download a zip file of database labels. 
+
+2. Go to _Koe_ (https://koe.io.ac.nz).
+
+3. Sign in (if you aren't already).
+
+4. Navigate to _Manage your database_. 
+
+5. Select the **Bellbirds_Case_Study** database from the **Database** panel by clicking the round checkbox next to its name. 
+
+[[[ALTER PICTURE TO SHOW SELECTING CORRECT DATABASE, AND MATCHING NUMBERS]]]
+![](https://i.ibb.co/0fSKJj6/Manage-Database.png)
+
+6. Click **Load ZIP** beneath the **Saved versions** panel
+
+7. Locate the zip file you downloaded in step 1 and click **Open**
+
+You have now loaded the label data for the units in the database and will be able to see unit labels.
 
 **Please note: by accessing the datasets in this tutorial you agree not to use the data in any form of publication, except by express consent of the authors Wesley Webb and Yukio Fukuzawa.**
+
+
+
+### Trying out the filter
+
+1. Navigate to _Unit table_ view (_Classify & manage units_ > _Unit table_) 
+
+2. Make sure that the current database is **Bellbirds_Case_Study**; select it from the **Current database** dropdown on the navigation pane if not.
 
 Data can be explored quickly using Koe's filter, which can combine different criteria specified by a regular expression. For example, `duration:<100; sex:F; label:Downsqueak` returns only units with duration shorter than 100ms, vocalised by female birds, and label containing *Downsqueak*. Try it:
 
@@ -532,109 +574,179 @@ Data can be explored quickly using Koe's filter, which can combine different cri
 
 ## What is the overall unit diversity for male and female bellbirds across all seven sites? 
 
-*Exemplars* view (*Classify & manage units* > *Exemplars*) displays the catalogue of unit classes, with a count of classes top left.
+[Back to table of contents](#table-of-contents)
+
+### Find the total number of classes
+
+*Exemplars* view (*Classify & manage units* > *Exemplars*) displays the catalogue of unit classes, with a count of classes top left (where the arrow is pointing). This reveals **754** fine-scale classes in total: 
 
 ![](https://i.ibb.co/4JD2zm1/Case-Study-Diversity1.png)
-This reveals **754** fine-scale classes in all. 
 
-**Now we want to see how many are sung by males, how many by females, and how many are shared between the sexes.**
+**Now we want to see how many of the 754 are sung by males, how many by females, and how many are shared between the sexes.**
 
-Go to *Classify & manage units* > *Unit table* 
+### Make a database subset for males
+
+Make subset 'collections' by sex as follows:
+
+1. Go to *Classify & manage units* > *Unit table* 
 
 ![](https://i.ibb.co/fXjGTrj/Case-Study-Diversity-MFSubset-1-2.png)
 
-Make subset 'collections' by sex as follows: 
-Type `sex:M` in the filter box to filter for all units sung by males, then select the checkbox header to select all filtered rows.
+ 
+2. Type `sex:M` in the filter box to filter for all units sung by males
+ 
+3. Select the checkbox header to select all filtered rows.
 
 ![](https://i.ibb.co/9N3nHgL/Case-Study-Diversity-MFSubset-2-2.png)
-Then click **Make a Collection from selected units** on the active controls pane. 
+
+4.  Click **Make a Collection from selected units** on the active controls pane. 
 
 ![](https://i.ibb.co/QDPfky8/Case-Study-Diversity-MFSubset-3.png)
 
-Type a name for the collection (e.g. "Bellbirds_Males", then click **Set**.
+5. Type a name for the collection (e.g. "Bellbirds_Males") 
+
 ![](https://i.ibb.co/X4sndkh/Case-Study-Diversity-MFSubset-4.png)
 
-**Deselect** the selected rows by clicking the checkbox header or typing 
+6. Click **Set**.
 
-`ctrl`+`.
+7. **Deselect** the selected rows by clicking the checkbox header or typing `ctrl`+*`*.
 
-Now let's make a subset for units sung by *females* in exactly the same way: type `sex:F` in the filter, select all filtered units, click **Make a Collection from selected units**, then type a name for the collection (e.g. "Bellbirds_Females").
+### Make a database subset for females
+
+Make a subset for units sung by *females* in exactly the same way: 
+
+1. Replace the filter with`sex:F` to filter for all units sung by females.
+ 
+2. Select the checkbox header to select all filtered rows.
+
+3. Click **Make a Collection from selected units**
+
+4. Type a name for the collection (e.g. "Bellbirds_Females")
+
+5. Click **Set**.
+
+6. **Deselect** the selected rows by clicking the checkbox header or typing `ctrl`+*`*.
 
 
-Next, go back to *Exemplars* view. Click on **Current database** in the active controls pane and select the male subset Collection you made:
+### Find how many classes are sung by males
+
+Go back to *Exemplars* view (_Classify & manage units_>_Exemplars_). 
+
+1. Click on the **Current database** dropdown in the active controls pane. 
+
+2. Select the male subset Collection you made. 
+
+The class count at the top left (where the arrow is pointing) shows there are **517** fine-scale classes for males:
 
 ![](https://i.ibb.co/nQLTxNS/Case-Study-Diversity-All-Mal.png)
 
-The class count at the top left shows there are **517** fine-scale classes for males.
 
-Now repeat the process for the female subset:
+### Find how many classes are sung by females
+Repeat the process for the female subset. The class count shows there are **415** fine-scale classes for females:
 
 ![](https://i.ibb.co/71kmqch/Case-Study-Diversity-All-Fem.png)
 
-The class count shows there are **415** fine-scale classes for females.
+### Calculating repertoire overlap
 
-If there are 754 fine-scale classes overall, with 517 sung by males and 415 sung by females, there must be **178** (24%) sung by both (517 + 415 – 754 = 178).
+If there are **754** fine-scale classes overall, with **517** sung by males and **415** sung by females, there must be **178** (24%) sung by both (517 + 415 – 754 = 178).
 
-Let’s try another example:
+Here's another slightly more involved question:
 
 ## How many male unit types are now shared between Tawharanui and source population Hauturu?
 
-In 2005, bellbirds from Hauturu (also known as Little Barrier Island; LBI) naturally recolonized Tawharanui Peninsula (TAW) following pest control. At that point, repertoires of source and founder populations were indistinguishable (Brunton et al., 2008). After a decade of potential cultural divergence, it is of interest to assess the **current degree of repertoire overlap between the sites**.
+[Back to table of contents](#table-of-contents)
 
-Let’s do this for males.
+![](https://i.ibb.co/KsVqhL2/LBI-TAW-Headerimage.png)
 
-All our songs have filenames that start with a three-character site name (`LBI` and `TAW` in this case) followed by an `_`
+In 2005, bellbirds from Hauturu (also known as Little Barrier Island; **LBI**) naturally recolonized Tawharanui Peninsula (**TAW**) following pest control. At that point, repertoires of source and founder populations were indistinguishable (Brunton et al., 2008). After a decade of potential cultural divergence, it is of interest to assess the **current degree of repertoire overlap between the sites**.
 
-In *Unit table*  view (*Classify & manage units* > *Unit table*), make collections containing units sung by males from LBI:   `sex:M; song:LBI_`
+We will do this for males.
+
+**Note:** All our songs have filenames that start with a three-character site name (`LBI` and `TAW` in this case) followed by an `_`. We use this feature to filter for songs from different sites.
+
+### Make a subset for males on LBI
+First we will go to *Unit table* view (_Classify & manage units_ > _Unit table_) and make a 'collection' containing units sung by males from LBI:
+
+1. Type `sex:M; song:LBI_` in the filter.
+
+2. In the resulting unit table, select all rows by clicking the checkbox header.
+
+3. Click **Make a Collection from selected units** on the controls pane.
 
 
 ![](https://i.ibb.co/Rv6fk4W/Filtering-Making-Collections-LBI.png)
 
-Call it something that makes sense to you:
 
+4. Name the collection something logical (e.g. "LBI_M") and click **Set**.
 ![](https://i.ibb.co/hCGJ47q/Name-Collection1.png)
 
+5. Deselect all rows by unchecking the checkbox header, or pressing `Ctrl`+*`*
 
-… and Tawharanui: `sex:M; song:TAW_`
+
+### Make a subset for males on TAW
+
+1. Replace the filter with `sex:M; song:TAW_`
+
+2. In the resulting unit table, select all rows by clicking the checkbox header
+
+3. Click **Make a Collection from selected units** on the controls pane
 
 ![](https://i.ibb.co/c24y9Cg/Filtering-Making-Collections-TAW.png)
 
+4. Name the collection something logical (e.g. "TAW_M") and click **Set**
 ![](https://i.ibb.co/5L0Mfcc/Name-Collection2.png)
 
-Open the LBI male collection in *Exemplars* view (*Classify & manage units* > *Exemplars*)
+5. Deselect all rows by unchecking the checkbox header, or pressing `Ctrl`+*`*.
 
-![](https://i.ibb.co/dGTk9LP/Case-Study-Diversity-LBI-M.png)
+### Find repertoire size for males on LBI
 
-This view reveals **124** male fine-scale unit classes on LBI.
+To find the repertoire size of the male LBI collection, go to *Exemplars* view (*Classify & manage units* > *Exemplars*):
 
-Let's export the *Exemplars* view data as a `.csv` file. Click **Export entire table (csv)** on the active controls pane.
+1. Click on the current database dropdown.
+
+2. Select your collection for LBI males, whatever you named it.
+
+3. In the top left (where the arrow is pointing) is the count of class types in the collection. In this case, **141** male fine-scale unit classes on LBI:
+
+![](https://i.ibb.co/dtNQL6K/Case-Study-Diversity-LBI-M.png)
+
+
+4. Export the *Exemplars* view data as a `.csv` file. Click **Export entire table (csv)** on the active controls pane.
+
 ![](https://i.ibb.co/mNRnGfq/Export-Entire-Table-with-Clickerhand.png)
 
 
-Open the Tawharanui (TAW) male collection in *Exemplars* view (**Classify & manage units > Exemplars**)
+
+### Find repertoire size for males on TAW
+
+Open the Tawharanui (TAW) male collection in *Exemplars* view (*Classify & manage units > Exemplars*) exactly as previous:
+
+1. Click on the **Current database** dropdown
+
+2. Select your collection for TAW males, whatever you named it
+
+3. In this case we find 104 male fine-scale unit classes on TAW:
 
 ![](https://i.ibb.co/fpNMZ75/Case-Study-Diversity-TAW-M.png)
 
 
-We find 104 male fine-scale unit classes on TAW.
-
-Let's export this *Exemplars* view data, too. Click **Export entire table (csv)** on the active controls pane.
-
+4. Export this *Exemplars* view data, too. Click **Export entire table (csv)** on the active controls pane.
 
 ![](https://i.ibb.co/mNRnGfq/Export-Entire-Table-with-Clickerhand.png)
 
+### Calculate LBI-TAW repertoire overlap
 
 The two downloaded `.csv` files will be in the downloads bar at the bottom of your browser. (You can also find them in your Downloads folder on your computer).
 
 ![](https://i.ibb.co/XFcD1PH/Downloaded-CSVs-Bottom.png)
 
-The files contain two columns: 1) the list of classes present in the collection, and 2) the counts of those classes.
-![](https://i.ibb.co/1qP8gYB/Two-Lists-Side-By-Side.png)
+The files contain two columns: (1) the list of classes present in the collection, and (2) the counts of those classes.
 
+![](https://i.ibb.co/5xyF97w/Two-Lists-Side-By-Side.png)
 
 There are several ways to find the classes shared between the two lists. You could do it in _Excel_ with formulas. Here we will read the two lists into _R_ and use `intersect` to find the classes common to both lists.
 
-Read in the LBI and TAW csv files (*Note*: replace filepaths with your own), and store them as objects `LBI_Males` and `TAW_Males`:
+1. Read in the LBI and TAW csv files (*Note*: replace filepaths with your own), and store them as objects `LBI_Males` and `TAW_Males`:
 
 ```
 
@@ -644,25 +756,15 @@ TAW_Males <- read.csv("C:/Downloads/koe-exemplars-2019-03-07_15-27-07.csv",heade
 
 ```
 
-We only want the first column (the list of classes) from each file. Extract the first column and store as `LBI_Males_List` and `TAW_Males_List`.
+2. Now we find the the classes that are common to both files. We are only interested in the first column (the list of classes) from each file; hence the `[,1]` in the code which extracts the first column: 
 
 ```
 
-LBI_Males_List <- LBI_Males[,1]
-
-TAW_Males_List <- TAW_Males[,1]
+Shared_classes <- intersect(LBI_Males[,1], TAW_Males[,1])
 
 ```
 
-Now find the list of shared classes between the two lists:
-
-```
-
-Shared_classes <- intersect(LBI_Males_List, TAW_Males_List)```
-
-```
-
-The output looks like this:
+3. The list of shared classes is now stored in the object `Shared_classes`, which looks like this:
 
 ```
 > Shared_classes
@@ -683,13 +785,304 @@ The output looks like this:
 [29] "Pipe_Upslope_Pipe"               "Stutter"                        
 [31] "Stutter_Stutter(LBITAW+nownow)"  "Stutter_Stutter_Stutter"        
 [33] "Tink"                            "UNKNOWN"                        
-[35] "Upsqueak(cleanglass)"       
+[35] "Upsqueak(cleanglass)"           
 
 ```
 
-There are 35 Tawharanui male unit classes shared with Hauturu (34% of the male Tawharanui population repertoire; 35/104 = 34%).
+There are 35 Tawharanui male unit classes shared with Hauturu (**34%** of the male Tawharanui population repertoire; 35/104 = 34%).
 
-In other words, since colonization 66% of the unit classes sung by males at Tawharanui appear to have been innovated.
+In other words, since colonization **66%** of the unit classes sung by males at Tawharanui appear to have been innovated.
 
 
-![Male (front) and female (back) NZ bellbirds (_Anthornis melanura_)](https://i.ibb.co/ZNT7vyJ/Bellbirds-On-Stick.jpg)
+## Evaluating song structure in bellbirds
+[Back to table of contents](#table-of-contents)
+
+![](https://i.ibb.co/Z6rPBMF/Network-Headerimage.png)
+
+To help you analyse sequence structure in detail, _Mine sequence structure_ view shows the strength of association between unit classes using the cSPADE algorithm (Zaki, 2001), and produces network visualisations. 
+
+**Here we will use _Mine sequence structure_ to compare the sequence structure of male and female bellbird song on Tiritiri Matangi Island (TMI).** 
+
+First, [exactly as in previous sections](#what-is-the-overall-unit-diversity-for-male-and-female-bellbirds-across-all-seven-sites), we need to make collections (database subsets) for males and females on TMI. 
+
+### Make a subset collection for *males* on TMI:
+
+1. Go to *Unit table* view (_Classify & manage units_ > _Unit table_)
+
+2. Type `sex:M; song:TMI_` in the filter
+ 
+3. In the resulting unit table, select all rows by clicking the checkbox header
+ 
+4. Click **Make a Collection from selected units** on the controls pane
+ 
+5. Name the collection something logical and click **Set**
+
+6. Deselect all rows by unchecking the checkbox header, or pressing `Ctrl`+*`*
+
+
+
+### Make a subset collection for *females* on TMI:
+
+1. Replace the filter with `sex:F; song:TMI_`
+
+2. In the resulting unit table, select all rows by clicking the checkbox header
+
+3. Click **Make a Collection from selected units** on the controls pane
+
+4. Name the collection something logical and click **Set**
+
+5. Deselect all rows by unchecking the checkbox header, or pressing `Ctrl`+*`*
+
+
+
+### Produce cSPADE table and network for *males* on TMI:
+
+1. Click on _Mine sequence structure_ in the navigation pane. 
+
+![](https://i.ibb.co/vmkmD3m/Mine-Sequence-Structure-Button.png)
+
+
+
+2. Click on the **Current database** dropdown.
+
+3. Select your collection for TMI males, whatever you named it.
+
+![](https://i.ibb.co/4dyMJsZ/Case-Study-TMISequence2.png)
+
+
+
+You will see a table of class associations on the left, and a network visualisation on the right.
+
+![](https://i.ibb.co/QpyGwQj/c-SPADEand-Network-1.png)
+
+The cSPADE output table enumerates the strength of association for sequences of units. For details of the cSPADE algorithm see [this previous section](#insert-proper-hyperlink).
+
+The interactive network visualisation shows all the 2-unit associations from the cSPADE table. The network models the direction and strength of association between pairs of units, across a population of songs (in this case, the population consists of males on TMI). 
+
+Units are represented by nodes (the circles) which are joined by lines (edges) if the units occur _consecutively_ within songs.   The order of units is indicated by arrow direction, and strength of association between units (_lift_) is represented by edge thickness. 
+
+
+
+
+
+Again, see [this section](#) to be reminded of definitions and [this section](#) on adjusting network appearance.
+
+By default the network shows only those sequences that occur in at least 1% of songs. In this case, there are a high number of associations, leading to a cluttered network. We will increase the threshold to visualise only those associations that occur in **more than 5%** of songs.
+
+4. Type `support:>0.05` in the filter box and observe how the network is now much simpler:
+
+![](https://i.ibb.co/LpS2fYh/Case-Study-Filtering-MNetwork.png)
+
+5. Export the filtered subset of the cSPADE table by clicking **Export filtered subset (csv)** in the active controls pane:
+
+![](https://i.ibb.co/dfYWrTM/Export-Filtered-Subset.png)
+
+
+
+
+
+### Produce cSPADE table and network for *females* on TMI:
+
+We want to compare networks for males and females side-by-side, so let's duplicate the current _Koe_ browser tab to preserve the male network before we create the female network. 
+
+1. Right-click the tab then click **Duplicate** from the dropdown menu (the menu will look different in different browsers). 
+
+![](https://i.ibb.co/bRVC4qn/Duplicate-Seq-Mining-Tab.png)
+
+2. If you are using two computer monitors, drag the new tab to the second monitor, so that you can see both simultaneously. One tab will be for the male network (already produced) and the other for the female network.
+
+3. On the tab you want to produce the female network, click on the **Current database** dropdown.
+
+4. Select your collection for TMI females, whatever you named it.
+
+Similarly to the male network, at the default threshold of 1% occurrence (present in at least 1% of songs), the network is cluttered with many associations: 
+![](https://i.ibb.co/MRNhKmN/c-SPADEand-Network-Fem.png)
+
+To be comparable with the male network, we will increase the threshold to visualise only those associations that occur in **more than 5%** of songs.
+
+5. Type `support:>0.05` in the filter box
+
+![](https://i.ibb.co/2MqXCrg/Case-Study-Filtering-FNetwork.png)
+
+6. Export the filtered subset of the cSPADE table by clicking **Export filtered subset (csv)** in the active controls pane:
+
+![](https://i.ibb.co/dfYWrTM/Export-Filtered-Subset.png)
+
+### Compare male and female networks
+
+![](https://i.ibb.co/wBQNBSc/Male-Female-Network.png)
+
+
+At this threshold, the songs of both sexes contain some nodes with many connections; these unit classes (e.g. _Dragon_ in males, _Stutter_ in females) can be preceded/followed by many different classes. 
+
+Both sexes also contain nodes which are strictly preceded/followed by a certain class; for example, in males _Waah(mid+low)_ is always followed by _Dragon_, and in females _Peakwhistle(TMI)_ is always preceded by _Chiup_.  
+
+We can see that both sexes sing repeated units, represented by looped lines: 
+
+**For males**: _Dragon_, _Stutter_, _Cough(TMI+click)_ 
+**For females**: _Stutter_, _Stutter(wavey)_, _Pipe(D#[7]+)_, _Pipe(E[7])_ 
+
+A notable difference in the female network is this chain of strongly connected nodes, upper left-hand-side of the graph: 
+
+`Killem` → `Pipe(C#[7]+)` → `Upsqueak_Flatsqueak(1)` → `Downsqueak(twopart)` → `Down_Click_Stepdown` → `Stepdown(C[7]-C[6])`.
+
+The thick lines between these pairs of classes on the graph indicate high values of _lift_; that is, each two-unit association occurs much more often than would be expected by chance. Note this does not necessarily imply that the entire chain occurs in any one song, but rather that each consecutive pair is strongly associated.
+
+### Explore male cSPADE table
+
+1. Find the male cSPADE table `csv` file you previously exported. It will be in your computer's Downloads folder.
+
+2. Open it in *Excel*
+
+3. Sort the table by the **chainlength** column from lowest to highest, then secondarily by the **support** column from highest to lowest:
+
+![](https://i.ibb.co/YWzM8jN/Sort-Excel.png)
+
+
+The sorted data should look like this:
+
+![](https://i.ibb.co/TWKWYg4/Malec-SPADEin-Excel-1.png)
+
+
+These associations at the top of the table (with chain length of 1) are not true associations *per se*, as they are only one unit long. They give useful information about how the number and proportion of songs those unit classes occur in (transcount and support columns, respectively). However, confidence and lift values cannot be calculated because these require associations with two or more units (hence the nonsensical **-1** values in these columns). 
+
+`__PSEUDO_START__` and `__PSEUDO_END__` are not true classes, but mark the start and end points of the song. As every song has a start and end, both have a support of **1** (meaning they occur in 100% of songs).
+
+The third row of the table shows that `Dragon` occurs in 201 songs (transcount column), which is 51.7% of all the songs in the male TMI population (support column). By this measure it is the most prevalent male syllable class on TMI; next most prevalent are `Cough(TMI+click)` (40.1% of songs), `Downsqueak(hook)` (34.7% of songs), and so on down the list.
+
+3. Scroll down or filter the table to find associations with a chain length of 2. These are the associations visualised in the network diagram.
+
+![](https://i.ibb.co/Twdpk0X/Malec-SPADEin-Excel-2.png)
+
+
+The sequence: 
+
+`Cough(TMI+click)` ⇒ `Downsqueak(hook)`
+
+has a **support** of 0.32, which means this sequence occurs in 32% of songs. 
+
+It has a **confidence** of 0.81, which means that when `Cough(TMI+click)` occurs, `Downsqueak(hook)` comes next in 81% of songs. 
+
+It has a **lift** of 2.33, which means that `Downsqueak(hook)` follows `Cough(TMI+click)` in 2.33 times the number of songs as expected by chance.
+
+**Note**: In the notation of Zaki (2001) this association would be written
+[(`Cough(TMI+click)`)]⇒[(`Cough(TMI+click)`)(`Downsqueak(hook)`)]
+
+
+***Male song tends to start with one of four syllable types***
+
+By looking at two-unit associations beginning with `__PSEUDO_START__`, we can see which syllables tend to occur at the start of male songs:
+
+The 'sequence'
+
+`__PSEUDO_START__` ⇒ `Stutter` 
+
+has a **support** of 0.29, which means that in 29% of songs in this male population, `__PSEUDO_START__` ⇒ `Stutter` occurs (that is, `Stutter` is the starting syllable).
+
+It also has a **confidence** of 0.29, which means given `__PSEUDO_START__`, `Stutter` follows in 29% of songs (in this case, this means the same as support).
+
+It has a **lift** of 0.95, which means that `Stutter` follows `__PSEUDO_START__` in 95% as many songs as expected by chance, based on the frequency of `Stutter` in the dataset.
+
+The other three starting syllables are: 
+
+`__PSEUDO_START__` ⇒ `Cough(TMI+click)` (support=0.23, confidence=0.23, lift=0.57)
+
+`__PSEUDO_START__` ⇒ `Downsqueak(bitunder)_Pipe(low)` (support=0.10, confidence=0.10, lift=0.45)
+
+`__PSEUDO_START__` ⇒ ` Waah(rough)` (support=0.08, confidence=0.08, lift=0.30)
+
+
+***Three syllable types tend to end male song***
+
+By looking at two-unit associations ending with `__PSEUDO_END__`, we can see which syllables tend to occur at the end of male songs:
+
+`Moustache` ⇒ `__PSEUDO_END__` (support=0.12, confidence=0.81, lift=0.81)
+
+`Dragon` ⇒ `__PSEUDO_END__` (support=0.30, confidence=0.57, lift=0.57)
+
+`Cough(TMI+click)` ⇒ `__PSEUDO_END__` (support=0.12, confidence=0.29, lift=0.29)
+
+4. Scroll down the table to find associations with a chain length of 3.
+
+![](https://i.ibb.co/P9XNV13/Malec-SPADEin-Excel-3.png)
+
+The sequence: 
+
+`Trill ⇒ Dragon` ⇒ `Moustache`
+
+has a **support** of 0.08, which means this sequence occurs in 8% of songs. 
+
+It has a **confidence** of 0.86, which means that when `Trill ⇒ Dragon` occurs, `Moustache` comes next in 86% of songs. 
+
+It has a **lift** of 5.9, which means that `Moustache` follows `Trill ⇒ Dragon` in 5.9 times the number of songs as expected by chance.
+
+**Note**: In the notation of Zaki (2001) this association would be written
+[(`Trill`)(`Dragon`)]⇒[(`Trill`)(`Dragon`)(`Moustache`)]
+
+
+
+### Explore female cSPADE table
+
+1. Find the female cSPADE table `csv` file you previously exported. It will be in your computer's Downloads folder.
+
+2. Open it in *Excel*
+
+3. Sort the table by the **chainlength** column from lowest to highest, then secondarily by the **support** column from highest to lowest:
+
+![](https://i.ibb.co/YWzM8jN/Sort-Excel.png)
+
+
+The sorted data should look like this:
+
+![](https://i.ibb.co/Y0Rj4Qv/Femalec-SPADEin-Excel-1.png)
+
+The third row of the table shows that `Stutter` occurs in 129 songs (transcount column), which is 93.4% of all the songs in the female TMI population (support column). By this measure it is the most prevalent female syllable class on TMI (compared to 51.7% for the most prevalent class in males).
+
+The next most prevalent female classes are `Chiup` (59.4% of songs), `Downcurve(doublevoiced)` (36.2% of songs), and so on down the list.
+
+3. Scroll down to find associations with a chain length of 2. These are the associations visualised in the network diagram.
+
+![](https://i.ibb.co/yyKCWr8/Femalec-SPADEin-Excel-2.png)
+
+Here we can see the importance of `Stutter` syllable types for the structure of female bellbird song.
+
+***Stutter almost always starts female songs***
+
+`__PSEUDO_START__` ⇒ `Stutter`
+
+has a **support** of 0.91, which means that in 91% of songs in this population, `Stutter` is the starting syllable.
+
+It also has a **confidence** of 0.91, which means given the start of a song (`__PSEUDO_START__`), `Stutter` follows in 91% of cases.
+
+It has a **lift** of 0.97, which means that `Stutter` follows `__PSEUDO_START__` 97% as often as expected by chance.
+
+
+
+
+***Stutter tends to repeat in female songs***
+
+`Stutter` ⇒ `Stutter` is common (support=0.85, confidence=0.91, lift=0.97).
+
+In fact, if we scroll down the table we see that `Stutter` is commonly repeated many times:
+
+![](https://i.ibb.co/9whfNJ9/Femalec-SPADEin-Excel-3.png)
+
+For example, 
+
+`Stutter ⇒ Stutter ⇒ Stutter ⇒ Stutter ⇒ Stutter ⇒ Stutter` ⇒ `Stutter` 
+
+occurs in 29% of songs
+
+`Stutter ⇒ Stutter ⇒ Stutter ⇒ Stutter ⇒ Stutter ⇒ Stutter ⇒ Stutter ⇒ Stutter` ⇒ `Stutter`
+
+occurs in 15% of songs.
+
+
+***Stutter sometimes ends female songs***
+
+`Stutter` ⇒ `__PSUEDO_END__` occurs in 38% of songs (support=0.38, confidence=0.40, lift=0.40).
+
+
+## Tutorial conclusions
+These examples have illustrated a few of the analyses possible with *Koe*.
+

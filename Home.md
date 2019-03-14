@@ -2,10 +2,10 @@
 
 Table of Contents
 =================
-- [What is _Koe_?](#what-is--koe--)
-- [Why use _Koe_?](#why-use--koe--)
-- [Overview of _Koe_ workflow](#overview-of--koe--workflow)
-- [Navigating _Koe_](#navigating--koe-)
+- [What is _Koe_?](#what-is-koe)
+- [Why use _Koe_?](#why-use-koe)
+- [Overview of _Koe_ workflow](#overview-of-koe-workflow)
+- [Navigating _Koe_](#navigating-koe-)
 - [Create an account](#create-an-account)
 - [Create a new database](#create-a-new-database)
 - [Add collaborators to a database](#add-collaborators-to-a-database)
@@ -28,7 +28,7 @@ Table of Contents
 - [Exporting your data](#exporting-your-data)
 - [Copy songs to another database](#copy-songs-to-another-database)
 - [Make database subsets (collections)](#make-database-subsets--collections-)
-- [Analysis Tutorial: Case Study of NZ bellbird song](#analysis-tutorial--case-study-of-nz-bellbird-song)
+- [Analysis Tutorial: Case Study of NZ bellbird song](#analysis-tutorial-case-study-of-nz-bellbird-song)
     + [Getting started](#getting-started)
     + [Trying out the filter](#trying-out-the-filter)
   * [What is the overall unit diversity for male and female bellbirds across all seven sites?](#what-is-the-overall-unit-diversity-for-male-and-female-bellbirds-across-all-seven-sites-)

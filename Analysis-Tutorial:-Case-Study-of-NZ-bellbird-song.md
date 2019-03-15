@@ -567,15 +567,12 @@ occurs in 15% of songs.
 # Tutorial conclusions
 [Back to table of contents](#table-of-contents)
 
-These examples have illustrated a some simple ways to assess unit repertoire size and repertoire sharing, and demonstrated how to examine sequence structure using the cSPADE algorithm and network visualisations.  _Koe_ enables other kinds of analyses too, especially by exporting the data from each view for use in external programs.
+These examples have illustrated a some simple ways to assess unit repertoire size and repertoire sharing, and demonstrated how to examine sequence structure using the cSPADE algorithm and network visualisations. Data exported from _Koe_ enable many more kinds of analyses in other software. 
 
-Some more examples of the types of questions you could answer using the classification data from _Koe_ in combination with other software like *Excel* or *R*:
+For example:
 
-* **What is the distribution of gap lengths between units in songs?**
+* *EstimateS* ([http://viceroy.eeb.uconn.edu/estimates/](http://viceroy.eeb.uconn.edu/estimates/)) can be used to estimate total unit richness in a population by robustly extrapolating from the _Koe_ classification data. 
 
-* **Do males or females have higher number of unit types per song?**
+* From the unit features extracted by _Koe_, distributions of unit features could be plotted in *R* or *Python* and compared between groups
 
-* **Does the degree of unit sharing between sites depend on geographic distance?**
-
-
-
+* In _Excel_ unusual syntax could be identified in the cSPADE table as one means of identifying potential classification errors

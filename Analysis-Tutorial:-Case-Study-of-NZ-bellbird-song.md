@@ -2,31 +2,7 @@
 
 Table of Contents
 ======================
-- [Analysis Tutorial: Case Study of NZ bellbird song](#analysis-tutorial-case-study-of-nz-bellbird-song)
-    + [Getting started](#getting-started)
-    + [Trying out the filter](#trying-out-the-filter)
-  * [What is the overall unit diversity for male and female bellbirds across all seven sites?](#what-is-the-overall-unit-diversity-for-male-and-female-bellbirds-across-all-seven-sites-)
-    + [Find the total number of classes](#find-the-total-number-of-classes)
-    + [Make a database subset for males](#make-a-database-subset-for-males)
-    + [Make a database subset for females](#make-a-database-subset-for-females)
-    + [Find how many classes are sung by males](#find-how-many-classes-are-sung-by-males)
-    + [Find how many classes are sung by females](#find-how-many-classes-are-sung-by-females)
-    + [Calculating repertoire overlap](#calculating-repertoire-overlap)
-  * [How many male unit types are now shared between Tawharanui and source population Hauturu?](#how-many-male-unit-types-are-now-shared-between-tawharanui-and-source-population-hauturu-)
-    + [Make a subset for males on LBI](#make-a-subset-for-males-on-lbi)
-    + [Make a subset for males on TAW](#make-a-subset-for-males-on-taw)
-    + [Find repertoire size for males on LBI](#find-repertoire-size-for-males-on-lbi)
-    + [Find repertoire size for males on TAW](#find-repertoire-size-for-males-on-taw)
-    + [Calculate LBI-TAW repertoire overlap](#calculate-lbi-taw-repertoire-overlap)
-  * [Evaluating song structure in bellbirds](#evaluating-song-structure-in-bellbirds)
-    + [Make a subset collection for *males* on TMI:](#make-a-subset-collection-for--males--on-tmi-)
-    + [Make a subset collection for *females* on TMI:](#make-a-subset-collection-for--females--on-tmi-)
-    + [Produce cSPADE table and network for *males* on TMI:](#produce-cspade-table-and-network-for-males-on-tmi-)
-    + [Produce cSPADE table and network for *females* on TMI:](#produce-cspade-table-and-network-for-females-on-tmi-)
-    + [Compare male and female networks](#compare-male-and-female-networks)
-    + [Explore male cSPADE table](#explore-male-cspade-table)
-    + [Explore female cSPADE table](#explore-female-cspade-table)
-  * [Tutorial conclusions](#tutorial-conclusions)
+
 
 
 # Analysis Tutorial: Case Study of NZ bellbird song
@@ -35,7 +11,7 @@ Table of Contents
 
 Here we give a detailed walk-through tutorial of the analyses performed in Fukuzawa et al. (2019) [URL OF PAPER HERE]. 
 
-### Getting started
+## Getting started
 
 To follow along in *Koe* with the same dataset:
 
@@ -64,7 +40,7 @@ You have now loaded the label data for the units in the database and will be abl
 
 
 
-### Trying out the filter
+## Trying out the filter
 
 1. Navigate to _Unit table_ view (_Classify & manage units_ > _Unit table_) 
 
@@ -78,11 +54,11 @@ Data can be explored quickly using Koe's filter, which can combine different cri
 
 **Below, we use the filter to compare male and female unit diversity across the whole metapopulation, then between males at two sites.** 
 
-## What is the overall unit diversity for male and female bellbirds across all seven sites? 
+# What is the overall unit diversity for male and female bellbirds across all seven sites? 
 
 [Back to table of contents](#table-of-contents)
 
-### Find the total number of classes
+## Find the total number of classes
 
 *Exemplars* view (*Classify & manage units* > *Exemplars*) displays the catalogue of unit classes, with a count of classes top left (where the arrow is pointing). This reveals **754** fine-scale classes in total: 
 
@@ -90,7 +66,7 @@ Data can be explored quickly using Koe's filter, which can combine different cri
 
 **Now we want to see how many of the 754 are sung by males, how many by females, and how many are shared between the sexes.**
 
-### Make a database subset for males
+## Make a database subset for males
 
 Make subset 'collections' by sex as follows:
 
@@ -117,7 +93,7 @@ Make subset 'collections' by sex as follows:
 
 7. **Deselect** the selected rows by clicking the checkbox header or typing `ctrl`+*`*.
 
-### Make a database subset for females
+## Make a database subset for females
 
 Make a subset for units sung by *females* in exactly the same way: 
 
@@ -134,7 +110,7 @@ Make a subset for units sung by *females* in exactly the same way:
 6. **Deselect** the selected rows by clicking the checkbox header or typing `ctrl`+*`*.
 
 
-### Find how many classes are sung by males
+## Find how many classes are sung by males
 
 Go back to *Exemplars* view (_Classify & manage units_>_Exemplars_). 
 
@@ -147,18 +123,18 @@ The class count at the top left (where the arrow is pointing) shows there are **
 ![](https://i.ibb.co/nQLTxNS/Case-Study-Diversity-All-Mal.png)
 
 
-### Find how many classes are sung by females
+## Find how many classes are sung by females
 Repeat the process for the female subset. The class count shows there are **415** fine-scale classes for females:
 
 ![](https://i.ibb.co/71kmqch/Case-Study-Diversity-All-Fem.png)
 
-### Calculating repertoire overlap
+## Calculating repertoire overlap
 
 If there are **754** fine-scale classes overall, with **517** sung by males and **415** sung by females, there must be **178** (24%) sung by both (517 + 415 – 754 = 178).
 
 Here's another slightly more involved question:
 
-## How many male unit types are now shared between Tawharanui and source population Hauturu?
+# How many male unit types are now shared between Tawharanui and source population Hauturu?
 [Back to table of contents](#table-of-contents)
 
 ![](https://i.ibb.co/KsVqhL2/LBI-TAW-Headerimage.png)
@@ -169,7 +145,7 @@ We will do this for males.
 
 **Note:** All our songs have filenames that start with a three-character site name (`LBI` and `TAW` in this case) followed by an `_`. We use this feature to filter for songs from different sites.
 
-### Make a subset for males on LBI
+## Make a subset for males on LBI
 First we will go to *Unit table* view (_Classify & manage units_ > _Unit table_) and make a 'collection' containing units sung by males from LBI:
 
 1. Type `sex:M; song:LBI_` in the filter.
@@ -188,7 +164,7 @@ First we will go to *Unit table* view (_Classify & manage units_ > _Unit table_)
 5. Deselect all rows by unchecking the checkbox header, or pressing `Ctrl`+*`*
 
 
-### Make a subset for males on TAW
+## Make a subset for males on TAW
 
 1. Replace the filter with `sex:M; song:TAW_`
 
@@ -203,7 +179,7 @@ First we will go to *Unit table* view (_Classify & manage units_ > _Unit table_)
 
 5. Deselect all rows by unchecking the checkbox header, or pressing `Ctrl`+*`*.
 
-### Find repertoire size for males on LBI
+## Find repertoire size for males on LBI
 
 To find the repertoire size of the male LBI collection, go to *Exemplars* view (*Classify & manage units* > *Exemplars*):
 
@@ -222,7 +198,7 @@ To find the repertoire size of the male LBI collection, go to *Exemplars* view (
 
 
 
-### Find repertoire size for males on TAW
+## Find repertoire size for males on TAW
 
 Open the Tawharanui (TAW) male collection in *Exemplars* view (*Classify & manage units > Exemplars*) exactly as previous:
 
@@ -239,7 +215,7 @@ Open the Tawharanui (TAW) male collection in *Exemplars* view (*Classify & manag
 
 ![](https://i.ibb.co/mNRnGfq/Export-Entire-Table-with-Clickerhand.png)
 
-### Calculate LBI-TAW repertoire overlap
+## Calculate LBI-TAW repertoire overlap
 
 The two downloaded `.csv` files will be in the downloads bar at the bottom of your browser. (You can also find them in your Downloads folder on your computer).
 
@@ -299,7 +275,7 @@ There are 35 Tawharanui male unit classes shared with Hauturu (**34%** of the ma
 In other words, since colonization **66%** of the unit classes sung by males at Tawharanui appear to have been innovated.
 
 
-## Evaluating song structure in bellbirds
+# Evaluating song structure in bellbirds
 [Back to table of contents](#table-of-contents)
 
 ![](https://i.ibb.co/Z6rPBMF/Network-Headerimage.png)
@@ -310,7 +286,7 @@ To help you analyse sequence structure in detail, _Mine sequence structure_ view
 
 First, [exactly as in previous sections](#what-is-the-overall-unit-diversity-for-male-and-female-bellbirds-across-all-seven-sites), we need to make collections (database subsets) for males and females on TMI. 
 
-### Make a subset collection for *males* on TMI:
+## Make a subset collection for *males* on TMI:
 
 1. Go to *Unit table* view (_Classify & manage units_ > _Unit table_)
 
@@ -326,7 +302,7 @@ First, [exactly as in previous sections](#what-is-the-overall-unit-diversity-for
 
 
 
-### Make a subset collection for *females* on TMI:
+## Make a subset collection for *females* on TMI:
 
 1. Replace the filter with `sex:F; song:TMI_`
 
@@ -340,7 +316,7 @@ First, [exactly as in previous sections](#what-is-the-overall-unit-diversity-for
 
 
 
-### Produce cSPADE table and network for *males* on TMI:
+## Produce cSPADE table and network for *males* on TMI:
 
 1. Click on _Mine sequence structure_ in the navigation pane. 
 
@@ -386,7 +362,7 @@ By default the network shows only those sequences that occur in at least 1% of s
 
 
 
-### Produce cSPADE table and network for *females* on TMI:
+## Produce cSPADE table and network for *females* on TMI:
 
 We want to compare networks for males and females side-by-side, so let's duplicate the current _Koe_ browser tab to preserve the male network before we create the female network. 
 
@@ -413,7 +389,7 @@ To be comparable with the male network, we will increase the threshold to visual
 
 ![](https://i.ibb.co/dfYWrTM/Export-Filtered-Subset.png)
 
-### Compare male and female networks
+## Compare male and female networks
 
 ![](https://i.ibb.co/wBQNBSc/Male-Female-Network.png)
 
@@ -433,7 +409,7 @@ A notable difference in the female network is this chain of strongly connected n
 
 The thick lines between these pairs of classes on the graph indicate high values of _lift_; that is, each two-unit association occurs much more often than would be expected by chance. Note this does not necessarily imply that the entire chain occurs in any one song, but rather that each consecutive pair is strongly associated.
 
-### Explore male cSPADE table
+## Explore male cSPADE table
 
 1. Find the male cSPADE table `csv` file you previously exported. It will be in your computer's Downloads folder.
 
@@ -526,7 +502,7 @@ It has a **lift** of 5.9, which means that `Moustache` follows `Trill ⇒ Dragon
 
 
 
-### Explore female cSPADE table
+## Explore female cSPADE table
 
 1. Find the female cSPADE table `csv` file you previously exported. It will be in your computer's Downloads folder.
 
@@ -588,7 +564,7 @@ occurs in 15% of songs.
 `Stutter` ⇒ `__PSUEDO_END__` occurs in 38% of songs (support=0.38, confidence=0.40, lift=0.40).
 
 
-## Tutorial conclusions
+# Tutorial conclusions
 [Back to table of contents](#table-of-contents)
 
 These examples have illustrated a some simple ways to assess unit repertoire size and repertoire sharing, and demonstrated how to examine sequence structure using the cSPADE algorithm and network visualisations.  _Koe_ enables other kinds of analyses too, especially by exporting the data from each view for use in external programs.
@@ -600,7 +576,6 @@ Some more examples of the types of questions you could answer using the classifi
 * **Do males or females have higher number of unit types per song?**
 
 * **Does the degree of unit sharing between sites depend on geographic distance?**
-
 
 
 

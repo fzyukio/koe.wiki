@@ -30,6 +30,7 @@ Table of Contents
 - [Make database subsets (collections)](#make-database-subsets--collections-)
 - [[Analysis Tutorial: Case Study of NZ bellbird song]]
 
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 # What is _Koe_?
 [Back to table of contents](#table-of-contents)

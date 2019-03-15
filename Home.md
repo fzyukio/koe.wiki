@@ -47,8 +47,8 @@ Table of Contents
   * [Evaluating song structure in bellbirds](#evaluating-song-structure-in-bellbirds)
     + [Make a subset collection for *males* on TMI:](#make-a-subset-collection-for--males--on-tmi-)
     + [Make a subset collection for *females* on TMI:](#make-a-subset-collection-for--females--on-tmi-)
-    + [Produce cSPADE table and network for *males* on TMI:](#produce-cspade-table-and-network-for--males--on-tmi-)
-    + [Produce cSPADE table and network for *females* on TMI:](#produce-cspade-table-and-network-for--females--on-tmi-)
+    + [Produce cSPADE table and network for *males* on TMI:](#produce-cspade-table-and-network-for-males-on-tmi-)
+    + [Produce cSPADE table and network for *females* on TMI:](#produce-cspade-table-and-network-for-females-on-tmi-)
     + [Compare male and female networks](#compare-male-and-female-networks)
     + [Explore male cSPADE table](#explore-male-cspade-table)
     + [Explore female cSPADE table](#explore-female-cspade-table)
@@ -63,7 +63,7 @@ _Koe_ (Japanese for 'voice') is web-based software for analysing animal vocalisa
 
 You can use it on any device at [koe.io.ac.nz](https://koe.io.ac.nz), which makes it ideal for collaboration, education, and citizen science. For a quick overview and demonstration of program features, see [this video](https://www.youtube.com/watch?v=0RaLAJim_PA):
 
-[![Koe overview video](https://img.youtube.com/vi/0RaLAJim_PA/0.jpg)](https://www.youtube.com/watch?v=0RaLAJim_PA)
+![Koe overview video](https://img.youtube.com/vi/0RaLAJim_PA/0.jpg)](https://www.youtube.com/watch?v=0RaLAJim_PA)
 
 # Why use _Koe_?
 [Back to table of contents](#table-of-contents)
@@ -103,6 +103,7 @@ We designed the _Koe_  workflow to be intuitive and flexible. Here is a suggeste
 
 * **Export data** from any program view as csv.
 
+
 # Navigating _Koe_
 [Back to table of contents](#table-of-contents)
 
@@ -113,12 +114,15 @@ In _Koe_, on the left of the screen is a sidebar with program controls. At the t
 # Create an account
 [Back to table of contents](#table-of-contents)
 
-Go to koe.io.ac.nz, click on **sign up to register an account**. Use invitation code `FRIEND-OF-KOE`.
+Go to [koe.io.ac.nz](https://koe.io.ac.nz), click on **sign up** to register an account. 
 
 
-![](https://i.ibb.co/LJrxG0Q/Sign-Up-Clicker.png)
- 
-![](https://i.ibb.co/djYwTSj/Sign-Up-Code.png)
+![](https://i.ibb.co/Svw16Pm/Sign-Up-Clicker.png)
+
+ Use invitation code `FRIEND-OF-KOE`.
+ Choose a username, input your name and email address for purposes of _Koe_ support correspondence, and choose a password. (We will never share your information with anyone).
+  
+![](https://i.ibb.co/3TRQ167/Sign-Up-Code.png)
 
 
 # Create a new database
@@ -132,7 +136,20 @@ Under Manage your database, click **New database** to create a new database.
 # Add collaborators to a database
 [Back to table of contents](#table-of-contents)
 
-You can add collaborators at any stage. Under Manage your database (1), choose a database (2), click **Add collaborator** (3) and type the _Koe_ username or _Koe_ account email address of your intended collaborator. Once added, you can set their permission level by double-clicking the **Permission** cell next to their username (4). From lowest to highest permission level: View, Annotate, Import data, Copy files, Add files, Modify segmentation, Delete files, Assign user. Each subsequent permission level extends the permissions of the previous level as per the table below:
+You can add collaborators at any stage. 
+
+1. Click on _Manage your database_.
+
+2.  Select the round checkbox of the database you want to add collaborators to.
+
+3. Click **Add collaborator** and Type the _Koe_ username or _Koe_ account email address of your intended collaborator. 
+
+4. Once added, you can set their permission level by double-clicking the **Permission** cell next to their username. 
+
+![](https://i.ibb.co/drg4pMf/Manage-Database-Add-Collaborators.png)
+
+
+From lowest to highest permission level: View, Annotate, Import data, Copy files, Add files, Modify segmentation, Delete files, Assign user. Each subsequent permission level extends the permissions of the previous level as per the table below:
 
 Level|Permissions
 ---|---
@@ -146,20 +163,18 @@ Delete files|User can delete files, modify segmentation, add files, copy files, 
 Assign user|User can assign additional users, delete files, modify segmentation, add files, copy files, import, view and annotate data
 
 
- 
-
-![](https://i.ibb.co/drg4pMf/Manage-Database-Add-Collaborators.png)
-
 # Set database restore points
 [Back to table of contents](#table-of-contents)
 
 Changes are saved to the database as soon as they happen. If you want to be able to revert to a previous state you will want to save database restore points. 
 
-Under **Manage your database**, select the database you want to set a restore point for, then click **Quick save** or **Full save** to create a restore point. **Quick save** saves label data associated with each unit. **Full save** saves both label data and segmentation start/end points.
+1. Click on _Manage your database_.
 
-Please note that restore points do not affect which songs are in the database or which units are segmented. For example, if you make a save and then delete songs, reverting will not restore the songs to the database. Similarly, if you add songs, reverting will not remove the added songs. In the same way, if you add/delete units, reverting will not remove/restore the segmentation. What reverting _will_ do is restore the label data and (for a full save) the segmentation start/end points for *currently existing* units.
+2. Select the round checkbox of the database you want to set a restore point for.
 
-If you want to preserve all aspects of a database at a certain point, like a traditional 'Save As', then copy everything to a new database, as described in **Copy songs to another database** below.  
+3. Click **Quick save** or **Full save** at the bottom of the window to create a restore point. **Quick save** saves label data associated with each unit. **Full save** saves both label data and segmentation start/end points.
+
+***Please note*** that restore points do not affect which songs are in the database or which units are segmented. For example, if you make a save and then delete songs, reverting will not restore the songs to the database. Similarly, if you add songs, reverting will not remove the added songs. In the same way, if you add/delete units, reverting will not remove/restore the segmentation. What reverting _will_ do is restore the label data and (for a full save) the segmentation start/end points for *currently existing* units. If you want to preserve all aspects of a database at a certain point, like a traditional 'Save As', then copy everything to a new database, as described in [Copy songs to another database](#copy-songs-to-another-database) below.  
 
 
 # Upload songs
@@ -175,42 +190,74 @@ For raw recordings that need to be divided into songs, see next step.
 # Upload raw recordings and divide into songs
 [Back to table of contents](#table-of-contents)
 
-On the navigation pane, click **Upload & split raw recording** to upload a raw recording and divide it into song selections. 
- 
+To upload a raw recording and divide it into song selections, do the following: 
+
+On the navigation pane, click *Upload & split raw recording*
+
+1. In the **Upload raw recording** dialogue box, Click **Upload (WAV only)**
+
+2. Select the recording you want to upload
+
+3. Click **Open**
+
 ![](https://i.ibb.co/m67XVZS/Upload-Raw1.png)
 
-After selecting a file to upload, an **Upload raw recording** dialogue appears with **Track name** and **Record date** fields. The track name is automatically filled in based on the wav file name. For example, `Raw_Recording_001.wav` will by default appear as `Raw_Recording_001`. You can modify the track name if you wish by clicking in this field (4). By default, the record date is set as the date of recording upload to _Koe_. Click the field to modify the date (5). Then click **Submit track info** (6).
+After selecting a file to upload, an **Upload raw recording** dialogue appears with **Track name** and **Record date** fields. The track name is automatically filled in based on the `wav` filename. For example, `Raw_Recording_001.wav` will by default appear as `Raw_Recording_001`. 
+
+4. Click in the **Track name** field to modify the track name, if you wish. 
+
+5. Click in the **Record date** field to modify the date. By default, the record date is set as the date of recording upload to _Koe_. 
+
+6. Click **Submit track info**.
 
 
 ![](https://i.ibb.co/sW1HrHS/Upload-Raw-Recording-Date-Screen.png)
 
-For recordings with more than one channel, select the desired channel (7). Play the recording with the playback controls (8), looking for songs to segment. To play from the beginning, click **Play** button. You can also play from a specific timepoint by clicking that point (9), then clicking **Play**. Adjust spectrogram zoom (10), colour map (11), playback speed (12) and spectrogram contrast (13) with the controls below the spectrogram. 
+7. For recordings with more than one channel, select the desired channel. 
+
+8. Play the recording with the playback controls, looking for songs to segment. To play from the beginning, click **Play** button. 
+
+9. You can also play from a specific timepoint by clicking that point, then clicking **Play**. 
+
+With the controls beneath the spectrogram, you can:
+
+10. Adjust spectrogram zoom.
+
+11. Adjust spectrogram colour map. 
+
+12. Adjust playback speed.
+
+13. Adjust spectrogram contrast.
 
  
 ![](https://i.ibb.co/TbM0kvF/Split-Raw-Ver2.png)
 
-To create a song selection simply drag over the spectrogram to create a selection box (14). 
+14. To create a song selection simply drag over the spectrogram to create a selection box. 
 
 ![](https://i.ibb.co/zZv1WcG/Click-and-Drag-song-sel.png)
+
 Click the selection box to play it. Adjust the selection box endpoints by holding `Shift` and dragging the box handles that appear.
  
-For each selection you make, a row appears in the table beneath. Fill in annotation columns as desired (15) by double-clicking.  
+For each selection you make, a row appears in the table beneath. 
+
+15. Fill in annotation columns as desired by double-clicking in those cells.  
  
 ![](https://i.ibb.co/tbsN2zP/Naming-Scheme-And-Annot.png)
 
-You can set an automatic naming scheme (16) for segmented songs. Click the **Naming pattern** box to create a naming scheme with any combination of the following components: `Track name`, `Year`, `Month`, `Day`, `Order`. You can also add custom components to the scheme, such as text strings, if you wish. Click **Rename all** to apply the naming scheme to all existing song selections.
+16. You can set an automatic naming scheme for segmented songs. Click the **Naming pattern** box to create a naming scheme with any combination of the following components: `Track name`, `Year`, `Month`, `Day`, `Order`. You can also add custom components to the scheme, such as text strings, if you wish. Click **Rename all** to apply the naming scheme to all existing song selections.
 
-Once you’ve finished making song selections, click **Save** to upload the songs to the database. The raw recording will not be saved, only songs – so make sure you finish partitioning all songs in one go.
+17. Once you’ve finished making song selections, click **Save** to upload the songs to the database. The raw recording will not be saved, only songs – so make sure you finish partitioning all songs in one go.
 
 # Segment songs into units
 [Back to table of contents](#table-of-contents)
 
-On the navigation pane, click **View all songs**. You will see your list of songs; click on a song filename to open the song. 
+On the navigation pane, click *View all songs*. You will see your list of songs; click on a song filename to open the song. 
  
 ![](https://i.ibb.co/fvvjKJ5/Click-a-filename.png)
 
 Much like the previous program view, you can play the song and adjust spectrogram appearance and playback speed. Drag over units on the spectrogram to segment. Mouse over a selection box to highlight that unit’s row in the table. Click a selection box for playback. Fill in annotation columns as desired. Then click **Save segmentation** to save to the database.
-You can return to this view to alter segmentation at any time.
+
+***You can return to this view to alter segmentation at any time***.
 
  
 ![](https://i.ibb.co/X7S5V6G/Segmentation-view.png)
@@ -218,15 +265,23 @@ You can return to this view to alter segmentation at any time.
 # Extract unit features
 [Back to table of contents](#table-of-contents)
 
-You can extract a wide array of acoustic features from units. These features are used to calculate unit similarity, which is used for constructing ordination and calculating similarity indices. You can also export extracted features as a data matrix (csv).
+You can extract a wide array of acoustic features from units. These features are used to calculate unit similarity, which is used for constructing ordination and calculating similarity indices. You can also export extracted features as a data matrix (`csv` file).
 
-Under **Extract features and compare > Extract unit features**, select the desired set of features and aggregation methods, type a name for the data matrix (e.g. “All features”) then click **Submit**. 
+Go to *Extract features and compare* > *Extract unit features*, then:
+
+1. Select the desired set of features (if in doubt, tick all of them to start with).
+
+2. Select the desired set of aggregation methods (see below for explanation).
+
+3. Type a name for the data matrix (e.g. “All features”). 
+
+4. Click **Submit**. 
 
  ![](https://i.ibb.co/TczFB5s/Choosing-Feature-Set3.png)
 
 The _Koe_ server will process your request and send a notification email when your extraction job finishes. (Typically this will take only a minute or two). You can see what sets of features you have previously extracted under the Existing data matrices dropdown in this view.
 
-Here are the features offered, with descriptions of each (coming soon): 
+Here are the features offered, with descriptions of each (*coming soon*): 
 
 Feature | Description
 --- | ---
@@ -273,7 +328,9 @@ Divcon_3_mean|
 Divcon_5_mean|
 Divcon_7_mean|	
 
-To export extracted feature matrices as `.csv` for external use, click **Export measurements**.
+To export extracted feature matrices as `csv` for external use, click **Download**. 
+
+***If your dataset is very big, you will need a lot of free RAM for this to work. For example, with 21k units, you will need at least 8 GB of free RAM***.
 
 # Construct ordination
 [Back to table of contents](#table-of-contents)
@@ -1080,12 +1137,15 @@ occurs in 15% of songs.
 ## Tutorial conclusions
 [Back to table of contents](#table-of-contents)
 
-These examples have illustrated a some simple ways to assess unit repertoire size and repertoire sharing, and demonstrated how to examine sequence structure using the cSPADE algorithm and network visualisations.  _Koe_ enables other kinds of analyses too, especially by exporting the data from each view for use in external programs.
+These examples have illustrated a some simple ways to assess unit repertoire size and repertoire sharing, and demonstrated how to examine sequence structure using the cSPADE algorithm and network visualisations. Data exported from _Koe_ enable many more kinds of analyses in other software. 
 
-Some more examples of the types of questions you could answer using the classification data from _Koe_ in combination with other software like *Excel* or *R*:
+For example:
 
-* **What is the distribution of gap lengths between units in songs?**
+* *EstimateS* ([http://viceroy.eeb.uconn.edu/estimates/](http://viceroy.eeb.uconn.edu/estimates/)) can be used to estimate total unit richness in a population by robustly extrapolating from the _Koe_ classification data. 
 
-* **Do males or females have higher number of unit types per song?**
+* From the unit features extracted by _Koe_, distributions of unit features could be plotted in *R* or *Python* and compared between groups
 
-* **Does the degree of unit sharing between sites depend on geographic distance?**
+* In _Excel_ unusual syntax could be identified in the cSPADE table as one means of identifying potential classification errors
+
+
+

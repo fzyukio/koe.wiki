@@ -2,7 +2,7 @@
 
 Table of Contents
 ======================
-- [Analysis Tutorial: Case Study of NZ bellbird song](#analysis-tutorial--case-study-of-nz-bellbird-song)
+- [Analysis Tutorial: Case Study of NZ bellbird song](#analysis-tutorial-case-study-of-nz-bellbird-song)
   * [Getting started](#getting-started)
   * [Trying out the filter](#trying-out-the-filter)
 - [What is the overall unit diversity for male and female bellbirds across all seven sites?](#what-is-the-overall-unit-diversity-for-male-and-female-bellbirds-across-all-seven-sites-)
@@ -19,10 +19,10 @@ Table of Contents
   * [Find repertoire size for males on TAW](#find-repertoire-size-for-males-on-taw)
   * [Calculate LBI-TAW repertoire overlap](#calculate-lbi-taw-repertoire-overlap)
 - [Evaluating song structure in bellbirds](#evaluating-song-structure-in-bellbirds)
-  * [Make a subset collection for *males* on TMI:](#make-a-subset-collection-for--males--on-tmi-)
-  * [Make a subset collection for *females* on TMI:](#make-a-subset-collection-for--females--on-tmi-)
-  * [Produce cSPADE table and network for *males* on TMI:](#produce-cspade-table-and-network-for--males--on-tmi-)
-  * [Produce cSPADE table and network for *females* on TMI:](#produce-cspade-table-and-network-for--females--on-tmi-)
+  * [Make a subset collection for *males* on TMI:](#make-a-subset-collection-for-males-on-tmi-)
+  * [Make a subset collection for *females* on TMI:](#make-a-subset-collection-for-females-on-tmi-)
+  * [Produce cSPADE table and network for *males* on TMI:](#produce-cspade-table-and-network-for-males-on-tmi-)
+  * [Produce cSPADE table and network for *females* on TMI:](#produce-cspade-table-and-network-for-females-on-tmi-)
   * [Compare male and female networks](#compare-male-and-female-networks)
   * [Explore male cSPADE table](#explore-male-cspade-table)
   * [Explore female cSPADE table](#explore-female-cspade-table)

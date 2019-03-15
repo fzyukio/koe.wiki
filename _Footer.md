@@ -1,1 +1,1 @@
-Information lacking? Contact us via the contact form on the Koe website ([koe.io.ac.nz](https://koe.io.ac.nz))
+Information lacking? Contact us via the contact form on the Koe website ([koe.io.ac.nz/contact-us](https://koe.io.ac.nz/contact-us))

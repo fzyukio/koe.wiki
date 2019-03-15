@@ -3,7 +3,6 @@
 
 Table of Contents
 ======================
-- [Analysis Tutorial: Case Study of NZ bellbird song](#analysis-tutorial-case-study-of-nz-bellbird-song)
   * [Getting started](#getting-started)
   * [Trying out the filter](#trying-out-the-filter)
 - [What is the overall unit diversity for male and female bellbirds across all seven sites?](#what-is-the-overall-unit-diversity-for-male-and-female-bellbirds-across-all-seven-sites-)
@@ -30,8 +29,6 @@ Table of Contents
 - [Tutorial conclusions](#tutorial-conclusions)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
-# Analysis Tutorial: Case Study of NZ bellbird song
 
 Here we give a detailed walk-through tutorial of the analyses performed in Fukuzawa et al. (2019) [URL OF PAPER HERE]. 
 

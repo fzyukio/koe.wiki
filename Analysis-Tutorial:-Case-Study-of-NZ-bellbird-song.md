@@ -1,5 +1,36 @@
+Table of Contents
+======================
+- [Analysis Tutorial: Case Study of NZ bellbird song](#analysis-tutorial-case-study-of-nz-bellbird-song)
+    + [Getting started](#getting-started)
+    + [Trying out the filter](#trying-out-the-filter)
+  * [What is the overall unit diversity for male and female bellbirds across all seven sites?](#what-is-the-overall-unit-diversity-for-male-and-female-bellbirds-across-all-seven-sites-)
+    + [Find the total number of classes](#find-the-total-number-of-classes)
+    + [Make a database subset for males](#make-a-database-subset-for-males)
+    + [Make a database subset for females](#make-a-database-subset-for-females)
+    + [Find how many classes are sung by males](#find-how-many-classes-are-sung-by-males)
+    + [Find how many classes are sung by females](#find-how-many-classes-are-sung-by-females)
+    + [Calculating repertoire overlap](#calculating-repertoire-overlap)
+  * [How many male unit types are now shared between Tawharanui and source population Hauturu?](#how-many-male-unit-types-are-now-shared-between-tawharanui-and-source-population-hauturu-)
+    + [Make a subset for males on LBI](#make-a-subset-for-males-on-lbi)
+    + [Make a subset for males on TAW](#make-a-subset-for-males-on-taw)
+    + [Find repertoire size for males on LBI](#find-repertoire-size-for-males-on-lbi)
+    + [Find repertoire size for males on TAW](#find-repertoire-size-for-males-on-taw)
+    + [Calculate LBI-TAW repertoire overlap](#calculate-lbi-taw-repertoire-overlap)
+  * [Evaluating song structure in bellbirds](#evaluating-song-structure-in-bellbirds)
+    + [Make a subset collection for *males* on TMI:](#make-a-subset-collection-for--males--on-tmi-)
+    + [Make a subset collection for *females* on TMI:](#make-a-subset-collection-for--females--on-tmi-)
+    + [Produce cSPADE table and network for *males* on TMI:](#produce-cspade-table-and-network-for-males-on-tmi-)
+    + [Produce cSPADE table and network for *females* on TMI:](#produce-cspade-table-and-network-for-females-on-tmi-)
+    + [Compare male and female networks](#compare-male-and-female-networks)
+    + [Explore male cSPADE table](#explore-male-cspade-table)
+    + [Explore female cSPADE table](#explore-female-cspade-table)
+  * [Tutorial conclusions](#tutorial-conclusions)
+
+
+
+
 ![](https://i.ibb.co/ZNT7vyJ/Bellbirds-On-Stick.jpg)
-										**NZ bellbird (_Anthornis melanura_) male (front) and female (back)**.
+**NZ bellbird (_Anthornis melanura_) male (front) and female (back)**.
 
 Here we give a detailed walk-through tutorial of the analyses performed in Fukuzawa et al. (2019) [URL OF PAPER HERE]. 
 

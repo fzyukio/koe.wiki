@@ -1,8 +1,3 @@
-# Analysis Tutorial: Case Study of NZ bellbird song
-
-[Back to table of contents](#table-of-contents)
-
-
 ![](https://i.ibb.co/ZNT7vyJ/Bellbirds-On-Stick.jpg)
 										**NZ bellbird (_Anthornis melanura_) male (front) and female (back)**.
 

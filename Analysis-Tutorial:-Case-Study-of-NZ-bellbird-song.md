@@ -1,4 +1,5 @@
-![](https://i.ibb.co/s608SrX/Koe-Logo-In-Circle-with-Word-next-to-it-SMALLER4.png)
+![](https://i.ibb.co/ZNT7vyJ/Bellbirds-On-Stick.jpg)
+**NZ bellbird (_Anthornis melanura_) male (front) and female (back)**.
 
 Table of Contents
 ======================
@@ -29,6 +30,8 @@ Table of Contents
 - [Tutorial conclusions](#tutorial-conclusions)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+![](https://i.ibb.co/s608SrX/Koe-Logo-In-Circle-with-Word-next-to-it-SMALLER4.png)
 
 # Analysis Tutorial: Case Study of NZ bellbird song
 ![](https://i.ibb.co/ZNT7vyJ/Bellbirds-On-Stick.jpg)

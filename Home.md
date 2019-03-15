@@ -547,6 +547,6 @@ If you want to create a subset that you can modify independently from the parent
 
 =================
 
-For a hands-on analysis tutorial, go to [[Analysis Tutorial: Case Study of NZ bellbird song]]
+For a hands-on analysis tutorial, go to [[Analysis Tutorial: Case Study of NZ bellbird song]]. Information lacking? Contact us via the contact form on the _Koe_ website ([koe.io.ac.nz](https://koe.io.ac.nz))
 
 

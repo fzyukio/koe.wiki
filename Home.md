@@ -28,7 +28,7 @@ Table of Contents
 - [Exporting your data](#exporting-your-data)
 - [Copy songs to another database](#copy-songs-to-another-database)
 - [Make database subsets (collections)](#make-database-subsets--collections-)
-[[Analysis Tutorial: Case Study of NZ bellbird song]]
+- [[Analysis Tutorial: Case Study of NZ bellbird song]]
 
 
 # What is _Koe_?

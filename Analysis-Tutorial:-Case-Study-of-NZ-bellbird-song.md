@@ -1,3 +1,5 @@
+![](https://i.ibb.co/s608SrX/Koe-Logo-In-Circle-with-Word-next-to-it-SMALLER4.png)
+
 Table of Contents
 ======================
 - [Analysis Tutorial: Case Study of NZ bellbird song](#analysis-tutorial-case-study-of-nz-bellbird-song)
@@ -27,8 +29,7 @@ Table of Contents
   * [Tutorial conclusions](#tutorial-conclusions)
 
 
-
-
+# Analysis Tutorial: Case Study of NZ bellbird song
 ![](https://i.ibb.co/ZNT7vyJ/Bellbirds-On-Stick.jpg)
 **NZ bellbird (_Anthornis melanura_) male (front) and female (back)**.
 

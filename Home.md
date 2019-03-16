@@ -8,7 +8,7 @@ You can use it on any device at [koe.io.ac.nz](https://koe.io.ac.nz), which make
 
 For a quick overview and demonstration of program features, see [this video](https://www.youtube.com/watch?v=0RaLAJim_PA):
 
-![Koe overview video](https://img.youtube.com/vi/0RaLAJim_PA/0.jpg)]
+[![Koe overview video](https://img.youtube.com/vi/0RaLAJim_PA/0.jpg)]
 (https://www.youtube.com/watch?v=0RaLAJim_PA)
 
 

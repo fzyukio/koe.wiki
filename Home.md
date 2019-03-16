@@ -155,11 +155,11 @@ Changes are saved to the database as soon as they happen. If you want to be able
 # Upload songs
 [Back to table of contents](#table-of-contents)
 
+[*Download bellbird songs to try out **Upload songs** feature and subsequent steps*](https://drive.google.com/open?id=1fEyWtzjim-32KNtisl1cXWcilCgxdHLR)
+
 If you have already-divided song files on your computer, you can upload these directly. On the navigation pane, click **Upload songs** and select up to 100 WAV files at once to upload. 
 
  ![](https://i.ibb.co/t8hLv6c/Upload-Songs.png)
-
-[*Download bellbird songs to try out *Upload songs* feature and subsequent steps*](https://drive.google.com/open?id=1fEyWtzjim-32KNtisl1cXWcilCgxdHLR)
 
 For raw recordings that need to be divided into songs, see next step.
 

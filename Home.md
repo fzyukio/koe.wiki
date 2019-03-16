@@ -79,7 +79,6 @@ We designed the _Koe_  workflow to be intuitive and flexible. Here is a suggeste
 
 * **Export data** from any program view as csv.
 
-
 # Navigating _Koe_
 [Back to table of contents](#table-of-contents)
 
@@ -160,11 +159,14 @@ If you have already-divided song files on your computer, you can upload these di
 
  ![](https://i.ibb.co/t8hLv6c/Upload-Songs.png)
 
+[*Download bellbird songs to try out *Upload songs* feature and subsequent steps*](https://drive.google.com/open?id=1fEyWtzjim-32KNtisl1cXWcilCgxdHLR)
 
 For raw recordings that need to be divided into songs, see next step.
 
 # Upload raw recordings and divide into songs
 [Back to table of contents](#table-of-contents)
+
+we have provided a set of 10 raw (unsplit) recordings of bellbird song to try out the song-splitting features of _Koe_ (5 male and 5 female)
 
 To upload a raw recording and divide it into song selections, do the following: 
 

@@ -1,8 +1,21 @@
 ![](https://i.ibb.co/s608SrX/Koe-Logo-In-Circle-with-Word-next-to-it-SMALLER4.png)
 
+***Koe*** **is open-source web-based software for analysing animal vocalisations.** 
+
+It features tools for visualising, segmenting, measuring, classifying, filtering and exporting acoustic units, and analysing sequence structure (syntax). It is an end-to-end acoustic database solution, suitable for animal species with distinct acoustic units.
+
+You can use it on any device at [koe.io.ac.nz](https://koe.io.ac.nz), which makes it ideal for collaboration, education, and citizen science. 
+
+For a quick overview and demonstration of program features, see [this video](https://www.youtube.com/watch?v=0RaLAJim_PA):
+
+![Koe overview video](https://img.youtube.com/vi/0RaLAJim_PA/0.jpg)](https://www.youtube.com/watch?v=0RaLAJim_PA)
+
+
+***Click [here](https://drive.google.com/open?id=1fEyWtzjim-32KNtisl1cXWcilCgxdHLR) to download NZ bellbird song recordings to follow along with the user manual*** 
+
+
 Table of Contents
 =================
-- [What is _Koe_?](#what-is-koe)
 - [Why use _Koe_?](#why-use-koe)
 - [Overview of _Koe_ workflow](#overview-of-koe-workflow)
 - [Navigating _Koe_](#navigating-koe-)
@@ -32,21 +45,13 @@ Table of Contents
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
-# What is _Koe_?
-[Back to table of contents](#table-of-contents)
-
-_Koe_ (Japanese for 'voice') is web-based software for analysing animal vocalisations. It features tools for visualising, segmenting, measuring, classifying, filtering and exporting acoustic units, and analysing sequence structure (syntax). It is an end-to-end acoustic database solution suitable for any animal species with distinct acoustic units.
-
-You can use it on any device at [koe.io.ac.nz](https://koe.io.ac.nz), which makes it ideal for collaboration, education, and citizen science. For a quick overview and demonstration of program features, see [this video](https://www.youtube.com/watch?v=0RaLAJim_PA):
-
-![Koe overview video](https://img.youtube.com/vi/0RaLAJim_PA/0.jpg)](https://www.youtube.com/watch?v=0RaLAJim_PA)
 
 # Why use _Koe_?
 [Back to table of contents](#table-of-contents)
 
 Acoustic communication is fundamental to the behaviour of many species. If we want to understand animal behaviour we need tools that allow us to objectively examine the details of vocalisations. What information are they sharing, and how is it encoded?
 
-Often, acoustic communication is structured as a temporal sequence of distinct acoustic units (e.g. syllables), where information is encoded in the types of units and sometimes their temporal arrangement (syntax). In such cases, this is the flowchart for acoustic analysis:
+Often, acoustic communication is structured as a temporal sequence of distinct acoustic units (e.g. syllables), where information is encoded in the _types_ of units and sometimes their _temporal arrangement_ (syntax). In such cases, this is the flowchart for acoustic analysis:
 
 ![Bioacoustics process](https://i.ibb.co/YXmS36F/bioacoustic-process-pp.png)
 
@@ -155,7 +160,7 @@ Changes are saved to the database as soon as they happen. If you want to be able
 # Upload songs
 [Back to table of contents](#table-of-contents)
 
-[*Download bellbird songs to try out **Upload songs** feature and subsequent steps*](https://drive.google.com/open?id=1fEyWtzjim-32KNtisl1cXWcilCgxdHLR)
+[*Click this link to download NZ bellbird songs to try out **Upload songs** feature and subsequent steps*](https://drive.google.com/open?id=1fEyWtzjim-32KNtisl1cXWcilCgxdHLR)
 
 If you have already-divided song files on your computer, you can upload these directly. On the navigation pane, click **Upload songs** and select up to 100 WAV files at once to upload. 
 
@@ -547,6 +552,6 @@ If you want to create a subset that you can modify independently from the parent
 
 7. Click **copy**
 
-=================
+=================================================
 
 NEXT PAGE: [[Analysis Tutorial: Case Study of NZ bellbird song]].

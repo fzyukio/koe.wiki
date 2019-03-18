@@ -171,7 +171,7 @@ For raw recordings that need to be divided into songs, see next step.
 # Upload raw recordings and divide into songs
 [Back to table of contents](#table-of-contents)
 
-[*Click this link to download raw (unsplit) recordings of bellbird song to try _Upload & split raw recordings_*](InsertLinkToRaw)
+[*Click this link to download raw (unsplit) recordings of bellbird song to try **Upload & split raw recordings***](InsertLinkToRaw)
 
 To upload a raw recording and divide it into song selections, do the following: 
 

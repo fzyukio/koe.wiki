@@ -171,7 +171,7 @@ For raw recordings that need to be divided into songs, see next step.
 # Upload raw recordings and divide into songs
 [Back to table of contents](#table-of-contents)
 
-we have provided a set of 10 raw (unsplit) recordings of bellbird song to try out the song-splitting features of _Koe_ (5 male and 5 female)
+[***Click this link to download raw (unsplit) recordings of bellbird song to try _Upload & split raw recordings_***](InsertLinkToRaw)
 
 To upload a raw recording and divide it into song selections, do the following: 
 

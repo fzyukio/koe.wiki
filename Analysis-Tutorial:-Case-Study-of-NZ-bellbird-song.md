@@ -418,7 +418,7 @@ To be comparable with the male network, we will increase the threshold to visual
 
 At this threshold, the songs of both sexes contain some nodes with many connections; these unit classes (e.g. _Dragon_ in males, _Stutter_ in females) can be preceded/followed by many different classes. 
 
-Both sexes also contain nodes which are strictly preceded/followed by a certain class; for example, in males _Waah(mid+low)_ is always followed by _Dragon_, and in females _Peakwhistle(TMI)_ is always preceded by _Chiup_.  
+Both sexes also contain nodes which are strictly preceded/followed by a certain class; for example, in males _Waah(mid+A)_ is always followed by _Dragon_, and in females _Peakwhistle(TMI)_ is always preceded by _Stutter_.  
 
 We can see that both sexes sing repeated units, represented by looped lines: 
 

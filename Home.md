@@ -471,29 +471,48 @@ will filter for all songs with a `trill` unit immediately followed by a `dragon`
 # Mine sequence structure
 [Back to table of contents](#table-of-contents)
 
-As one way of exploring rules that may govern song structure (i.e. syntax), _Koe_ uses the cSPADE (constrained Sequential PAttern Discovery using Equivalence classes) algorithm ([Zaki, 2001](https://link.springer.com/article/10.1023/A:1007652502315)) to discover commonly-occurring sequences in a set of songs.
+As one way of exploring rules that may govern song structure (i.e. syntax), _Koe_ uses the cSPADE (constrained Sequential Pattern Discovery using Equivalence classes) algorithm ([Zaki, 2001](https://link.springer.com/article/10.1023/A:1007652502315)) to discover commonly-occurring sequences in a set of songs.
 
-Following  [Zaki (2001)](https://link.springer.com/article/10.1023/A:1007652502315),  we  consider a sequence, [α] to be an ordered list of q acoustic units denoted as [(α1)(α2)...(αq)]. A sequence rule is written [A] ⇒ [B] (i.e. sequence A ‘implies’ sequence B, where [B] is a supersequence of [A]).   _Koe_’s implementation of cSPADE  considers only the next unit when considering potential patterns in the sequence (i.e. [B] is constrained to be one unit longer than [A]).
+We  consider a sequence to be an ordered list of acoustic units denoted as `A⇒B⇒C⇒...⇒x`. 
 
-![](https://i.ibb.co/6DHTNNv/c-SPADE-table.png)
+A sequence rule has two parts: a left side (what comes before) and a right side (what follows). The rule states that when the left side occurs, the right side follows 
 
-Credible rules have a large *confidence factor*, a large level of *support* and a value of *lift* greater than one (as defined below).
+`[Left side]`⇒`[Right side]`
 
-**Support**: The level of support is the proportion of songs in the database that contain the supersequence [B] at least once.
+For example, take `A⇒B` ⇒ `C`. 
+This rule states that when the sequence `A⇒B` occurs, `C` comes next.  
 
-**Confidence**: The strength of an association is defined by its confidence factor (hereafter ‘confidence’), which is the proportion of songs containing [A] that also contain [B].
+The left side can be a sequence of any length, but in our implementation the right side is always one unit long. For example:
 
-**Lift**: Lift measures the ability of the rule when predicting [B] relative to chance (specifically how many times the number of songs contain the sequence than expected by chance).  It is equal to the confidence of the rule, divided by the proportion of songs in the dataset containing [B].
+`A`⇒`B` 
+(when `A` occurs, `B` comes next)
 
-To demonstrate cSPADE, consider the ten songs shown in the figure below to be a population of songs.  
+or 
+
+`A⇒B⇒C⇒D⇒E⇒F⇒G⇒H⇒I`⇒`J`
+(when `A⇒B⇒C⇒D⇒E⇒F⇒G⇒H⇒I` occurs, `J` comes next).
+
+The cSPADE algorithm calculates the credibility of sequence rules. Credible rules have a large *confidence factor*, a large level of *support* and a value of *lift* greater than one (as defined below). Let's take the example rule `A⇒B` ⇒ `C`
+
+**Support**: The level of support is how often the entire sequence`A⇒B⇒C` occurs in the database (specifically, how many *songs* contain `A⇒B⇒C` at least once).
+
+**Confidence**: The strength of an association is defined by its confidence factor (hereafter ‘confidence’), which is the proportion of those songs containing `A⇒B` that also contain `A⇒B⇒C`.
+
+**Lift**: Lift is a measure of the strength of the association _relative to chance_. It is equal to the confidence of the rule, divided by the proportion of songs containing the right side. Thus it gives the *ratio* of (i) the proportion of songs the transition from  `A⇒B`⇒`C` occurs in, *versus* (ii) the proportion of songs expected to contain `A⇒B`⇒`C` by chance association. 
+
+Think of our example rule, `A⇒B`⇒`C`. Imagine a dataset with 100 songs, where 10 of those songs contain `A⇒B`, 7 contain `A⇒B⇒C`, and 20 songs contain `C`. 
+
+The *support* is **0.07** (i.e. `A⇒B⇒C` occurs in 7/100 songs). The *confidence* is **0.7** (i.e . `A⇒B⇒C` occurs in 7/10 songs containing `A⇒B`). The *lift* is the confidence (0.7) divided by the proportion of songs containing `C` (0.2), which is **3.5**. In other words, the association `A⇒B`⇒`C` occurs in 3.5 times as many songs as expected by chance association of `A⇒B` and `C`.
+
+To demonstrate cSPADE with real data, consider the ten songs shown in the figure below to be a population of songs.  
 
 ![](https://i.ibb.co/5xJ6y8C/Half-of-Song-View.png)
  
 The rule 
 
-[(`Stutter`)(`Waah(magpie)`)] ⇒ [(`Stutter`)(`Waah(magpie)`)(`Pipe(B6)`)]
+`Stutter⇒Waah(magpie)` ⇒ `Pipe(B6)`
 
-has a *support* of 0.4 since the supersequence occurs in four of the 10 songs. The rule has a *confidence* of 0.8, because in four of the five songs that contain [(`Stutter`)(`Waah(magpie)`)] the transition to (`Pipe(B6)`) occurs.  The proportion of songs with (`Pipe(B6)`) is 0.6, so the *lift* of this rule is 1.33. That is, while 60% of the 10 songs contain (`Pipe(B6)`), 80% of those songs with [(`Stutter`)(`Waah(magpie)`)] are directly followed by (`Pipe(B6)`).
+has a *support* of 0.4 since the entire sequence occurs in four of the 10 songs. The rule has a *confidence* of 0.8, because in four of the five songs that contain `Stutter⇒Waah(magpie)`, the transition to `Pipe(B6)` occurs.  The proportion of songs with `Pipe(B6)` is 0.6, so the *lift* of this rule is 0.8/0.6=1.33. That is, the association `Stutter⇒Waah(magpie)` ⇒ `Pipe(B6)` occurs in 1.33 times as many songs as expected by chance association of `Stutter⇒Waah(magpie)` and `Pipe(B6)`.
 
 # Visualise sequence structure as a network
 [Back to table of contents](#table-of-contents)

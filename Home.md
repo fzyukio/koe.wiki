@@ -471,7 +471,7 @@ will filter for all songs with a `trill` unit immediately followed by a `dragon`
 # Mine sequence structure
 [Back to table of contents](#table-of-contents)
 
-As one way of exploring rules that may govern song structure (i.e. syntax), _Koe_ uses the cSPADE (constrained Sequential Pattern Discovery using Equivalence classes) algorithm ([Zaki, 2001](https://link.springer.com/article/10.1023/A:1007652502315)) to discover commonly-occurring sequences in a set of songs.
+As one way of exploring rules that may govern song structure (i.e. syntax), _Koe_ uses the cSPADE (constrained Sequential PAttern Discovery using Equivalence classes) algorithm ([Zaki, 2001](https://link.springer.com/article/10.1023/A:1007652502315)) to discover commonly-occurring sequences in a set of songs.
 
 Following  [Zaki (2001)](https://link.springer.com/article/10.1023/A:1007652502315),  we  consider a sequence, [α] to be an ordered list of q acoustic units denoted as [(α1)(α2)...(αq)]. A sequence rule is written [A] ⇒ [B] (i.e. sequence A ‘implies’ sequence B, where [B] is a supersequence of [A]).   _Koe_’s implementation of cSPADE  considers only the next unit when considering potential patterns in the sequence (i.e. [B] is constrained to be one unit longer than [A]).
 
@@ -479,11 +479,11 @@ Following  [Zaki (2001)](https://link.springer.com/article/10.1023/A:10076525023
 
 Credible rules have a large *confidence factor*, a large level of *support* and a value of *lift* greater than one (as defined below).
 
-**Support**: The level of support is how often the supersequence [B] occurs in the database (specifically, how many songs contain the supersequence at least once).
+**Support**: The level of support is the proportion of songs in the database that contain the supersequence [B] at least once.
 
-**Confidence**: The strength of an association is defined by its confidence factor (hereafter ‘confidence’), which is the percentage of songs in which [B] occurs given that [A] has occurred.
+**Confidence**: The strength of an association is defined by its confidence factor (hereafter ‘confidence’), which is the proportion of songs containing [A] that also contain [B].
 
-**Lift**: Lift measures the ability of the rule when predicting [B] relative to chance (specifically how many times more songs contain the sequence than expected by chance).  It is equal to the confidence of the rule, divided by the proportion of songs containing [B].
+**Lift**: Lift measures the ability of the rule when predicting [B] relative to chance (specifically how many times the number of songs contain the sequence than expected by chance).  It is equal to the confidence of the rule, divided by the proportion of songs in the dataset containing [B].
 
 To demonstrate cSPADE, consider the ten songs shown in the figure below to be a population of songs.  
 

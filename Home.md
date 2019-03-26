@@ -494,7 +494,7 @@ or
 
 The cSPADE algorithm calculates the credibility of sequence rules. Credible rules have a large *confidence factor*, a large level of *support* and a value of *lift* greater than one (as defined below). Let's take the example rule `A⇒B` ⇒ `C`
 
-**Support**: The level of support is how often the entire sequence`A⇒B⇒C` occurs in the database (specifically, how many *songs* contain `A⇒B⇒C` at least once).
+**Support**: The level of support is the proportion of songs in the database that contain the entire sequence `A⇒B⇒C` at least once.
 
 **Confidence**: The strength of an association is defined by its confidence factor (hereafter ‘confidence’), which is the proportion of those songs containing `A⇒B` that also contain `A⇒B⇒C`.
 

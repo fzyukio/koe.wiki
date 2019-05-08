@@ -322,7 +322,7 @@ _Koe_ can produce interactive two- or three-dimensional ordination plots, based 
 
 ![](https://i.ibb.co/9yYhTSD/Construct-Ordination3.png)
 
-Choose an ordination method (2): **PCA** (Principal Components Analysis), **ICA** (Independent Component Analysis), **MDS** (Multi-Dimensional Scaling) or **t-SNE** (t-distributed Stochastic Neighbor Embedding) with PCA prepocessing. Since t-SNE preserves local structure in the data, it is particularly effective for defining and discriminating between different clusters.
+Choose an ordination method (2): **PCA** (Principal Components Analysis), **ICA** (Independent Component Analysis) or **t-SNE** (t-distributed Stochastic Neighbor Embedding) with PCA prepocessing. Since t-SNE preserves local structure in the data, it is particularly effective for defining and discriminating between different clusters.
 Choose (3) the desired number of dimensions: two or three. Then click **Submit** (4). The _Koe_ server will process your request and send a notification email when your ordination construction job finishes. (Typically this will take only a few minutes). 
 
 # View interactive ordination and classify units

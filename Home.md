@@ -98,7 +98,7 @@ Go to [koe.io.ac.nz](https://koe.io.ac.nz) and click on **Register** to register
 
 Choose a username, input your name and email address for purposes of _Koe_ support correspondence, and choose a password. (We will never share your information with anyone).
   
-![](https://i.ibb.co/3TRQ167/Sign-Up-Code.png)
+![](https://i.ibb.co/xD1nLZ1/Sign-Up-Code-Removed.png)
 
 
 # Create a new database

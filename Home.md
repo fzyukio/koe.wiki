@@ -327,7 +327,7 @@ Choose (3) the desired number of dimensions: two or three. Then click **Submit**
 Click **Classify & manage units > Ordination**. If you have constructed several ordinations, choose the one you want from the Current ordination dropdown list in the active view controls on the side bar.
 For 2D ordinations, a plot will be generated like the below. 
 
-![](https://i.ibb.co/mcyXYNb/Ordination-view.png)
+![](https://i.ibb.co/JRNBgGf/Ordination-view-small.png)
 
 The plot is controlled by a toolbar at the top left of the plot:
 

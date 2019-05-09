@@ -18,7 +18,7 @@ Table of Contents
 =================
 - [Why use _Koe_?](#why-use-koe)
 - [Overview of _Koe_ workflow](#overview-of-koe-workflow)
-- [Navigating _Koe_](#navigating-koe-)
+- [Navigating _Koe_](#navigating-koe)
 - [Create an account](#create-an-account)
 - [Create a new database](#create-a-new-database)
 - [Add collaborators to a database](#add-collaborators-to-a-database)
@@ -40,7 +40,7 @@ Table of Contents
 - [Visualise sequence structure as a network](#visualise-sequence-structure-as-a-network)
 - [Exporting your data](#exporting-your-data)
 - [Copy songs to another database](#copy-songs-to-another-database)
-- [Make database subsets (collections)](#make-database-subsets--collections-)
+- [Make database subsets (collections)](#make-database-subsets--collections)
 - [[Analysis Tutorial: Case Study of NZ bellbird song]]
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>

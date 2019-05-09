@@ -94,13 +94,9 @@ In _Koe_, on the left of the screen is a sidebar with program controls. At the t
 # Create an account
 [Back to table of contents](#table-of-contents)
 
-Go to [koe.io.ac.nz](https://koe.io.ac.nz), click on **sign up** to register an account. 
+Go to [koe.io.ac.nz](https://koe.io.ac.nz) and click on **Register** to register an account. 
 
-
-![](https://i.ibb.co/Svw16Pm/Sign-Up-Clicker.png)
-
- Use invitation code `FRIEND-OF-KOE`.
- Choose a username, input your name and email address for purposes of _Koe_ support correspondence, and choose a password. (We will never share your information with anyone).
+Choose a username, input your name and email address for purposes of _Koe_ support correspondence, and choose a password. (We will never share your information with anyone).
   
 ![](https://i.ibb.co/3TRQ167/Sign-Up-Code.png)
 

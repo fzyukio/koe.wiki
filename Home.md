@@ -524,7 +524,7 @@ Control network appearance with the following controls:
 
 Network control | Description
 --- | ---
-Separate units by actual time (on/off)|
+Separate units by actual time (on/off)|Activate Max/Min gap controls
   *Max gap* (10ms-1000ms)|The maximum gap length between units before they are no longer considered to be in the same sequence
   *Min gap* (1ms-100ms)|The minimum gap length between units below which they are no longer considered to be in the same sequence
 Show pseudo begin and end (on/off)| Displays start and end nodes, to visualise which classes tend to start and/or end songs 

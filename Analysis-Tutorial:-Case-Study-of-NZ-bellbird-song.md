@@ -318,7 +318,7 @@ First, [exactly as in previous sections](#what-is-the-overall-unit-diversity-for
  
 4. Click **Make a Collection from selected units** on the controls pane
  
-5. Name the collection something logical and click **Set**
+5. Name the collection something logical and unique and click **Set**
 
 6. Deselect all rows by unchecking the checkbox header, or pressing `Ctrl`+*`*
 
@@ -332,7 +332,7 @@ First, [exactly as in previous sections](#what-is-the-overall-unit-diversity-for
 
 3. Click **Make a Collection from selected units** on the controls pane
 
-4. Name the collection something logical and click **Set**
+4. Name the collection something logical and unique and click **Set**
 
 5. Deselect all rows by unchecking the checkbox header, or pressing `Ctrl`+*`*
 

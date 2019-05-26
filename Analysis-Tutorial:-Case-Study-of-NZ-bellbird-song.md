@@ -107,7 +107,7 @@ Make subset 'collections' by sex as follows:
 
 ![](https://i.ibb.co/QDPfky8/Case-Study-Diversity-MFSubset-3.png)
 
-5. Type a name for the collection (e.g. "Bellbirds_Males") 
+5. Type a unique name for the collection (e.g. "yourusername_Bellbirds_Males"). Note the Collection name must be unique; if the collection name has already been created (by any users, not just you), the name will not 'take'. 
 
 ![](https://i.ibb.co/X4sndkh/Case-Study-Diversity-MFSubset-4.png)
 
@@ -125,7 +125,7 @@ Make a subset for units sung by *females* in exactly the same way:
 
 3. Click **Make a Collection from selected units**
 
-4. Type a name for the collection (e.g. "Bellbirds_Females")
+4. Type a unique name for the collection (e.g. "yourusername_Bellbirds_Females")
 
 5. Click **Set**.
 

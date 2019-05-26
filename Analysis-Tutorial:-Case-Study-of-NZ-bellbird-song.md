@@ -180,7 +180,7 @@ First we will go to *Unit table* view (_Classify & manage units_ > _Unit table_)
 ![](https://i.ibb.co/Rv6fk4W/Filtering-Making-Collections-LBI.png)
 
 
-4. Name the collection something logical (e.g. "LBI_M") and click **Set**.
+4. Name the collection something logical and unique (e.g. "yourusername_LBI_M") and click **Set**. Note the Collection name must be unique; if the collection name has already been created (by any users, not just you), the name will not 'take'.
 ![](https://i.ibb.co/hCGJ47q/Name-Collection1.png)
 
 5. Deselect all rows by unchecking the checkbox header, or pressing `Ctrl`+*`*
@@ -196,7 +196,7 @@ First we will go to *Unit table* view (_Classify & manage units_ > _Unit table_)
 
 ![](https://i.ibb.co/c24y9Cg/Filtering-Making-Collections-TAW.png)
 
-4. Name the collection something logical (e.g. "TAW_M") and click **Set**
+4. Name the collection something logical and unique (e.g. "yourusername_TAW_M") and click **Set**
 ![](https://i.ibb.co/5L0Mfcc/Name-Collection2.png)
 
 5. Deselect all rows by unchecking the checkbox header, or pressing `Ctrl`+*`*.

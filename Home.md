@@ -385,6 +385,8 @@ Similarity Index|Sort by this column to group syllables by acoustic similarity (
 Note|Write notes about a row
 Date|The date of the raw recording
 
+A future _Koe_ update will allow a user to add custom annotation columns, such as a species column. In the meantime a user can simply co-opt one of the existing annotation columns for their purposes, such as labelling species. 
+
 ## Sorting by columns
 [Back to table of contents](#table-of-contents)
 

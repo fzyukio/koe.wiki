@@ -43,9 +43,11 @@ To follow along in *Koe* with the same dataset:
 
 3. Sign in (if you aren't already).
 
-4. Navigate to _Manage your database_. 
+4. Navigate to _Manage your database_.
 
-5. Select the **Bellbirds_Case_Study** database from the **Database** panel by clicking the round checkbox next to its name.
+5. Enter invitation code “KOE Case Study” (without quotes)
+
+6. Select the **Bellbirds_Case_Study** database from the **Database** panel by clicking the round checkbox next to its name.
  
 7. Click **Load ZIP** beneath the **Saved versions** panel.
 

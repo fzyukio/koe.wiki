@@ -483,9 +483,7 @@ A sequence rule has two parts: a left side (what comes before) and a right side 
 For example, take `A⇒B` ⇒ `C`. 
 This rule states that when the sequence `A⇒B` occurs, `C` comes next.  
 
-The left side can be a sequence of any length, but in our implementation the right side is always one unit long (we plan to relax this restriction in a future update).
-
-For example:
+The left side can be a sequence of any length, but in our current implementation the right side is always one unit long For example:
 
 `A`⇒`B` 
 (when `A` occurs, `B` comes next)
@@ -495,6 +493,8 @@ or
 `A⇒B⇒C⇒D⇒E⇒F⇒G⇒H⇒I`⇒`J`
 (when `A⇒B⇒C⇒D⇒E⇒F⇒G⇒H⇒I` occurs, `J` comes next).
 
+We plan to relax this restriction in a future update to allow chains of units on the right side.
+ 
 The cSPADE algorithm calculates the credibility of sequence rules. Credible rules have a large *confidence factor*, a large level of *support* and a value of *lift* greater than one (as defined below). Let's take the example rule `A⇒B` ⇒ `C`
 
 **Support**: The level of support is the proportion of songs in the database that contain the entire sequence `A⇒B⇒C` at least once.

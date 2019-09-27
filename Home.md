@@ -238,6 +238,7 @@ Much like the previous program view, you can play the song and adjust spectrogra
 
 ***You can return to this view to alter segmentation at any time***.
 
+***Note: a _Koe_ user interested in comparing entire songs as units for analysis can still use the software by selecting songs rather than syllables as units and classifying them using interactive ordination / unit tables. In a future update, we hope to offer both unit- and song-level comparisons simultaneously, so that a user does not have to choose.*** 
  
 ![](https://i.ibb.co/X7S5V6G/Segmentation-view.png)
 

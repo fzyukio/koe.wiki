@@ -545,7 +545,7 @@ Nodes can also be dragged around with the mouse to optimise network appearance.
 # Exporting your data
 [Back to table of contents](#table-of-contents)
 
-You can export the data from each view as a CSV file by clicking **Export entire table (csv)** or **Export filtered subset (csv)** on the active controls pane.
+You can export the data from each program view as a CSV file by clicking **Export entire table (csv)** or **Export filtered subset (csv)** on the active controls pane. The format of exported tables matches how the data appears in _Koe_; for example, data exported from the _Unit table_ view will match the column and row order of the unit table as it appears in _Koe_. 
 
 # Copy songs to another database
 [Back to table of contents](#table-of-contents)

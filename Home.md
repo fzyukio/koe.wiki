@@ -1,3 +1,5 @@
+**_Koe _is built for Chrome and Firefox**
+
 ![](https://i.ibb.co/s608SrX/Koe-Logo-In-Circle-with-Word-next-to-it-SMALLER4.png)
 
 ***Koe*** **is open-source web-based software for analysing animal vocalisations.** 

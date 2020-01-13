@@ -1,7 +1,7 @@
 ![](https://i.ibb.co/ZNT7vyJ/Bellbirds-On-Stick.jpg)
 **NZ bellbird (_Anthornis melanura_) male (front) and female (back)**.
 
-Here we give a detailed walk-through tutorial of the analyses performed in Fukuzawa et al. (2020) ([https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13336](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13336).
+Here we give a detailed walk-through tutorial of the analyses performed in Fukuzawa et al. (2020) [https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13336](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13336).
 
 Table of Contents
 ======================

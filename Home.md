@@ -1,4 +1,4 @@
-![](https://i.ibb.co/Z6vxgQB/Koe-works-with-Chrome-only.png)
+![](https://i.ibb.co/C0XwsRb/Koe-works-with-Chrome-only-2.png)
 
 ![](https://i.ibb.co/s608SrX/Koe-Logo-In-Circle-with-Word-next-to-it-SMALLER4.png)
 

@@ -1,4 +1,4 @@
-**_Koe_ is built for Chrome and Firefox**
+![](https://i.ibb.co/Z6vxgQB/Koe-works-with-Chrome-only.png)
 
 ![](https://i.ibb.co/s608SrX/Koe-Logo-In-Circle-with-Word-next-to-it-SMALLER4.png)
 

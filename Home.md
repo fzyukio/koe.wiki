@@ -353,7 +353,9 @@ Choose an ordination method (2): **PCA** (Principal Components Analysis), **ICA*
 
 *Note*: t-SNE is controlled by two parameters, 'perplexity', which can be set to any value between 5 and 50, and number of iterations. By default, perplexity is set to 10 and number of iterations (n_iter) is set to 4000. There is no 'correct' value of perplexity -- you must experiment with different values to achieve best results. If the perplexity value you choose is too high or low, you will find points on the plot do not cluster well by similarity, and will form convoluted banding patterns. To change the value, type, e.g. **perplexity=30** in the **Extra parameters** box. The numbers of iterations should be adequate in most cases at 4000, but you can change this  by typing, e.g. **n_iter=5000** in the **Extra parameters** box. To control both parameters, separate with a comma as in **perplexity=30, n_iter=5000**.
 
-Choose (3) the desired number of dimensions: two or three. Then click **Submit** (4). The _Koe_ server will process your request and send a notification email when your ordination construction job finishes. (Typically this will take only a few minutes). 
+Choose (3) the desired number of dimensions: two or three. Then click **Submit** (4). The _Koe_ server will process your request and send a notification email when your ordination construction job finishes. (Typically this will take only a few minutes).
+
+For more tips on optimising your t-SNE ordination in **Koe**, see [this FAQ](https://github.com/fzyukio/koe/wiki/Frequently-Asked-Questions#how-do-i-get-my-tsne-ordination-to-cluster-nicely) 
 
 # View interactive ordination and classify units
 [Back to table of contents](#table-of-contents)

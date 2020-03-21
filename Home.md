@@ -251,24 +251,23 @@ Much like the previous program view, you can play the song and adjust spectrogra
 [Back to table of contents](#table-of-contents)
 
 If you have already segmented units using other software, you can import the unit segmentation start/end point data into Koe, and avoid doing it over again in Koe. You're welcome!
+1. Upload all the song wav files that you have start/end-point data for (see [Upload songs](#upload-songs))
 
-1. Upload song wav files as described in [Upload songs](#upload-songs) 
+2. Navigate to *Classify and manage units > Unit table* on the left-hand pane. 
 
-1. Navigate to *Classify and manage units > Unit table* on the left-hand pane. 
+3. Click the **Export current table as csv** button. 
 
-2. Click the **Export current table as csv** button. 
+4. Open the resulting csv file (in *Excel*, for example).
 
-3. Open the resulting csv file (in *Excel*, for example). 
-
-4. Leaving the column headers unchanged, input your desired filename and unit start/end time information into the table, with one row per unit. 
+5. Leaving the column headers unchanged, input your desired filename and unit start/end time information into the table, with one row per unit. 
 
 (Note that start/end times are measured in ms from the start of the file. E.g. a unit with *start* column value of 680 and *end* column value of 750 means the unit begins 680 ms and ends at 750 ms from the start of the file. Koe will use this information to construct syllable boundaries.)
 
-5. *Excel* may have reformatted values in the date column. You need to make sure the date format is yyyy-mm-dd. 
+6. *Excel* may have reformatted values in the date column. You need to make sure the date format is yyyy-mm-dd. 
 
-6. Save the updated csv file. 
+7. Save the updated csv file. 
 
-6. In *Koe*, go to *Classify and manage units > Unit table*, and click **Import data (csv) to table**. 
+8. In *Koe*, go to *Classify and manage units > Unit table*, and click **Import data (csv) to table**. Browse to select your csv file.
 
 Your data should appear, and if everything worked properly you will see spectrograms of segmented units.
 

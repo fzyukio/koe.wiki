@@ -45,6 +45,7 @@ Table of Contents
 - [Copy songs to another database](#copy-songs-to-another-database)
 - [Make database subsets (collections)](#make-database-subsets-collections)
 - [[Analysis Tutorial: Case Study of NZ bellbird song]]
+- [[Frequently Asked Questions]]
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 

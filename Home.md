@@ -5,7 +5,7 @@
 ***Koe*** **is open-source web-based software for analysing animal vocalisations. (Read the paper [here](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210X.13336); Methods in Ecology and Evolution).**
 
 
-It features tools for visualising, segmenting, measuring, classifying, filtering and exporting acoustic units, and analysing sequence structure (syntax). It is an end-to-end acoustic database solution, suitable for animal species with distinct acoustic units.
+It features tools for visualising, segmenting, measuring, classifying, filtering and exporting acoustic units, and analysing sequence structure (syntax). It is an end-to-end acoustic database solution, especially suitable for animal species with distinct acoustic units.
 
 You can use it on any device at [koe.io.ac.nz](https://koe.io.ac.nz), which makes it ideal for collaboration, education, and citizen science. 
 

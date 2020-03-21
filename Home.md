@@ -27,7 +27,8 @@ Table of Contents
 - [Set database restore points](#set-database-restore-points)
 - [Upload songs](#upload-songs)
 - [Upload raw recordings and divide into songs](#upload-raw-recordings-and-divide-into-songs)
-- [Segment songs into units](#segment-songs-into-units)
+- [Segment songs into units, or...](#segment-songs-into-units)
+- [Alternatively, import unit segmentation from csv](#import-unit-segmentation-from-csv)
 - [Extract unit features](#extract-unit-features)
 - [Construct ordination](#construct-ordination)
 - [View interactive ordination and classify units](#view-interactive-ordination-and-classify-units)
@@ -232,6 +233,8 @@ For each selection you make, a row appears in the table beneath.
 # Segment songs into units
 [Back to table of contents](#table-of-contents)
 
+This section describes how to segment songs into acoustic units. However, if you have already segmented units using other software, jump to the [next section](#import-unit-segmentation-from-csv)
+
 On the navigation pane, click *View all songs*. You will see your list of songs; click on a song filename to open the song. 
  
 ![](https://i.ibb.co/fvvjKJ5/Click-a-filename.png)
@@ -243,6 +246,29 @@ Much like the previous program view, you can play the song and adjust spectrogra
 ***Note: a _Koe_ user interested in comparing entire songs as units for analysis can still use the software by selecting songs rather than syllables as units and classifying them using interactive ordination / unit tables. In a future update, we hope to offer both unit- and song-level comparisons simultaneously, so that a user does not have to choose.*** 
  
 ![](https://i.ibb.co/X7S5V6G/Segmentation-view.png)
+
+# Import unit segmentation from csv
+[Back to table of contents](#table-of-contents)
+
+If you have already segmented units using other software, you can import the unit segmentation start/end point data into Koe, and avoid doing it over again in Koe. You're welcome!
+
+1. Navigate to *Classify and manage units > Unit table* on the left-hand pane. 
+
+2. Click the **Export current table as csv** button. 
+
+3. Open the resulting csv file (in *Excel*, for example). 
+
+4. Leaving the column headers unchanged, input your desired filename and unit start/end time information into the table, with one row per unit. 
+
+(Note that start/end times are measured in ms from the start of the file. E.g. a unit with *start* column value of 680 and *end* column value of 750 means the unit begins 680 ms and ends at 750 ms from the start of the file. Koe will use this information to construct syllable boundaries.)
+
+5. *Excel* may have reformatted values in the date column. You need to make sure the date format is yyyy-mm-dd. 
+
+6. Save the updated csv file. 
+
+6. In *Koe*, go to *Classify and manage units > Unit table*, and click **Import data (csv) to table**. 
+
+Your data should appear, and if everything worked properly you will see spectrograms of segmented units.
 
 # Extract unit features
 [Back to table of contents](#table-of-contents)

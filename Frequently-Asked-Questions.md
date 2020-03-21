@@ -1,7 +1,7 @@
 # I think I've found a bug. How should I report it?
 Your bug reporting helps us make the *Koe* user experience smooth and tasty. Contact us from the *Koe* landing page (koe.io.ac.nz) if logged out, or from the **Contact us** button at the bottom of the navigation pane, if logged in.
 
-If, on the other hand, you've found an [insect](https://twitter.com/sofiabiologista/status/1217491915471577088), congratulations. 
+If, on the other hand, you've found an [insect](https://twitter.com/sofiabiologista/status/1217491915471577088)...  well, congratulations. 
 
 # I have a feature request!
 Goodie goodie! We look forward to hearing your ideas. Contact us from the *Koe* landing page (koe.io.ac.nz) if logged out, or from the **Contact us** button at the bottom of the navigation pane, if logged in.  

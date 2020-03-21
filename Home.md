@@ -252,6 +252,8 @@ Much like the previous program view, you can play the song and adjust spectrogra
 
 If you have already segmented units using other software, you can import the unit segmentation start/end point data into Koe, and avoid doing it over again in Koe. You're welcome!
 
+1. Upload song wav files as described in [Upload songs](#upload-songs) 
+
 1. Navigate to *Classify and manage units > Unit table* on the left-hand pane. 
 
 2. Click the **Export current table as csv** button. 

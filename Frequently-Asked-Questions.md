@@ -11,7 +11,7 @@ Yes you can, but it will take a wee bit of coding know-how to set it up. See:  [
 
 # I'm missing certain buttons on the navigation pane...
 
-If you don't see certain buttons, e.g. 'Upload & split raw recordings' or 'Upload songs' (left hand side of the screen), it's probably because the database is owned by another user and they haven't granted you permissions to upload recordings. 
+If you don't see certain buttons, e.g. 'Upload & split raw recordings' or 'Upload songs' (left hand side of the screen), it's probably because the database is owned by another user and they haven't granted you full permissions. 
 
 For instructions on how to grant permissions, see: https://github.com/fzyukio/koe/wiki#add-collaborators-to-a-database-and-set-permission-levels  
 

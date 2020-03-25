@@ -24,7 +24,7 @@ Table of Contents
 - [Navigating _Koe_](#navigating-koe)
 - [Create an account](#create-an-account)
 - [Create a new database](#create-a-new-database)
-- [Add collaborators to a database](#add-collaborators-to-a-database)
+- [Add collaborators to a database and set permission levels](#add-collaborators-to-a-database-and-set-permission-levels)
 - [Set database restore points](#set-database-restore-points)
 - [Upload songs](#upload-songs)
 - [Upload raw recordings and divide into songs](#upload-raw-recordings-and-divide-into-songs)
@@ -114,7 +114,7 @@ Under Manage your database, click **New database** to create a new database.
 
 ![](https://i.ibb.co/0fSKJj6/Manage-Database.png)
 
-# Add collaborators to a database
+# Add collaborators to a database and set permission levels
 [Back to table of contents](#table-of-contents)
 
 You can add collaborators at any stage. 

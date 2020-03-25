@@ -1,13 +1,20 @@
 # I think I've found a bug. How should I report it?
 Your bug reporting helps us make the *Koe* user experience smooth and tasty. Contact us at [koe.io.ac.nz](koe.io.ac.nz) (from the *Koe* landing page  if logged out, or from the **Contact us** button at the bottom of the navigation pane, if logged in).
 
-If, on the other hand, you've found an [insect](https://twitter.com/sofiabiologista/status/1217491915471577088)...  well, congratulations. 
+If you've found an [insect](https://twitter.com/sofiabiologista/status/1217491915471577088), we have no particular advice other than to enjoy observing your specimen.
 
 # I have a feature request!
 Goodie goodie! We look forward to hearing your ideas. Contact us from the *Koe* landing page (koe.io.ac.nz) if logged out, or from the **Contact us** button at the bottom of the navigation pane, if logged in.  
 
 # Can I install *Koe* on my local machine?
 Yes you can, but it will take a wee bit of coding know-how to set it up. See:  [https://github.com/fzyukio/koe#how-to-install-run-and-deploy-this-on-your-own](https://github.com/fzyukio/koe#how-to-install-run-and-deploy-this-on-your-own)
+
+# I'm missing certain buttons on the navigation pane...
+
+If you don't see certain buttons, e.g. 'Upload & split raw recordings' or 'Upload songs' (left hand side of the screen), it's probably because the database is owned by another user and they haven't granted you permissions to upload recordings. 
+
+For instructions on how to grant permissions, see: https://github.com/fzyukio/koe/wiki#add-collaborators-to-a-database-and-set-permission-levels  
+
 
 # How can I adjust spectrogram settings to suit the Hz range of my species?
 Currently you can adjust spectrogram colourmap, contrast, and time-axis zoom. We recognise the need to be able to specify spectrogram floor/ceiling, especially for species with low-pitched vocalisations. We are working on expanding the range of spectrogram settings. Contact us to tell us more about the requirements of your species, so that we can make sure Koe is useful for you.

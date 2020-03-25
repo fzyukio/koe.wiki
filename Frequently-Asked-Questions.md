@@ -6,7 +6,7 @@ See the list of known issues at https://github.com/fzyukio/koe/issues. You can l
 On the other hand, if you've found an [insect](https://twitter.com/sofiabiologista/status/1217491915471577088), we have no particular advice other than to enjoy observing your specimen.
 
 # I have a feature request!
-Goodie goodie! We look forward to hearing your ideas. Contact us from the *Koe* landing page (koe.io.ac.nz) if logged out, or from the **Contact us** button at the bottom of the navigation pane, if logged in.  
+Splendid! We look forward to hearing your ideas. Contact us from the *Koe* landing page ([koe.io.ac.nz](koe.io.ac.nz)) if logged out, or from the **Contact us** button at the bottom of the navigation pane, if logged in.  
 
 # Can I install *Koe* on my local machine?
 Yes you can, but it will take a wee bit of coding know-how to set it up. See:  [https://github.com/fzyukio/koe#how-to-install-run-and-deploy-this-on-your-own](https://github.com/fzyukio/koe#how-to-install-run-and-deploy-this-on-your-own)

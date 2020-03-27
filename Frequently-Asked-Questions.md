@@ -1,9 +1,7 @@
 # I think I've found a bug. How should I report it?
 Your bug reporting helps us make sure **Koe** is a joy to use!
 
-See the list of known issues at https://github.com/fzyukio/koe/issues. You can log an issue there, or you can contact us directly at [koe.io.ac.nz](koe.io.ac.nz) (from the *Koe* landing page  if logged out, or from the **Contact us** button at the bottom of the navigation pane, if logged in).
-
-On the other hand, if you've found an [insect](https://twitter.com/sofiabiologista/status/1217491915471577088), we have no particular advice other than to enjoy observing your specimen.
+See the list of known issues at https://github.com/fzyukio/koe/issues. You can log an issue there, or you can live chat with us at our Facebook page (www.facebook.com/KoeSoftware). Alternatively, send us an email at [koe@io.ac.nz](mailto:koe@io.ac.nz) 
 
 # I have a feature request!
 Splendid! We look forward to hearing your ideas. Contact us from the *Koe* landing page ([koe.io.ac.nz](koe.io.ac.nz)) if logged out, or from the **Contact us** button at the bottom of the navigation pane, if logged in.  

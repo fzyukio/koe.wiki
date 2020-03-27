@@ -1,8 +1,8 @@
-![cheese muffins](https://i.ibb.co/7rp86F3/Koe-works-with-Chrome-only-3.png)
+![Koe works in most browsers, but has been tested most extensively in Chrome. If you experience issues, try Chrome first, then contact us.](https://i.ibb.co/7rp86F3/Koe-works-with-Chrome-only-3.png)
 
-![](https://i.ibb.co/XL9TCdw/Contact-us-Koe2.png)
+![To report bugs or suggest features, chat with us directly at facebook.com/KoeSoftware](https://i.ibb.co/XL9TCdw/Contact-us-Koe2.png)
 
-![](https://i.ibb.co/s608SrX/Koe-Logo-In-Circle-with-Word-next-to-it-SMALLER4.png)
+![Koe Bioacoustics Software](https://i.ibb.co/s608SrX/Koe-Logo-In-Circle-with-Word-next-to-it-SMALLER4.png)
 
 ***Koe*** **is open-source web-based software for analysing animal vocalisations. (Read the paper [here](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210X.13336); Methods in Ecology and Evolution).**
 

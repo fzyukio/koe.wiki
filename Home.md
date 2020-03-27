@@ -1,4 +1,4 @@
-![](https://i.ibb.co/7rp86F3/Koe-works-with-Chrome-only-3.png “Cheese muffins”)
+![cheese muffins](https://i.ibb.co/7rp86F3/Koe-works-with-Chrome-only-3.png)
 
 ![](https://i.ibb.co/XL9TCdw/Contact-us-Koe2.png)
 

@@ -2,6 +2,9 @@
 
 ![To report bugs or suggest features, chat with us directly at facebook.com/KoeSoftware](https://i.ibb.co/XL9TCdw/Contact-us-Koe2.png)
 
+![](https://i.ibb.co/SXpGd0r/Cite-us-Koe.png)
+
+
 ![Koe Bioacoustics Software](https://i.ibb.co/s608SrX/Koe-Logo-In-Circle-with-Word-next-to-it-SMALLER4.png)
 
 ***Koe*** **is open-source web-based software for analysing animal vocalisations.**

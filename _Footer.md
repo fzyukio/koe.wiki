@@ -1,1 +1,1 @@
-Information lacking? Questions? Comments? Contact us via the contact form on the Koe website ([koe.io.ac.nz/contact-us](https://koe.io.ac.nz/contact-us))
+Information lacking? Questions? Comments? Live chat with us at [www.facebook.com/KoeSoftware] (www.facebook.com/KoeSoftware) or send us an email ([koe@io.ac.nz](mailto:koe@io.ac.nz))

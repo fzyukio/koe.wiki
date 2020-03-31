@@ -35,6 +35,7 @@ Table of Contents
 - [Set database restore points](#set-database-restore-points)
 - [Upload songs](#upload-songs)
 - [Upload raw recordings and divide into songs](#upload-raw-recordings-and-divide-into-songs)
+- [Recordings too big to upload? Use this tool to automatically split your wav files](#recordings-too-big-to-upload-use-this-tool-to-automatically-split-your-wav-files)
 - [Segment songs into units, or...](#segment-songs-into-units)
 - [Alternatively, import unit segmentation from csv](#import-unit-segmentation-from-csv)
 - [Extract unit features](#extract-unit-features)
@@ -238,6 +239,13 @@ For each selection you make, a row appears in the table beneath.
 16. You can set an automatic naming scheme for segmented songs. Click the **Naming pattern** box to create a naming scheme with any combination of the following components: `Track name`, `Year`, `Month`, `Day`, `Order`. You can also add custom components to the scheme, such as text strings, if you wish. Click **Rename all** to apply the naming scheme to all existing song selections.
 
 17. Once you’ve finished making song selections, click **Save** to upload the songs to the database. The raw recording will not be saved, only songs – so make sure you finish partitioning all songs in one go.
+
+# Recordings too big to upload? Use this tool to automatically split your wav files
+Some bioacoustics researchers work with looong recordings (e.g. passive acoustic monitoring). Very large files can be cumbersome. But don't worry! Yukio Fukuzawa has heard your cries and has come galloping to our rescue with a simple tool for automatically splitting large wav files into smaller wav files. You specify how long you want the audio sections to be, and how many seconds of overlap between sections. 
+
+To run the tool you will need to install Python. After that it's just a simple line of code that you type into your command prompt.
+
+The tool and instructions are found here: [https://github.com/fzyukio/split-songs](https://github.com/fzyukio/split-songs)
 
 # Segment songs into units
 [Back to table of contents](#table-of-contents)

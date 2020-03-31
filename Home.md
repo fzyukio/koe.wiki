@@ -12,7 +12,7 @@
 Read the  Methods in Ecology and Evolution paper [here](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210X.13336). **Please cite this paper if you publish using *Koe***
 
 
-It features tools for visualising, segmenting, measuring, classifying, filtering and exporting acoustic units, and analysing sequence structure (syntax). It is an end-to-end acoustic database solution, especially suitable for animal species with distinct acoustic units.
+It features tools for visualising, segmenting, measuring, classifying, data-filtering and exporting acoustic units, and analysing sequence structure (syntax). It is an end-to-end acoustic database solution, especially suitable for animal species with distinct acoustic units.
 
 You can use it on any device at [koe.io.ac.nz](https://koe.io.ac.nz), which makes it ideal for collaboration, education, and citizen science. 
 
@@ -45,7 +45,7 @@ Table of Contents
   * [Sorting by columns](#sorting-by-columns)
   * [Classifying](#classifying)
 - [Exemplars](#exemplars)
-- [Filtering](#filtering)
+- [Filtering data](#filtering-data)
 - [View all songs](#view-all-songs)
 - [Mine sequence structure](#mine-sequence-structure)
 - [Visualise sequence structure as a network](#visualise-sequence-structure-as-a-network)
@@ -462,7 +462,7 @@ Every new label class you create gets automatically added to the **Exemplars** v
 
 You can have _Koe_ open in as many tabs or windows as you want, so it’s easy to have exemplars in one tab and unit table in another, to help you label by comparison. If you make changes in one tab, refresh your other tabs to see the changes.
 
-# Filtering
+# Filtering data
 [Back to table of contents](#table-of-contents)
 
 The filter box at the top of each program view is a quick and powerful way to filter your data. It takes regular expressions (see https://www.computerhope.com/jargon/r/regex.htm for a crash course on using regex), but it can also be used simply with no technical expertise. Simply mouse over a column header, click the dropdown arrow that appears, and select **Filter**. 
@@ -474,7 +474,9 @@ Then type the string you want to filter by. For example, in the unit table, to f
 `label: crazysqueak`
 
 You can also filter by multiple columns at once, separated by semicolons.
-`label: crazysqueak; song: BobtheBat_1.wav`
+`label: crazysqueak; song: BobtheBat_1`
+
+To filter date columns (i.e. **Date of record** and **Added** columns), use the format `from(yyyy-mm-dd)to(yyyy-mm-dd)`, like this: `date: from(2015-01-01)to(2018-12-31) 
 
 To filter numerical columns, such as ID, use `==` for 'exactly', `>` and `<` for 'greater than' and 'less than', respectively. 
 

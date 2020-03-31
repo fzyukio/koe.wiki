@@ -2,7 +2,7 @@ We update this page regularly to report new features and bug fixes.
 
 # 31/03/2020
 
-##New stuff:
+## New stuff:
 
 **–Report bugs or suggest features** by chatting with us directly at facebook.com/KoeSoftware (just hit the 'Send message' button). You can still email us at koe@io.ac.nz if you prefer.
 
@@ -20,7 +20,7 @@ We update this page regularly to report new features and bug fixes.
 **–Users can now delete databases**
 
 
-##Fixed stuff:
+## Fixed stuff:
 
 **–Audio upload issues are fixed.** This includes issues with uploading large files.  
 

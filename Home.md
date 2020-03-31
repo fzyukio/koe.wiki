@@ -476,7 +476,7 @@ Then type the string you want to filter by. For example, in the unit table, to f
 You can also filter by multiple columns at once, separated by semicolons.
 `label: crazysqueak; song: BobtheBat_1`
 
-To filter date columns (i.e. **Date of record** and **Added** columns), use the format `from(yyyy-mm-dd)to(yyyy-mm-dd)`, like this: `date: from(2015-01-01)to(2018-12-31) 
+To filter date columns (i.e. **Date of record** and **Added** columns), use the format `from(yyyy-mm-dd)to(yyyy-mm-dd)`, like this: `date: from(2015-01-01)to(2018-12-31)` 
 
 To filter numerical columns, such as ID, use `==` for 'exactly', `>` and `<` for 'greater than' and 'less than', respectively. 
 

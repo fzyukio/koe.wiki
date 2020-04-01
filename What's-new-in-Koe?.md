@@ -4,9 +4,11 @@ We update this page regularly to report new features and bug fixes.
 
 ## New stuff
 
-**–Report bugs or suggest features** by chatting with us directly at facebook.com/KoeSoftware (just hit the [Send message](https://www.messenger.com/t/KoeSoftware) button. You can still email us at [koe@io.ac.nz](mailto:koe.io.ac.nz) if you prefer.
+**–Report bugs or suggest features** by chatting with us directly at facebook.com/KoeSoftware (just hit the [Send message](https://www.messenger.com/t/KoeSoftware) button). You can still email us at [koe@io.ac.nz](mailto:koe.io.ac.nz) if you prefer.
 
-**–Import unit segmentation start/end points.** If you have already segmented units using other software, you can import the unit segmentation start/end point data into Koe, and avoid doing it over again in Koe. This is now properly documented on the wiki: https://github.com/fzyukio/koe/wiki#import-unit-segmentation-from-csv
+**–Frequently Asked Questions page (https://github.com/fzyukio/koe/wiki/Frequently-Asked-Questions) which we will update regularly
+
+**–Import unit segmentation start/end points.** If you have already segmented units using other software, you can import the unit segmentation start/end point data into _Koe_, and avoid doing it over again in _Koe_. This is now properly documented on the wiki: https://github.com/fzyukio/koe/wiki#import-unit-segmentation-from-csv
 
 **–Automatically split long wav files into smaller chunks**. Some of us work with very long, cumbersome recordings. Yukio has made a handy tool which allows you to automatically split long wav files into sections of specified length, with a specified amount of overlap between sections. This is a standalone tool, not inside of Koe (because it runs on your computer, not in your browser). To run the tool you will need to install Python. After that it's just a simple line of code that you type into your command prompt. The tool and instructions are here: https://github.com/fzyukio/split-songs
 
@@ -36,4 +38,4 @@ We update this page regularly to report new features and bug fixes.
 
 ## Stuff in the works
 
-**–An installer package for using Koe locally.** Installing Koe on your local machine has several advantages. You will not be dependent on an internet connection, and tasks will be performed on your computer rather than on the Koe server, which can lead to improved performance. Koe can already be installed on your local computer (see https://github.com/fzyukio/koe#how-to-install-run-and-deploy-this-on-your-own), but we recognise that some users may find setup a little daunting. So we are planning an installer package that will make it simpler to get going with Koe on your own.
+**–An installer package for using _Koe _locally.** Installing Koe on your local machine has several advantages. You will not be dependent on an internet connection, and tasks will be performed on your computer rather than on the Koe server, which can lead to improved performance. _Koe _can already be installed on your local computer (see https://github.com/fzyukio/koe#how-to-install-run-and-deploy-this-on-your-own), but we recognise that some users may find setup a little daunting. So we are planning an installer package that will make it simpler to get going with Koe on your own.

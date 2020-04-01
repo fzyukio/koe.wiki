@@ -435,7 +435,7 @@ Note|Write notes about a row (free format)
 Date|The date of the raw recording
 Added|The date the song was added to the database
 
-If you change metadata associated with an individual animal, such as 'sex', the changes will be reflected for all rows in the table belonging to that individual. This prevents mistakes, such as the same individual being ascribed male sex in some rows and female sex in other rows.
+If you change 'sex' or 'species' column info associated with an individual animal, the changes will be reflected for all rows in the table belonging to that individual (you may need to refresh your browser to see the change propagate). This prevents mistakes, such as the same individual being ascribed male sex in some rows and female sex in other rows. It also means you only have to enter sex and species information for an individual in one row.
 
 A future _Koe_ update will allow a user to add custom annotation columns, such as a species column. In the meantime a user can simply co-opt one of the existing annotation columns for their purposes, such as labelling species. 
 

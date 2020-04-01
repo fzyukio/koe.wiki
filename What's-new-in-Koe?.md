@@ -16,7 +16,7 @@ We update this page regularly to report new features and bug fixes.
 
 **–New 'Added' data column—to record the date a recording was added to the database.** Handy for finding recent files versus files added a long time ago.
 
-**–Filter data by date.** You can now filter your data in Classify & manage units > Unit table by date in 'Date of record' and 'Added' columns. Use this format, e.g. date: from(2015-01-01)to(2018-12-31)
+**–Filter data by date.** You can now filter your data in Classify & manage units > Unit table by date in 'Date of record' and 'Added' columns. Use this format, e.g. `date: from(2015-01-01)to(2018-12-31)`
 
 
 **–Users can now delete databases**
@@ -38,4 +38,4 @@ We update this page regularly to report new features and bug fixes.
 
 ## Stuff in the works
 
-**–An installer package for using _Koe_ locally.** Installing Koe on your local machine has several advantages. You will not be dependent on an internet connection, and tasks will be performed on your computer rather than on the Koe server, which can lead to improved performance. _Koe _can already be installed on your local computer (see https://github.com/fzyukio/koe#how-to-install-run-and-deploy-this-on-your-own), but we recognise that some users may find setup a little daunting. So we are planning an installer package that will make it simpler to get going with Koe on your own.
+**–An installer package for using _Koe_ locally.** Installing Koe on your local machine has several advantages. You will not be dependent on an internet connection, and tasks will be performed on your computer rather than on the Koe server, which can lead to improved performance. _Koe_ can already be installed on your local computer (see https://github.com/fzyukio/koe#how-to-install-run-and-deploy-this-on-your-own), but we recognise that some users may find setup a little daunting. So we are planning an installer package that will make it simpler to get going with _Koe_ on your own.

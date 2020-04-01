@@ -16,7 +16,7 @@ We update this page regularly to report new features and bug fixes.
 
 **–New 'Added' data column—to record the date a recording was added to the database.** Handy for finding recent files versus files added a long time ago.
 
-**–Filter data by date.** You can now filter your data in Classify & manage units > Unit table by date in 'Date of record' and 'Added' columns. Use this format, e.g. `date: from(2015-01-01)to(2018-12-31)`
+**–Filter data by date.** You can now filter your data in **Classify & manage units > Unit table** by date in 'Date of record' and 'Added' columns. Use this format, e.g. `date: from(2015-01-01)to(2018-12-31)`
 
 
 **–Users can now delete databases**
@@ -28,11 +28,11 @@ We update this page regularly to report new features and bug fixes.
 
 **–Audio upload issues are fixed.** This includes issues with uploading large files.  
 
-**–Audio playback issues are fixed.** Audio sometimes did not play in View all songs
+**–Audio playback issues are fixed.** Audio sometimes did not play in _View all songs_
 
 **–Missing spectrograms issue is fixed.** Some users experienced missing spectrograms.
 
-**–Download songs button (in View all songs) is fixed**
+**–Download songs button (in _View all songs_) is fixed**
 
 **–Manually re-ordered columns now keep their custom order after refresh**
 

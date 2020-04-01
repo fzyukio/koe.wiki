@@ -1,1 +1,1 @@
-Information lacking? Questions? Comments? Live chat with us at www.facebook.com/KoeSoftware or send us an email ([koe@io.ac.nz](mailto:koe@io.ac.nz))
+Information lacking? Questions? Comments? Live chat with us at [www.facebook.com/KoeSoftware](https://www.messenger.com/t/KoeSoftware) or send us an email ([koe@io.ac.nz](mailto:koe@io.ac.nz))

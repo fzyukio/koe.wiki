@@ -2,7 +2,7 @@ We update this page regularly to report new features and bug fixes.
 
 # 31/03/2020
 
-## New stuff:
+## New stuff
 
 **–Report bugs or suggest features** by chatting with us directly at facebook.com/KoeSoftware (just hit the [Send message](https://www.messenger.com/t/KoeSoftware) button. You can still email us at [koe@io.ac.nz](mailto:koe.io.ac.nz) if you prefer.
 
@@ -22,7 +22,7 @@ We update this page regularly to report new features and bug fixes.
 
 **–Species name column is no longer constrained to two-part "Genus species" naming scheme; name species any way you want**
 
-## Fixed stuff:
+## Fixed stuff
 
 **–Audio upload issues are fixed.** This includes issues with uploading large files.  
 
@@ -36,6 +36,6 @@ We update this page regularly to report new features and bug fixes.
 
 ## Stuff in the works
 
-**--An installer package for using Koe locally** 
+**–An installer package for using Koe locally** 
 
 Installing Koe on your local machine has several advantages. You will not be dependent on an internet connection, and tasks will be performed on your computer rather than on the Koe server, which can lead to improved performance. Koe can already be installed on your local computer (see https://github.com/fzyukio/koe#how-to-install-run-and-deploy-this-on-your-own), but we recognise that some users may find setup a little daunting. So we are planning an installer package that will make it simpler to get going with Koe on your own.

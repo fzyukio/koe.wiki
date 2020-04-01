@@ -16,7 +16,7 @@ We update this page regularly to report new features and bug fixes.
 
 **–New 'Added' data column—to record the date a recording was added to the database.** Handy for finding recent files versus files added a long time ago.
 
-**–Filter data by date.** You can now filter your data in **Classify & manage units > Unit table** by date in 'Date of record' and 'Added' columns. Use this format, e.g. `date: from(2015-01-01)to(2018-12-31)`
+**–Filter data by date.** You can now filter your data in *Classify & manage units* > *Unit table* by date in 'Date of record' and 'Added' columns. Use this format, e.g. `date: from(2015-01-01)to(2018-12-31)`
 
 
 **–Users can now delete databases**

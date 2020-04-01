@@ -4,7 +4,7 @@ We update this page regularly to report new features and bug fixes.
 
 ## New stuff:
 
-**–Report bugs or suggest features** by chatting with us directly at facebook.com/KoeSoftware (just hit the 'Send message' button). You can still email us at koe@io.ac.nz if you prefer.
+**–Report bugs or suggest features** by chatting with us directly at facebook.com/KoeSoftware (just hit the [Send message](https://www.messenger.com/t/KoeSoftware) button. You can still email us at [koe@io.ac.nz](mailto:koe.io.ac.nz) if you prefer.
 
 **–Import unit segmentation start/end points.** If you have already segmented units using other software, you can import the unit segmentation start/end point data into Koe, and avoid doing it over again in Koe. This is now properly documented on the wiki: https://github.com/fzyukio/koe/wiki#import-unit-segmentation-from-csv
 

@@ -20,6 +20,8 @@ We update this page regularly to report new features and bug fixes.
 **–Users can now delete databases**
 
 
+**–Species name column is no longer constrained to two-part "Genus species" naming scheme; name species any way you want**
+
 ## Fixed stuff:
 
 **–Audio upload issues are fixed.** This includes issues with uploading large files.  
@@ -32,4 +34,8 @@ We update this page regularly to report new features and bug fixes.
 
 **–Manually re-ordered columns now keep their custom order after refresh**
 
-**–Species name column is now free format**
+## Stuff in the works
+
+**--An installer package for using Koe locally** 
+
+Installing Koe on your local machine has several advantages. You will not be dependent on an internet connection, and tasks will be performed on your computer rather than on the Koe server, which can lead to improved performance. Koe can already be installed on your local computer (see https://github.com/fzyukio/koe#how-to-install-run-and-deploy-this-on-your-own), but we recognise that some users may find setup a little daunting. So we are planning an installer package that will make it simpler to get going with Koe on your own.

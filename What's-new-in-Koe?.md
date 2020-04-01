@@ -12,7 +12,7 @@ We update this page regularly to report new features and bug fixes.
 
 **–Automatically split long wav files into smaller chunks**. Some of us work with very long, cumbersome recordings. Yukio has made a handy tool which allows you to automatically split long wav files into sections of specified length, with a specified amount of overlap between sections. This is a standalone tool, not inside of Koe (because it runs on your computer, not in your browser). To run the tool you will need to install Python. After that it's just a simple line of code that you type into your command prompt. The tool and instructions are here: https://github.com/fzyukio/split-songs
 
-**–Database hierarchy makes more sense.** If you change metadata associated with an individual animal, such as 'sex', the changes will be reflected for all rows in the table belonging to that individual. This prevents mistakes, such as the same individual being ascribed male sex in some rows and female sex in other rows.
+**–Database hierarchy makes more sense.** If you change 'sex' or 'species' column info associated with an individual animal, the changes will be reflected for all rows in the table belonging to that individual (you may need to refresh your browser to see the change propagate). This prevents mistakes, such as the same individual being ascribed male sex in some rows and female sex in other rows. It also means you only have to enter sex and species information for an individual in one row, saving time. 
 
 **–New 'Added' data column—to record the date a recording was added to the database.** Handy for finding recent files versus files added a long time ago.
 

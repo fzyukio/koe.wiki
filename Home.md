@@ -431,8 +431,11 @@ Label columns (Label, Subfamily, Family)|These are where you label your units. T
 Sex|The sex of the vocalising individual
 Quality|The quality of the song. For example, you could use EX = Excellent, VG = Very Good, G = Good, OK = Ok, B = Bad.
 Similarity Index|Sort by this column to group syllables by acoustic similarity (provided you have calculated similarity index as above).
-Note|Write notes about a row
+Note|Write notes about a row (free format)
 Date|The date of the raw recording
+Added|The date the song was added to the database
+
+If you change metadata associated with an individual animal, such as 'sex', the changes will be reflected for all rows in the table belonging to that individual. This prevents mistakes, such as the same individual being ascribed male sex in some rows and female sex in other rows.
 
 A future _Koe_ update will allow a user to add custom annotation columns, such as a species column. In the meantime a user can simply co-opt one of the existing annotation columns for their purposes, such as labelling species. 
 

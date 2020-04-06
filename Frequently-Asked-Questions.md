@@ -1,7 +1,7 @@
 # How do I report bugs or suggest features?
 Your bug reporting and feature requests help us make *Koe* a joy to use!
 
-Live chat with us at our Facebook page [www.facebook.com/KoeSoftware](www.facebook.com/KoeSoftware). Alternatively, send us an email at [koe@io.ac.nz](mailto:koe@io.ac.nz). Check out the current list of known bugs and feature requests under the [**Issues**](https://github.com/fzyukio/koe/issues) tab in GitHub. 
+Live chat with us at our Facebook page [www.facebook.com/KoeSoftware](www.facebook.com/KoeSoftware). Alternatively, send us an email at [koe@io.ac.nz](mailto:koe@io.ac.nz). Chec__k out the current list of known bugs and feature requests under the [**Issues**](https://github.com/fzyukio/koe/issues) tab in GitHub. 
  
 
 # Can I install *Koe* on my local machine?
@@ -15,10 +15,10 @@ For instructions on how to grant permissions, see: https://github.com/fzyukio/ko
 
 
 # How can I adjust spectrogram settings to suit the Hz range of my species?
-Currently you can adjust spectrogram colourmap, contrast, and time-axis zoom. We recognise the need to be able to specify spectrogram floor/ceiling, especially for species with low-pitched vocalisations. We are working on expanding the range of spectrogram settings. Contact us to tell us more about the requirements of your species, so that we can make sure Koe is useful for you.
+Currently you can adjust spectrogram colourmap, contrast, and time-axis zoom. We recognise the need to be able to specify spectrogram floor/ceiling, especially for species with low-pitched vocalisations. We are working on expanding the range of spectrogram settings. Contact us to tell us more about the requirements of your species, so that we can make sure _Koe_ is useful for you.
 
 # I have already segmented units in other software. Can I import this information into *Koe*?
-Rejoice! You can import segmentation data as unit start/end-points in a csv file, thereby avoiding having to re-segment units in Koe. 
+Rejoice! You can import segmentation data as unit start/end-points in a csv file, thereby avoiding having to re-segment units in *Koe*. 
 
 See [https://github.com/fzyukio/koe/wiki#import-unit-segmentation-from-csv](https://github.com/fzyukio/koe/wiki#import-unit-segmentation-from-csv)
 

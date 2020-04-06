@@ -634,8 +634,18 @@ If you want to create a subset that you can modify independently from the parent
 
 # Keyboard shortcuts cheat sheet
 
+### Browser shortcuts
+**In Chrome:**
+|Hotkey|Action|
+|--|--|
+|`Ctrl`+`Page Up` / `Ctrl`+`Page Down`|Toggle between browser tabs|
+|`Alt`+`D`, then `Alt`+`Enter`|Duplicate current tab|
+|`F5`| Refresh current tab
+|`F12` (brings up developer panel) + long-click browser refresh button > *Empty Cache and Hard Reload*|Can resolve _Koe_ glitches. Try it—if you don't mind emptying your cache 
+
 ### Navigating data tables generally
-|Hotkey|Use|
+These hotkeys are common to all views with data tables. Additional view-specific hotkeys are given in the following sections.
+|Hotkey|Action|
 |--|--|
 |`←` `↑` `↓` `→`|Navigate the table grid|
 |`Home`|Jump to first cell in row
@@ -643,37 +653,31 @@ If you want to create a subset that you can modify independently from the parent
 |`Page Up`/`Page Down`|Page the table one screen-height at a time|
 |`click` on table header, `Shift`+`click` on subsequent headers|Sort by multiple columns, in the priority order headers were clicked|
 
-
+### *View all songs* view
+|Hotkey|Action|
+|--|--|
+|`Spacebar`|Check/uncheck checkbox when checkbox cell is active|
+|`Shift`+`click` on checkbox| Select a range (i.e. selects all rows between the last selected checkbox and the `Shift`+clicked checkbox)|
 
 ### Segmenting songs into units—*Segment songs into units* view
 
-|Hotkey|Use|
+|Hotkey|Action|
 |--|--|
 |`Shift` while mousing over segmented unit box|Reveal unit selection box start/end handles; click and drag handles while holding `Shift` to adjust|
-|`Hotkey coming`/`Hotkey coming`|Page spectrogram one screen-width forwards/backwards, to whip through a recording quickly while segmenting units|
-|`←` `↑` `↓` `→`|Navigate the table grid|
-|`Home`|Jump to first cell in row
-|`End`|Jump to end cell in row|
-|`Page Up`/`Page Down`|Page the table one screen-height at a time|
-|`click` on table header, `Shift`+`click` on subsequent headers|Sort by multiple columns, in the priority order headers were clicked|
+|`Hotkey coming`/`Hotkey coming`|Page spectrogram one screen-width forwards/backwards, to navigate through a recording quickly while segmenting units|
 |`Spacebar`|Check/uncheck checkbox when checkbox cell is active|
 |`Shift`+`click` on checkbox| Select a range (i.e. selects all rows between the last selected checkbox and the `Shift`+clicked checkbox)|
 
 ### Classifying units—*Unit table* view
-Units can have three sets of labels at once, using the three label columns: Label, Subfamily and Family. You can use these to label at different scales, e.g. fine-scale, intermediate-scale and broad-scale classification. Or you may choose to use these columns for other purposes. Up to you! The freedom is exhilirating.  
-|Hotkey|Use|
+Units can have three sets of labels at once, using the three label columns: *Label*, *Subfamily* and *Family*. You can use these to label at different scales, e.g. fine-scale, intermediate-scale and broad-scale classification. Or you may choose to use these columns for other purposes—it's up to you!  
+|Hotkey|Action|
 |--|--|
-|`←` `↑` `↓` `→`|Navigate the unit table grid|
-|`Page Up` / `Page Down`|Page the unit table one screen-height at a time|
-|`Home`|Jump to first cell in row
-|`End`|Jump to end cell in row|
 |`Spacebar`|**Play audio** (when spectrogram cell is active); **Check/uncheck** row selection checkbox (when checkbox cell is active) |
 |`Shift`+`click` on checkbox| Select a range (i.e. selects all rows between the last selected checkbox and the `Shift`+clicked checkbox)|
-|`click` on table header, `Shift`+`click` on subsequent headers|Sort by columns, in the order headers were clicked |
 |`Ctrl`+`Shift`+`L`| bulk-label all selected rows in *Label* column (e.g. fine-scale classification) |
 |`Ctrl`+`Shift`+`S`|bulk-label all selected rows in *Subfamily* column (e.g. intermediate-scale classification)|
 |`Ctrl`+`Shift`+`F`|bulk-label all selected rows in *Family* column (e.g. broad-scale classification)
-|`Ctrl`+`|Deselect all currently selected rows|
+|`Ctrl`+`|**Deselect** all currently selected rows|
 
 
 **Suggestions for other hotkeys? Let us know!**

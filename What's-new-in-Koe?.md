@@ -1,3 +1,5 @@
+![Photo by Anders Jacobsen on Unsplash](https://i.ibb.co/3zzb5x9/anders-jacobsen-4-RC-a-A6xr-Ys-unsplash-HIPPO1.png)
+
 We update this page regularly to report new features and bug fixes.
 
 # 06/04/2020

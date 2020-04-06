@@ -656,7 +656,7 @@ If you want to create a subset that you can modify independently from the parent
 |`End`|Jump to end cell in row|
 |`Page Up`/`Page Down`|Page the table one screen-height at a time|
 |`click` on table header, `Shift`+`click` on subsequent headers|Sort by multiple columns, in the priority order headers were clicked|
-|`Spacebar`|Check/uncheck checkbox when checkbox cell is active (*Segment songs into units* and *Unit table* views)|
+|`Spacebar`|Check/uncheck checkbox when checkbox cell is active|
 |`Shift`+`click` on checkbox| Select a range (i.e. selects all rows between the last selected checkbox and the `Shift`+clicked checkbox)|
 
 ### Classifying units—*Unit table* view

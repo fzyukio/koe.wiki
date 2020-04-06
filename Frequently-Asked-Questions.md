@@ -1,5 +1,5 @@
 # How do I report bugs or suggest features?
-Your bug reporting and feature requests help us make **Koe** a joy to use!
+Your bug reporting and feature requests help us make *Koe* a joy to use!
 
 Live chat with us at our Facebook page [www.facebook.com/KoeSoftware](www.facebook.com/KoeSoftware). Alternatively, send us an email at [koe@io.ac.nz](mailto:koe@io.ac.nz). Check out the current list of known bugs and feature requests under the [**Issues**](https://github.com/fzyukio/koe/issues) tab in GitHub. 
  

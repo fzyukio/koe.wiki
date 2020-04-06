@@ -1,5 +1,9 @@
 We update this page regularly to report new features and bug fixes.
 
+# 06/04/2020
+Added keyboard shortcuts section to wiki: https://github.com/fzyukio/koe/wiki#keyboard-shortcuts
+
+
 # 01/04/2020 — Version 5.4.1
 
 ## New stuff

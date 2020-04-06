@@ -53,6 +53,7 @@ Table of Contents
 - [Exporting your data](#exporting-your-data)
 - [Copy songs to another database](#copy-songs-to-another-database)
 - [Make database subsets (collections)](#make-database-subsets-collections)
+- [Keyboard shortcuts cheat sheet](#keyboard-shortcuts-cheat-sheet)
 - [[Analysis Tutorial: Case Study of NZ bellbird song]]
 - [[Frequently Asked Questions]]
 
@@ -447,6 +448,8 @@ Sort by a column by clicking on its header (e.g. **Duration**). To sort by multi
 ## Classifying
 [Back to table of contents](#table-of-contents)
 
+Units can have three sets of labels at once, using the three label columns: Label, Subfamily and Family. You can use these to label at different scales, e.g. fine-scale, intermediate-scale and broad-scale classification. Or you may choose to use these columns for other purposes.  
+
 Select multiple rows of the same type by clicking their checkboxes or pressing spacebar with the checkbox cell selected. When you have finished selecting rows, press `Ctrl+Shift+L` to bulk label all selected rows at the fine-scale level. `Ctrl+Shift+F` bulk labels at the broad-scale “Family” level, and `Ctrl+Shift+S` bulk labels at the intermediate “Subfamily” level. 
 
 Alternatively, click the menu button on the right-hand side of the **Label**, **Subfamily** or **Family** column header and select **Bulk set value**:
@@ -628,6 +631,55 @@ If you want to create a subset that you can modify independently from the parent
 
 7. Click **copy**
 
+
+# Keyboard shortcuts cheat sheet
+
+### Navigating data tables generally
+|Hotkey|Use|
+|--|--|
+|`←` `↑` `↓` `→`|Navigate the table grid|
+|`Home`|Jump to first cell in row
+|`End`|Jump to end cell in row|
+|`Page Up`/`Page Down`|Page the table one screen-height at a time|
+|`click` on table header, `Shift`+`click` on subsequent headers|Sort by multiple columns, in the priority order headers were clicked|
+
+
+
+### Segmenting songs into units—*Segment songs into units* view
+
+|Hotkey|Use|
+|--|--|
+|`Shift` while mousing over segmented unit box|Reveal unit selection box start/end handles; click and drag handles while holding `Shift` to adjust|
+|`Hotkey coming`/`Hotkey coming`|Page spectrogram one screen-width forwards/backwards, to whip through a recording quickly while segmenting units|
+|`←` `↑` `↓` `→`|Navigate the table grid|
+|`Home`|Jump to first cell in row
+|`End`|Jump to end cell in row|
+|`Page Up`/`Page Down`|Page the table one screen-height at a time|
+|`click` on table header, `Shift`+`click` on subsequent headers|Sort by multiple columns, in the priority order headers were clicked|
+|`Spacebar`|Check/uncheck checkbox when checkbox cell is active (*Segment songs into units* and *Unit table* views)|
+|`Shift`+`click` on checkbox| Select a range (i.e. selects all rows between the last selected checkbox and the `Shift`+clicked checkbox)|
+
+### Classifying units—*Unit table* view
+Units can have three sets of labels at once, using the three label columns: Label, Subfamily and Family. You can use these to label at different scales, e.g. fine-scale, intermediate-scale and broad-scale classification. Or you may choose to use these columns for other purposes. Up to you! The freedom is exhilirating.  
+|Hotkey|Use|
+|--|--|
+|`←` `↑` `↓` `→`|Navigate the unit table grid|
+|`Page Up` / `Page Down`|Page the unit table one screen-height at a time|
+|`Home`|Jump to first cell in row
+|`End`|Jump to end cell in row|
+|`Spacebar`|**Play audio** (when spectrogram cell is active); **Check/uncheck** row selection checkbox (when checkbox cell is active) |
+|`Shift`+`click` on checkbox| Select a range (i.e. selects all rows between the last selected checkbox and the `Shift`+clicked checkbox)|
+|`click` on table header, `Shift`+`click` on subsequent headers|Sort by columns, in the order headers were clicked |
+|`Ctrl`+`Shift`+`L`| bulk-label all selected rows in *Label* column (e.g. fine-scale classification) |
+|`Ctrl`+`Shift`+`S`|bulk-label all selected rows in *Subfamily* column (e.g. intermediate-scale classification)|
+|`Ctrl`+`Shift`+`F`|bulk-label all selected rows in *Family* column (e.g. broad-scale classification)
+|`Ctrl`+`|Deselect all currently selected rows|
+
+
+**Suggestions for other hotkeys? Let us know!**
+
+
 =================================================
 
-NEXT PAGE: [[Analysis Tutorial: Case Study of NZ bellbird song]].
+JUMP TO: [[Analysis Tutorial: Case Study of NZ bellbird song]].
+JUMP TO: [[Frequently Asked Questions]]

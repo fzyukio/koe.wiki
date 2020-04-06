@@ -53,7 +53,7 @@ Table of Contents
 - [Exporting your data](#exporting-your-data)
 - [Copy songs to another database](#copy-songs-to-another-database)
 - [Make database subsets (collections)](#make-database-subsets-collections)
-- [Keyboard shortcuts](#keyboard-shortcuts-cheat-sheet)
+- [Keyboard shortcuts](#keyboard-shortcuts)
 - [[Analysis Tutorial: Case Study of NZ bellbird song]]
 - [[Frequently Asked Questions]]
 
@@ -632,7 +632,7 @@ If you want to create a subset that you can modify independently from the parent
 7. Click **copy**
 
 
-# Keyboard shortcuts cheat sheet
+# Keyboard shortcuts
 
 ### Browser shortcuts
 **In Chrome:**

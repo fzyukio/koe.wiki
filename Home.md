@@ -53,7 +53,7 @@ Table of Contents
 - [Exporting your data](#exporting-your-data)
 - [Copy songs to another database](#copy-songs-to-another-database)
 - [Make database subsets (collections)](#make-database-subsets-collections)
-- [Keyboard shortcuts cheat sheet](#keyboard-shortcuts-cheat-sheet)
+- [Keyboard shortcuts](#keyboard-shortcuts-cheat-sheet)
 - [[Analysis Tutorial: Case Study of NZ bellbird song]]
 - [[Frequently Asked Questions]]
 

@@ -1,3 +1,5 @@
+![](https://i.ibb.co/ZXq8K40/vlad-tchompalov-ku-TZUOVRp-Oo-unsplash-PARROT1.png)
+
 # How do I report bugs or suggest features?
 Your bug reporting and feature requests help us make *Koe* a joy to use!
 

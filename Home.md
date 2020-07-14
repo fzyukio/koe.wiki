@@ -308,12 +308,19 @@ Go to *Extract features and compare* > *Extract unit features*, then:
 
 The _Koe_ server will process your request and send a notification email when your extraction job finishes. (Typically this will take only a minute or two). You can see what sets of features you have previously extracted under the Existing data matrices dropdown in this view.
 
+Features fall into three main categories: frequency domain features, perceptual features, and time domain features.
+
+The time domain represents changes in the signal over time, or more precisely, the changes in air pressure when the sound reaches a microphone, which is measured by voltage value. Features in this category are necessarily extracted directly from the oscillogram without any transformation. Thus, they tend to have excellent time resolution and low computational cost.
+
 Here are the features offered, with descriptions of each (*coming soon*): 
 
 Feature | Description
 --- | ---
-spectral flatness|
-spectral bandwidth|
+spectral_flatness|Also known as **Wiener entropy** is a measure of the noisiness of the spectrum, of which the higher value correspond to a more uniform distribution of power over all frequencies. It is computed as the ratio of the geometric mean over the arithmetic mean of the spectrum: $$SF = \sqrt[N]{\prod_{n=1}^{N}x(n)} \Bigg/%$$$$\frac{1}{N} \sum_{n=1}^{N}x(n)$$
+spectral_bandwidth|
+spectral_centroid|is the centre of gravity of the spectrum, calculated as the weighted mean of the frequencies using their normalised magnitude as weights: $$SC = \sum_{n=1}^{N} \Big(f(n) \times x(n)\Big) \Bigg/ \sum_{n=1}^{N} x(n)$$ Where $N$ is the total number of frequency bins, $a(n)$ is the normalised magnitude of the spectrum at bin $n$ and $f(n)$ is the centre frequency of bin $n$. Value of SC is the frequency where most of the energy is concentrated in, which is usually where the dominant frequency is found.
+spectral_flatness|Also known as **Wiener entropy** is a measure of the noisiness of the spectrum, of which the higher value correspond to a more uniform distribution of power over all frequencies. It is computed as the ratio of the geometric mean over the arithmetic mean of the spectrum:
+spectral bandwidth|Also known as **Spectral Spread**, is usually defined as the magnitude-weighted average of the differences between the spectral components and the spectral centroid
 spectral centroid|
 spectral contrast|
 tonnetz|
@@ -322,7 +329,7 @@ chroma stft|
 chroma cqt|
 chroma cens|
 mfcc|
-zero crossing rate|
+zero crossing rate|Defined as the number of zero crossings per second. An efficient way to approximate the dominant frequency
 total energy|
 aggregate entropy|
 average entropy|

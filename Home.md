@@ -312,43 +312,46 @@ Features fall into three main categories: frequency domain features, perceptual 
 
 The time domain represents changes in the signal over time, or more precisely, the changes in air pressure when the sound reaches a microphone, which is measured by voltage value. Features in this category are necessarily extracted directly from the oscillogram without any transformation. Thus, they tend to have excellent time resolution and low computational cost.
 
-Here are the features offered, with descriptions of each (*coming soon*): 
+Here are the features offered, with descriptions of each (equations do not display properly, so we are planning a move of the wiki to an html website in the near future) 
 
 Feature | Description
 --- | ---
 spectral_flatness|Also known as **Wiener entropy** is a measure of the noisiness of the spectrum, of which the higher value correspond to a more uniform distribution of power over all frequencies. It is computed as the ratio of the geometric mean over the arithmetic mean of the spectrum: $$SF = \sqrt[N]{\prod_{n=1}^{N}x(n)} \Bigg/%$$$$\frac{1}{N} \sum_{n=1}^{N}x(n)$$
-spectral_bandwidth|
-spectral_centroid|is the centre of gravity of the spectrum, calculated as the weighted mean of the frequencies using their normalised magnitude as weights: $$SC = \sum_{n=1}^{N} \Big(f(n) \times x(n)\Big) \Bigg/ \sum_{n=1}^{N} x(n)$$ Where $N$ is the total number of frequency bins, $a(n)$ is the normalised magnitude of the spectrum at bin $n$ and $f(n)$ is the centre frequency of bin $n$. Value of SC is the frequency where most of the energy is concentrated in, which is usually where the dominant frequency is found.
-spectral_flatness|Also known as **Wiener entropy** is a measure of the noisiness of the spectrum, of which the higher value correspond to a more uniform distribution of power over all frequencies. It is computed as the ratio of the geometric mean over the arithmetic mean of the spectrum:
-spectral bandwidth|Also known as **Spectral Spread**, is usually defined as the magnitude-weighted average of the differences between the spectral components and the spectral centroid
-spectral centroid|
-spectral contrast|
-tonnetz|
-spectral rolloff|
-chroma stft|
-chroma cqt|
-chroma cens|
+spectral_bandwidth|Also known as **Spectral Spread**, is usually defined as the magnitude-weighted average of the differences between the spectral components and the spectral centroid [equation does not diplay on GitHub]
+spectral_centroid|is the centre of gravity of the spectrum, calculated as the weighted mean of the frequencies using their normalised magnitude as weights: [equation does not diplay on GitHub] Where $N$ is the total number of frequency bins, $a(n)$ is the normalised magnitude of the spectrum at bin $n$ and $f(n)$ is the centre frequency of bin $n$. Value of SC is the frequency where most of the energy is concentrated in, which is usually where the dominant frequency is found.
+spectral_contrast|
+spectral_rolloff|Is defined as the \textit{N}\% percentile of the power spectrum. In practice, the value of \textit{N} is usually at the higher end (85, 95, etc). Spectral Centre is a Spectral Rolloff with $N=50$.
 mfcc|
-zero crossing rate|Defined as the number of zero crossings per second. An efficient way to approximate the dominant frequency
-total energy|
-aggregate entropy|
-average entropy|
-average power|
-max power|
-max frequency|
-frequency modulation|
-amplitude modulation|
-goodness of pitch|
+zero_crossing_rate|Defined as the number of zero crossings per second. An efficient way to approximate the dominant frequency|
+total_energy|
+aggregate_entropy|
+average_entropy|
+average_power|
+max_power|
+max_frequency|
+frequency_modulation|
+amplitude_modulation|
+goodness_of_pitch|
 amplitude|
-normalise|
 entropy|
-mean frequency|
-spectral continuity|
+mean_frequency|
+spectral_continuity|
 duration|
-frame entropy|
-average frame power|
-max frame power|
-dominant frequency|	
+frame_entropy|
+average_frame_power|
+max_frame_power|
+dominant_frequency|
+spectral_flux|Is the measure of the changes in the shape of the spectrum over time. SF is computed as the Euclidean ($L^2$) distance of two consecutive spectral frames with normalised PSD
+spectral_crest|Is the opposite of **Spectral Flatness**. it measures how peaky the spectrum is. A noisy spectrum have low value of SCF compare to a clear tonal spectrum. It is calculated as the ratio of the peak over the mean frequency value: [equation does not diplay on GitHub wiki]
+spectral_skewness|
+spectral_kurtosis|
+spectral_decrease|
+harmonic_ratio|Is the ratio of harmonic power to total power; it is computed in the autocorrelation domain and defined as the maximum value of the normalised autocorrelation function (after having ignored the zero-lag peak) within a frame of length $k$ [equation does not display on GitHub wiki]
+fundamental_frequency|Is the lowest frequency of a harmonic series. It concurs with the rate of oscillation of the sound source. The FF is the same as the dominant frequency in case of pure-tone signals, which makes it relatively straightforward to determine. However, this is not the case with speech and many bird's vocalisations, which produce complex sound (having harmonic structure). The fundamental frequency of a harmonic series can be determined as either the lowest harmonic or more reliably (in the case of missing fundamental) by finding the largest common denominator of the harmonics.
+mfc|
+mfcc_delta|
+mfcc_delta2|
+log_attack_time|
 
 Most of these features are frame-based, with the result that units of different lengths are represented by unequal-length feature sequences. It is therefore necessary to aggregate these sequences to arrive at the same dimensional representation for each unit, so that units can be compared.
 Aggregation methods offered:

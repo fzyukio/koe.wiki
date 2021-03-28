@@ -7,7 +7,7 @@
 
 ![Koe Bioacoustics Software](https://i.ibb.co/s608SrX/Koe-Logo-In-Circle-with-Word-next-to-it-SMALLER4.png)
 
-***Koe*** **is open-source web-based software for analysing animal vocalisations. There is also a standalone version for your computer which anyone can download and run on their own computer: [https://github.com/fzyukio/koe-docker](https://github.com/fzyukio/koe-docker).**
+***Koe*** **is open-source web-based software for analysing animal vocalisations. There is also a standalone version which anyone can download and run on their own computer: [https://github.com/fzyukio/koe-docker](https://github.com/fzyukio/koe-docker).**
 
 Read the  *Methods in Ecology and Evolution* paper [here](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210X.13336). **Please cite this paper if you publish using *Koe***
 

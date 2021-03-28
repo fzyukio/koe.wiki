@@ -2,10 +2,13 @@
 
 ### *We update this page regularly to report new features and bug fixes.*
 
-# 29/03/2021
+# 29/03/2021 — New Release — Version 6.1
+
 **Added standalone version of Koe** 
 Good news! A standalone version of Koe is now available too. Anyone can download and run on their own computer: [https://github.com/fzyukio/koe-docker](https://github.com/fzyukio/koe-docker).
 
+**New stuff and fixed stuff**
+See list of changes here: https://github.com/fzyukio/koe/releases/tag/v6.1
 
 
 # 06/04/2020

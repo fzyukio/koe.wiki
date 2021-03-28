@@ -2,6 +2,12 @@
 
 ### *We update this page regularly to report new features and bug fixes.*
 
+# 29/03/2021
+**Added standalone version of Koe** 
+Good news! A standalone version of Koe is now available too. Anyone can download and run on their own computer: [https://github.com/fzyukio/koe-docker](https://github.com/fzyukio/koe-docker).
+
+
+
 # 06/04/2020
 **Added keyboard shortcuts section to wiki** 
 (https://github.com/fzyukio/koe/wiki#keyboard-shortcuts)

@@ -674,7 +674,7 @@ These hotkeys are common to all views with data tables. Additional view-specific
 |Hotkey|Action|
 |--|--|
 |`Shift` while mousing over segmented unit box|Reveal unit selection box start/end handles; click and drag handles while holding `Shift` to adjust|
-|`Hotkey coming`/`Hotkey coming`|Page spectrogram one screen-width forwards/backwards, to navigate through a recording quickly while segmenting units|
+|`←` /`→`|Scroll spectrogram forwards/backwards (click in spectrogram area first to activate)|
 |`Spacebar`|Check/uncheck checkbox when checkbox cell is active|
 |`Shift`+`click` on checkbox| Select a range (i.e. selects all rows between the last selected checkbox and the `Shift`+clicked checkbox)|
 

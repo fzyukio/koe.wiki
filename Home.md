@@ -308,66 +308,164 @@ Go to *Extract features and compare* > *Extract unit features*, then:
 
 The _Koe_ server will process your request and send a notification email when your extraction job finishes. (Typically this will take only a minute or two). You can see what sets of features you have previously extracted under the Existing data matrices dropdown in this view.
 
+Currently, all extracted features are equally weighted — the user cannot alter the weightings.
+
 Features fall into three main categories: frequency domain features, perceptual features, and time domain features.
 
 The time domain represents changes in the signal over time, or more precisely, the changes in air pressure when the sound reaches a microphone, which is measured by voltage value. Features in this category are necessarily extracted directly from the oscillogram without any transformation. Thus, they tend to have excellent time resolution and low computational cost.
 
-Here are the features offered, with descriptions of each (equations do not display properly, so we are planning a move of the wiki to an html website in the near future) 
+Here are the features offered, with descriptions of each.
 
-Feature | Description
---- | ---
-spectral_flatness|Also known as **Wiener entropy** is a measure of the noisiness of the spectrum, of which the higher value correspond to a more uniform distribution of power over all frequencies. It is computed as the ratio of the geometric mean over the arithmetic mean of the spectrum: $$SF = \sqrt[N]{\prod_{n=1}^{N}x(n)} \Bigg/%$$$$\frac{1}{N} \sum_{n=1}^{N}x(n)$$
-spectral_bandwidth|Also known as **Spectral Spread**, is usually defined as the magnitude-weighted average of the differences between the spectral components and the spectral centroid [equation does not diplay on GitHub]
-spectral_centroid|is the centre of gravity of the spectrum, calculated as the weighted mean of the frequencies using their normalised magnitude as weights: [equation does not diplay on GitHub] Where $N$ is the total number of frequency bins, $a(n)$ is the normalised magnitude of the spectrum at bin $n$ and $f(n)$ is the centre frequency of bin $n$. Value of SC is the frequency where most of the energy is concentrated in, which is usually where the dominant frequency is found.
-spectral_contrast|
-spectral_rolloff|Is defined as the \textit{N}\% percentile of the power spectrum. In practice, the value of \textit{N} is usually at the higher end (85, 95, etc). Spectral Centre is a Spectral Rolloff with $N=50$.
-mfcc|
-zero_crossing_rate|Defined as the number of zero crossings per second. An efficient way to approximate the dominant frequency|
-total_energy|
-aggregate_entropy|
-average_entropy|
-average_power|
-max_power|
-max_frequency|
-frequency_modulation|
-amplitude_modulation|
-goodness_of_pitch|
-amplitude|
-entropy|
-mean_frequency|
-spectral_continuity|
-duration|
-frame_entropy|
-average_frame_power|
-max_frame_power|
-dominant_frequency|
-spectral_flux|Is the measure of the changes in the shape of the spectrum over time. SF is computed as the Euclidean ($L^2$) distance of two consecutive spectral frames with normalised PSD
-spectral_crest|Is the opposite of **Spectral Flatness**. it measures how peaky the spectrum is. A noisy spectrum have low value of SCF compare to a clear tonal spectrum. It is calculated as the ratio of the peak over the mean frequency value: [equation does not diplay on GitHub wiki]
-spectral_skewness|
-spectral_kurtosis|
-spectral_decrease|
-harmonic_ratio|Is the ratio of harmonic power to total power; it is computed in the autocorrelation domain and defined as the maximum value of the normalised autocorrelation function (after having ignored the zero-lag peak) within a frame of length $k$ [equation does not display on GitHub wiki]
-fundamental_frequency|Is the lowest frequency of a harmonic series. It concurs with the rate of oscillation of the sound source. The FF is the same as the dominant frequency in case of pure-tone signals, which makes it relatively straightforward to determine. However, this is not the case with speech and many bird's vocalisations, which produce complex sound (having harmonic structure). The fundamental frequency of a harmonic series can be determined as either the lowest harmonic or more reliably (in the case of missing fundamental) by finding the largest common denominator of the harmonics.
-mfc|
-mfcc_delta|
-mfcc_delta2|
-log_attack_time|
+### spectral_flatness
 
-Most of these features are frame-based, with the result that units of different lengths are represented by unequal-length feature sequences. It is therefore necessary to aggregate these sequences to arrive at the same dimensional representation for each unit, so that units can be compared.
-Aggregation methods offered:
+Also known as **Wiener entropy**.  A measure of the noisiness of the spectrum, where higher values correspond to a more uniform distribution of power over all frequencies. White noise will have a high entropy, whereas a pure-tone note will have a low entropy. 
 
-Aggregation method | Description
---- | ---
-Mean|
-Median|
-Standard Deviation|
-Divcon_3_mean|
-Divcon_5_mean|
-Divcon_7_mean|	
+It is computed as the ratio of the geometric mean over the arithmetic mean of the spectrum: 
+![Spectral Flatness Equation](https://i.ibb.co/HhyP7rv/Spectral-Flatness-Equation.jpg)
+
+### spectral_bandwidth
+Also known as **Spectral Spread**, is usually defined as the magnitude-weighted average of the differences between the spectral components and the spectral centroid
+
+![spectral bandwith equation](https://i.ibb.co/Z6Mh0DX/Spectral-Bandwidth.jpg)
+
+### spectral_centroid
+The centre of gravity of the spectrum, calculated as the weighted mean of the frequencies using their normalised magnitude as weights: 
+
+![spectral centroid equation](https://i.ibb.co/CBhf8mP/Spectral-Centroid-Equation.jpg)
+
+Where <img src="https://render.githubusercontent.com/render/math?math=N"> is the total number of frequency bins, <img src="https://render.githubusercontent.com/render/math?math=a(n)"> is the normalised magnitude of the spectrum at bin <img src="https://render.githubusercontent.com/render/math?math=n$"> and <img src="https://render.githubusercontent.com/render/math?math=f(n)"> is the centre frequency of bin <img src="https://render.githubusercontent.com/render/math?math=n">. The value of spectral centroid is the frequency where most of the energy is concentrated in, which is usually where the dominant frequency is found.
+
+### spectral_contrast
+
+### spectral_rolloff
+Defined as the <img src="https://render.githubusercontent.com/render/math?math=Nth"> percentile of the power spectrum. In practice, the value of <img src="https://render.githubusercontent.com/render/math?math=N"> is usually at the higher end (85, 95, etc). Spectral Centre is a Spectral Rolloff with <img src="https://render.githubusercontent.com/render/math?math=N=50">.
+
+### mfcc
+MFCC = Mel-frequency cepstral coefficient. See [this wikipedia article](https://en.wikipedia.org/wiki/Mel-frequency_cepstrum) for an explanation.
+
+### zero_crossing_rate
+Defined as the number of zero crossings per second. An efficient way to approximate the dominant frequency
+
+### total_energy
+
+### aggregate_entropy
+
+### average_entropy
+
+### average_power
+The value of the spectrogram’s power spectral density, as it appears in
+each pixel, or bin, of the spectrogram, averaged over the acoustic unit. The values of the spectrogram’s power spectral density are summed, and the result is then divided by the number of time-frequency bins in the selection. Units: dB. [R}
+
+### max_power
+The maximum power in the [unit? or frame?]. In a grayscale spectrogram, the
+maximum power in a selection is the power at the darkest point in the
+selection. Units: dB re 1 dimensionless sample unit. [R]
+
+### max_frequency
+The frequency at which Max Power/ Peak Power occurs within the
+selection. If Max Power/ Peak Power occurs at more than one time and/or
+frequency, the lowest frequency at Max Time at which Max Power/ Peak
+Power occurs. Units: Hz. [R]
+
+### frequency_modulation
+
+### amplitude_modulation
+
+### goodness_of_pitch
+
+### amplitude
+
+### entropy
+
+### mean_frequency
+
+### spectral_continuity
+
+### duration
+The duration of the acoustic unit (ms)
+
+### frame_entropy
+
+### average_frame_power
+
+### max_frame_power
+
+### dominant_frequency
+
+### spectral_flux
+Is the measure of the changes in the shape of the spectrum over time. SF is computed as the Euclidean <img src="https://render.githubusercontent.com/render/math?math=(L^2)"> distance of two consecutive spectral frames with normalised PSD
+
+### spectral_crest
+Is the opposite of **Spectral Flatness**. it measures how peaky the spectrum is. A noisy spectrum has a low value of SCF compare to a clear tonal spectrum. It is calculated as the ratio of the peak over the mean frequency value: 
+
+![spectral crest equation](https://i.ibb.co/zxNKp60/Spectral-Crest.jpg)
+
+### spectral_skewness
+
+![spectral skewness equation]()
+
+### spectral_kurtosis
+
+![spectral kurtosis equation]()
+
+### spectral_decrease
+
+![spectral decrease equation]()
+
+### harmonic_ratio
+Is the ratio of harmonic power to total power; it is computed in the autocorrelation domain and defined as the maximum value of the normalised autocorrelation function (after having ignored the zero-lag peak) within a frame of length <img src="https://render.githubusercontent.com/render/math?math=k">
+
+![harmonic ratio equation]()
+
+Where <img src="https://render.githubusercontent.com/render/math?math=s(j)"> is the function of sound pressure in time domain
+
+
+
+### fundamental_frequency
+Is the lowest frequency of a harmonic series. It concurs with the rate of oscillation of the sound source. The FF is the same as the dominant frequency in case of pure-tone signals, which makes it relatively straightforward to determine. However, this is not the case with speech and many bird's vocalisations, which produce complex sound (having harmonic structure). The fundamental frequency of a harmonic series can be determined as either the lowest harmonic or more reliably (in the case of missing fundamental) by finding the largest common denominator of the harmonics.
+
+![fundamental frequency equation]()
+
+### mfc
+
+Mel-frequency cepstrum. See [this wikipedia article](https://en.wikipedia.org/wiki/Mel-frequency_cepstrum) for an explanation.
+
+
+### mfcc_delta
+
+MFCC = Mel-frequency cepstral coefficient. See [this wikipedia article](https://en.wikipedia.org/wiki/Mel-frequency_cepstrum) for an explanation.
+
+### mfcc_delta2
+
+MFCC = Mel-frequency cepstral coefficient. See [this wikipedia article](https://en.wikipedia.org/wiki/Mel-frequency_cepstrum) for an explanation.
+
+### log_attack_time
+
+is the logarithm of time duration from the beginning of the sound to the point where the envelope reaches its first maximum. Log Attack Time characterises the attack of sound, which can be smooth or sudden.
+
+
+## Aggregation methods
+Many of the available features are frame-based, with the result that units of different lengths are represented by unequal-length feature sequences. It is therefore necessary to aggregate these sequences to arrive at the same dimensional representation for each unit, so that units can be compared. Thus, when extracting features, **you must select at least one aggregation method**. Aggregation methods will be applied to all the features being extracted. For example, if you extract 10 features and tick only the *Median* aggregation method, the output will be the median values for each of the 10 features for every unit in the analysis.
+
+Aggregation methods offered in Koe:
+
+### Mean
+This will **average** the measurements over each unit. 
+ 
+### Median
+This will take the **median** measurements of each unit. 
+
+### Standard Deviation
+This will take the **standard deviation** of the measurements of each unit. 
+
+### Divcon_3_mean, Divcon_5_mean, Divcon_7_mean
+'Divcon' stands for 'Divide and Conquer' (a computer science term). In this case, the spectrogram of the acoustic unit is being subdivided into a grid of cells, and those cells are indexed with a number. Thus, **Divcon_3_mean** will take **cell 3** of the grid and find the mean measurements just within that area of the spectrogram. Likewise for the other Divcon aggregation methods, just with different cells. This could be of use when there is a particular region of the unit that is of interest to measure. *How many cells are there in the Divcon grid overlaying an acoustic unit? And how do you know where Divcon cells will map to on the spectrogram?* Good questions. We will answer them as soon as we can. We suggest using this aggregation method just for your own interest in the meantime.
+
 
 To export extracted feature matrices as `csv` for external use, click **Download**. 
 
 ***If your dataset is very big, you will need a lot of free RAM for this to work. For example, with 21k units, you will need at least 8 GB of free RAM***.
+
 
 # Construct ordination
 [Back to table of contents](#table-of-contents)

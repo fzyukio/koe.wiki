@@ -1,7 +1,3 @@
-Maths test: 
-
-Where <img src="https://render.githubusercontent.com/render/math?math=N"> is the total number of frequency bins, $a(n)$ is the normalised magnitude of the spectrum at bin $n$ and $f(n)$ is the centre frequency of bin $n$. Value of SC is the frequency where most of the energy is concentrated in, which is usually where the dominant frequency is found.
-
 ![Koe works in most browsers, but has been tested most extensively in Chrome. If you experience issues, try Chrome first, then contact us.](https://i.ibb.co/7rp86F3/Koe-works-with-Chrome-only-3.png)
 
 ![To report bugs or suggest features, chat with us directly at facebook.com/KoeSoftware](https://i.ibb.co/XL9TCdw/Contact-us-Koe2.png)

@@ -513,7 +513,6 @@ Where <img src="https://render.githubusercontent.com/render/math?math=s(j)"> is 
 
 Is the lowest frequency of a harmonic series. It concurs with the rate of oscillation of the sound source. The FF is the same as the dominant frequency in case of pure-tone signals, which makes it relatively straightforward to determine. However, this is not the case with speech and many bird' vocalisations, which are complex sounds (having harmonic structure). The fundamental frequency of a harmonic series can be determined as either the lowest harmonic or more reliably (in the case of missing fundamental) by finding the largest common denominator of the harmonics.
 
-![fundamental frequency equation]()
 
 ### mfc
 

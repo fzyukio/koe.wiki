@@ -318,7 +318,7 @@ Here are the features offered, with descriptions of each.
 
 ### spectral_flatness
 
-Also known as **Wiener entropy**.  A measure of the noisiness of the spectrum, where higher values correspond to a more uniform distribution of power over all frequencies. White noise will have a high entropy, whereas a pure-tone note will have a low entropy. 
+Also known as **Wiener entropy**. A measure of the noisiness of the spectrum, where higher values correspond to a more uniform distribution of power over all frequencies. White noise will have a high entropy, whereas a pure-tone note will have a low entropy. 
 
 It is computed as the ratio of the geometric mean to the arithmetic mean of the spectrum: 
 ![Spectral Flatness Equation](https://i.ibb.co/HhyP7rv/Spectral-Flatness-Equation.jpg)
@@ -340,19 +340,19 @@ Where <img src="https://render.githubusercontent.com/render/math?math=N"> is the
 
 ### spectral_contrast
 
-_Explanation in progress_
-
 Spectral contrast is defined as the decibel difference between peaks and valleys in the spectrum.
+
+Each frame of a spectrogram <img src="https://render.githubusercontent.com/render/math?math=S"> is divided into sub-bands. For each sub-band, the energy contrast is estimated by comparing the mean energy in the top quantile (peak energy) to that of the bottom quantile (valley energy). High contrast values generally correspond to clear, narrow-band signals, while low contrast values correspond to broad-band noise. 
+
+Jiang, Dan-Ning, Lie Lu, Hong-Jiang Zhang, Jian-Hua Tao, and Lian-Hong Cai. "Music type classification by spectral contrast feature." In Multimedia and Expo, 2002. ICME'02. Proceedings. 2002 IEEE International Conference on, vol. 1, pp. 113-116. IEEE, 2002.
+
 
 ### spectral_rolloff
 
-_Explanation in progress_
+The roll-off frequency is defined for each frame as the center frequency for a spectrogram bin such that at least roll_percent (0.85 by default) of the energy of the spectrum in this frame is contained in this bin and the bins below. This can be used to, e.g., approximate the maximum (or minimum) frequency by setting roll_percent to a value close to 1 (or 0).
 
-Defined as the <img src="https://render.githubusercontent.com/render/math?math=Nth"> percentile of the power spectrum. In practice, the value of <img src="https://render.githubusercontent.com/render/math?math=N"> is usually at the higher end (85, 95, etc). Spectral Centre is a Spectral Rolloff with <img src="https://render.githubusercontent.com/render/math?math=N=50">.
 
 ### mfcc
-
-_Explanation in progress_
 
 MFCC = Mel-frequency cepstral coefficient. See [this wikipedia article](https://en.wikipedia.org/wiki/Mel-frequency_cepstrum) for an explanation.
 
@@ -361,57 +361,44 @@ Defined as the number of zero crossings per second. An efficient way to approxim
 
 ### total_energy
 
-_Explanation in progress_
-
 The total energy within the unit selection bounds.
 For a spectrogram, the energy is calculated as
 
 ![total energy equation](https://i.ibb.co/cLp3vNs/Total-energy.jpg)
 
 where <img src="https://render.githubusercontent.com/render/math?math=f_{1}"> and <img src="https://render.githubusercontent.com/render/math?math=f_{2}"> are the lower and upper frequency limits of the selection (in _Koe_ these are fixed),
-<img src="https://render.githubusercontent.com/render/math?math=t_{1}"> and <img src="https://render.githubusercontent.com/render/math?math=t_{2}">  are the beginning and ending frame numbers of the selection, <img src="https://render.githubusercontent.com/render/math?math=W_{0}"> is the power dB reference value, <img src="https://render.githubusercontent.com/render/math?math=S_{t,f}"> is the spectrogram power spectral density in frame <img src="https://render.githubusercontent.com/render/math?math=t"> and at frequency <img src="https://render.githubusercontent.com/render/math?math=f"> (in dB), and Δ<img src="https://render.githubusercontent.com/render/math?math=f">  is the frequency bin size (which is equal to the sample rate divided by the DFT size).  [R]
+<img src="https://render.githubusercontent.com/render/math?math=t_{1}"> and <img src="https://render.githubusercontent.com/render/math?math=t_{2}">  are the beginning and ending frame numbers of the selection, <img src="https://render.githubusercontent.com/render/math?math=W_{0}"> is the power dB reference value, <img src="https://render.githubusercontent.com/render/math?math=S_{t,f}"> is the spectrogram power spectral density in frame <img src="https://render.githubusercontent.com/render/math?math=t"> and at frequency <img src="https://render.githubusercontent.com/render/math?math=f"> (in dB), and Δ<img src="https://render.githubusercontent.com/render/math?math=f">  is the frequency bin size (which is equal to the sample rate divided by the DFT size). 
 
 ### aggregate_entropy
-
-_Explanation in progress_
 
 The aggregate entropy measures the disorder in a sound by analyzing the energy distribution within a selection. Higher entropy values correspond to greater disorder in the sound whereas a pure tone with energy in only one frequency bin would have zero entropy. By treating the fraction of energy in a selection present in a given frequency bin as a probability, _Koe_ calculates the entropy using:
 
 ![aggregate entropy equation](https://i.ibb.co/DQj72Xh/Aggregate-Entropy-from-Raven.jpg)
 
-where <img src="https://render.githubusercontent.com/render/math?math=H_{sel}">  is the aggregate entropy in the selection and <img src="https://render.githubusercontent.com/render/math?math=f_{1}"> and <img src="https://render.githubusercontent.com/render/math?math=f_{2}"> are the upper and lower frequencies bounds of the selection. <img src="https://render.githubusercontent.com/render/math?math=E_{bin}"> corresponds to the energy in a specific frequency bin over the full time span of the selection, and <img src="https://render.githubusercontent.com/render/math?math=E_{sel}"> is total energy summed over all frequency bins in the selection. The size of a frequency bin is determined by the spectrogram parameters. [R]
+where <img src="https://render.githubusercontent.com/render/math?math=H_{sel}">  is the aggregate entropy in the selection and <img src="https://render.githubusercontent.com/render/math?math=f_{1}"> and <img src="https://render.githubusercontent.com/render/math?math=f_{2}"> are the upper and lower frequencies bounds of the selection. <img src="https://render.githubusercontent.com/render/math?math=E_{bin}"> corresponds to the energy in a specific frequency bin over the full time span of the selection, and <img src="https://render.githubusercontent.com/render/math?math=E_{sel}"> is total energy summed over all frequency bins in the selection. The size of a frequency bin is determined by the spectrogram parameters.
 
 
 ### average_entropy
-
-_Explanation in progress_
 
 The average entropy in a selection is calculated by finding the entropy for each frame in the unit and then taking the average of these values.
 Unlike the aggregate entropy which uses the total energy in a frequency
 bin over the full time span, the average entropy calculates an entropy
 value for each slice in time and then averages. As a result, the average
 entropy measurement describes the amount of disorder for a typical
-spectrum within the selection, whereas the aggregate entropy corresponds to the overall disorder in the sound. [R]
+spectrum within the selection, whereas the aggregate entropy corresponds to the overall disorder in the sound.
 
 ### average_power
 
-_Explanation in progress_
-
-The value of the spectrogram’s power spectral density, as it appears in
-each pixel, or bin, of the spectrogram, averaged over the acoustic unit. The values of the spectrogram’s power spectral density are summed, and the result is then divided by the number of time-frequency bins in the selection. Units: dB. [R]
+To calculate average power, the values of the spectrogram’s power spectral density are summed, and the result is then divided by the number of time-frequency bins in the selection. Units: dB.
 
 ### max_power
 
-_Explanation in progress_
-
-The maximum power within the unit selection bounds. In a grayscale spectrogram, the maximum power in a selection is the power at the darkest point in the selection. Units: dB re 1 dimensionless sample unit. [R]
+The maximum power within the unit selection bounds. In a grayscale spectrogram, the maximum power in a selection is the power at the darkest point in the selection. Units: dB
 
 ### max_frequency
 
-_Explanation in progress_
-
-The frequency at which Max Power/ Peak Power occurs within the
-selection. If Max Power/ Peak Power occurs at more than one time and/or frequency, the lowest frequency at Max Time at which Max Power/ Peak Power occurs. Units: Hz. [R]
+The frequency at which **max_power** occurs within the
+selection. (Returns one value per acoustic unit). Units: Hz.
 
 ### frequency_modulation
 
@@ -430,13 +417,17 @@ See [http://soundanalysispro.com/manual-1/chapter-4-the-song-features-of-sap2/am
 
 ### entropy
 
-_Explanation in progress_ [how does this differ from Wiener entropy?]
+This is **Wiener entropy**, the same as **spectral_flatness** (calculation is less prone to precision loss than **spectral_flatness**).
+
+See [http://soundanalysispro.com/manual-1/chapter-4-the-song-features-of-sap2/frequency-amplitude-modulation]
 
 
 ### mean_frequency
+
 See [http://soundanalysispro.com/manual-1/chapter-4-the-song-features-of-sap2/mean-frequency](http://soundanalysispro.com/manual-1/chapter-4-the-song-features-of-sap2/mean-frequency)
 
 ### spectral_continuity
+
 See [http://soundanalysispro.com/manual-1/chapter-4-the-song-features-of-sap2/spectral-continuity](http://soundanalysispro.com/manual-1/chapter-4-the-song-features-of-sap2/spectral-continuity)
 
 
@@ -444,27 +435,28 @@ See [http://soundanalysispro.com/manual-1/chapter-4-the-song-features-of-sap2/sp
 The duration of the acoustic unit (ms)
 
 ### frame_entropy
-*Explanation in progress*
+The average power is calculated for each frame (time slice), then the entropy of these averages is calculated. (Returns a value per acoustic unit).
 
 ### average_frame_power
-*Explanation in progress*.  The average amount of power per frame (?)...
+Sum of power of each frame, divided by the number of time-frequency bins in each frame. (Returns a value per frame).
 
 ### max_frame_power
-*Explanation in progress*. The value of the frame with maximum power in the unit (?)...
+The power of the darkest pixel (time-frequency bin) on the spectrogram, for each frame. (Returns a value per frame).
 
 ### dominant_frequency
 
-_Explanation in progress_
+The same as **max_frequency** except calculated per frame. (Returns a value per frame).
 
 See [https://arxiv.org/pdf/1306.0103.pdf](https://arxiv.org/pdf/1306.0103.pdf)
 
 ### spectral_flux
-Is the measure of the changes in the shape of the spectrum over time. SF is computed as the Euclidean <img src="https://render.githubusercontent.com/render/math?math=(L^2)"> distance of two consecutive spectral frames with normalised PSD
+
+Is the measure of the changes in the shape of the spectrum over time. SF is computed as the Euclidean <img src="https://render.githubusercontent.com/render/math?math=(L^2)"> distance of two consecutive spectral frames with normalised PSD (power spectral density)
 
 See [https://www.mathworks.com/help/audio/ug/spectral-descriptors.html](https://www.mathworks.com/help/audio/ug/spectral-descriptors.html)
 
 ### spectral_crest
-Is the opposite of **Spectral Flatness**. it measures how peaky the spectrum is. A noisy spectrum has a low value of SCF compare to a clear tonal spectrum. It is calculated as the ratio of the peak over the mean frequency value: 
+(Spectral Crest Factor) is the opposite of **spectral_flatness** (i.e. the opposite of Wiener entropy). it measures how peaky the spectrum is. A noisy spectrum has a low value of SCF compared to a clear tonal spectrum. It is calculated as the ratio of the peak over the mean frequency value: 
 
 ![spectral crest equation](https://i.ibb.co/zxNKp60/Spectral-Crest.jpg)
 
@@ -472,7 +464,7 @@ See [https://www.mathworks.com/help/audio/ug/spectral-descriptors.html](https://
 
 ### spectral_skewness
 
-_Explanation in progress_
+The statistical skewness of the PSD (power spectral density).
 
 The skewness is a measure for how much the shape of the spectrum below the _centre of gravity_ is different from the shape above the mean frequency. For a white noise, the skewness is zero.
 
@@ -481,7 +473,7 @@ See [https://www.mathworks.com/help/audio/ug/spectral-descriptors.html](https://
 
 ### spectral_kurtosis
 
-_Explanation in progress_
+The statistical *kurtosis* of the PSD (power spectral density).
 
 See [https://www.mathworks.com/help/audio/ug/spectral-descriptors.html](https://www.mathworks.com/help/audio/ug/spectral-descriptors.html) for equation.
 
@@ -490,8 +482,6 @@ See [https://www.mathworks.com/help/audio/ug/spectral-descriptors.html](https://
 See [Antoni, J. (2006) "The spectral kurtosis: a useful tool for characterising non-stationary signals"](https://www.sciencedirect.com/science/article/pii/S0888327004001517)
 
 ### spectral_decrease
-
-_Explanation in progress_
 
 See [https://www.mathworks.com/help/audio/ug/spectral-descriptors.html](https://www.mathworks.com/help/audio/ug/spectral-descriptors.html) for equation.
 
@@ -507,11 +497,11 @@ Is the ratio of harmonic power to total power; it is computed in the autocorrela
 
 Where <img src="https://render.githubusercontent.com/render/math?math=s(j)"> is the function of sound pressure in time domain
 
-
+See the book *Matlab Audio Analysis Library* [https://au.mathworks.com/matlabcentral/fileexchange/45831-matlab-audio-analysis-library?focused=3812669&tab=function](https://au.mathworks.com/matlabcentral/fileexchange/45831-matlab-audio-analysis-library?focused=3812669&tab=function)
 
 ### fundamental_frequency
 
-Is the lowest frequency of a harmonic series. It concurs with the rate of oscillation of the sound source. The FF is the same as the dominant frequency in case of pure-tone signals, which makes it relatively straightforward to determine. However, this is not the case with speech and many bird' vocalisations, which are complex sounds (having harmonic structure). The fundamental frequency of a harmonic series can be determined as either the lowest harmonic or more reliably (in the case of missing fundamental) by finding the largest common denominator of the harmonics.
+Is the lowest frequency of a harmonic series. It concurs with the rate of oscillation of the sound source. The FF is the same as the dominant frequency in case of pure-tone signals, which makes it relatively straightforward to determine. However, this is not the case with speech and many bird vocalisations, which are complex sounds (having harmonic structure). The fundamental frequency of a harmonic series can be determined as either the lowest harmonic or more reliably (in the case of missing fundamental) by finding the largest common denominator of the harmonics.
 
 
 ### mfc
@@ -520,10 +510,13 @@ Mel-frequency cepstrum. See [this wikipedia article](https://en.wikipedia.org/wi
 
 
 ### mfcc_delta
+The slope in mfcc between the current audio frame and the next frame.
 
 MFCC = Mel-frequency cepstral coefficient. See [this wikipedia article](https://en.wikipedia.org/wiki/Mel-frequency_cepstrum) for an explanation.
 
 ### mfcc_delta2
+
+The slope in mfcc between the current audio frame and two frames ahead.
 
 MFCC = Mel-frequency cepstral coefficient. See [this wikipedia article](https://en.wikipedia.org/wiki/Mel-frequency_cepstrum) for an explanation.
 
@@ -547,9 +540,7 @@ This will take the **median** measurements of each unit.
 This will take the **standard deviation** of the measurements of each unit. 
 
 ### Divcon_3_mean, Divcon_5_mean, Divcon_7_mean
-'Divcon' stands for 'Divide and Conquer' (a computer science term). In this case, the spectrogram of the acoustic unit is being subdivided into a grid of cells, and those cells are indexed with a number. Thus, **Divcon_3_mean** will take **cell 3** of the grid and find the mean measurements just within that area of the spectrogram. Likewise for the other Divcon aggregation methods, just with different cells. This could be of use when there is a particular region of the unit that is of interest to measure. *How many cells are there in the Divcon grid overlaying an acoustic unit? And how do you know where Divcon cells will map to on the spectrogram?* Good questions. We will answer them as soon as we can. We suggest using this aggregation method just for your own interest in the meantime.
-
-
+'Divcon' stands for 'Divide and Conquer'. In this case, the spectrogram of the acoustic unit is being subdivided into time bins. Divcon_3 divides the spectrogram into three equal-sized time bins, Divcon_5 divides the spectrogram into five equal-sized time bins, and so on. Thus, for example, **Divcon_3_mean** will take the means (of whatever features have been selected) within the first third, middle third, and final third of the spectrogram, resulting in three values per selected feature. This could be of use when there is a particular region of the unit that is of interest to measure (for example, if you are particularly interested in the final third of units, or the second fifth of units, or first seventh of units, etc.)
 
 To export extracted feature matrices as `csv` for external use, click **Download**. 
 

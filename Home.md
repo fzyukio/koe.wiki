@@ -526,21 +526,36 @@ is the logarithm of time duration from the beginning of the sound to the point w
 
 
 ## Aggregation methods
-Many of the available features are frame-based, with the result that units of different lengths are represented by unequal-length feature sequences. It is therefore necessary to aggregate these sequences to arrive at the same dimensional representation for each unit, so that units can be compared. Thus, when extracting features, **you must select at least one aggregation method**. Aggregation methods will be applied to all the features being extracted. For example, if you extract 10 features and tick only the *Median* aggregation method, the output will be the median values for each of the 10 features for every unit in the analysis.
+Many of the available features are frame-based, with the result that units of different lengths are represented by unequal-length vectors of measurement values. It is therefore necessary to aggregate these vectors to arrive at the same dimensional representation for each unit, so that units can be compared. Thus, when extracting features, **you must select at least one aggregation method**. Aggregation methods will be applied to all the features being extracted. For example, if you extract 10 features and tick only the *Median* aggregation method, the output will be the median values for each of the 10 features for every unit in the analysis.
 
 Aggregation methods offered in Koe:
 
-### Mean
+### mean
 This will **average** the measurements over each unit. 
  
-### Median
+### median
 This will take the **median** measurements of each unit. 
 
-### Standard Deviation
+### std
 This will take the **standard deviation** of the measurements of each unit. 
 
 ### Divcon_3_mean, Divcon_5_mean, Divcon_7_mean
 'Divcon' stands for 'Divide and Conquer'. In this case, the spectrogram of the acoustic unit is being subdivided into time bins. Divcon_3 divides the spectrogram into three equal-sized time bins, Divcon_5 divides the spectrogram into five equal-sized time bins, and so on. Thus, for example, **Divcon_3_mean** will take the means (of whatever features have been selected) within the first third, middle third, and final third of the spectrogram, resulting in three values per selected feature. This could be of use when there is a particular region of the unit that is of interest to measure (for example, if you are particularly interested in the final third of units, or the second fifth of units, or first seventh of units, etc.)
+
+### min
+Takes the minimum measurement for each unit
+
+### max
+Takes the maximum measurement for each unit
+
+### variance
+Takes the **variance** of the measurements of each unit
+
+### begin
+Takes the beginning measurement for each unit (i.e. for frame-based measures, from the first frame of each unit).
+
+### end
+Takes the end measurement for each unit (i.e. for frame-based measures, from the final frame of each unit). 
 
 To export extracted feature matrices as `csv` for external use, click **Download**. 
 

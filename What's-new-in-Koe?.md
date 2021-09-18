@@ -2,6 +2,11 @@
 
 ### *We update this page regularly to report new features and bug fixes.*
 
+
+# Koe needs you!
+We are a team of 1 programmer and 1 biologist, who work on Koe for free in our (limited) spare time. Koe is now being used around the world (over 1000 databases) and there are lots of exciting ways that Koe could be developed for bioacoustic research! If you can code in Python and/or JavaScript, **help develop Koe!** You can do your own thing, or we would be delighted to chat with you about development ideas. Together let's make this open-source software really rock. 
+
+
 # 29/03/2021 — New Release — Version 6.1
 
 **Added standalone version of Koe** 

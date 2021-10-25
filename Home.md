@@ -289,6 +289,9 @@ If you have already segmented units using other software, you can import the uni
 
 Your data should appear, and if everything worked properly you will see spectrograms of segmented units.
 
+**What to do if you get this error: "Error: Your CSV contains the exact same data as current on the table. The table will not be updated."**
+This seems to be a quirk of importing to a completely blank unit table. Make one dummy unit in Koe so that the table is not completely blank. Label it something obvious like 'DUMMY'. After importing the csv, you can delete it. 
+
 # Extract unit features
 [Back to table of contents](#table-of-contents)
 

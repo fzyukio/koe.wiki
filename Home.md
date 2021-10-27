@@ -295,7 +295,7 @@ This seems to be a quirk of importing to a completely blank unit table. Make one
 # Extract unit features
 [Back to table of contents](#table-of-contents)
 
-You can extract a wide array of acoustic features from units. These features are used to calculate unit similarity, which is used for constructing ordination and calculating similarity indices. You can also export extracted features as a data matrix (`csv` file).
+You can extract a wide array of acoustic features from units. These features are used to calculate unit similarity, which is used for constructing ordination and calculating similarity indices. You can also export extracted features as a data matrix (`csv` file; see [Exporting your data](#exporting-your-data)).
 
 Go to *Extract features and compare* > *Extract unit features*, then:
 
@@ -808,6 +808,9 @@ Nodes can also be dragged around with the mouse to optimise network appearance.
 [Back to table of contents](#table-of-contents)
 
 You can export the data from each program view as a CSV file by clicking **Export entire table (csv)** or **Export filtered subset (csv)** on the active controls pane. The format of exported tables matches how the data appears in _Koe_; for example, data exported from the _Unit table_ view will match the column and row order of the unit table as it appears in _Koe_. 
+
+You can export the csv of extracted feature measurements by going to *Extract features and compare* > *Extract unit features*. Choose your previously-extracted matrix from the dropdown list, then click the **download** button at the bottom of the screen. 
+
 
 # Copy songs to another database
 [Back to table of contents](#table-of-contents)

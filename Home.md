@@ -7,14 +7,33 @@
 
 ![Koe Bioacoustics Software](https://i.ibb.co/s608SrX/Koe-Logo-In-Circle-with-Word-next-to-it-SMALLER4.png)
 
-***Koe*** **is open-source web-based software for analysing animal vocalisations. There is also a standalone version which anyone can download and run on their own computer: [https://github.com/fzyukio/koe-docker](https://github.com/fzyukio/koe-docker).**
 
-Read the  *Methods in Ecology and Evolution* paper [here](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210X.13336). **Please cite this paper if you publish using *Koe***
-
+***Koe*** **is open-source web-based software for analysing animal vocalisations.** Read the  *Methods in Ecology and Evolution* paper [here](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210X.13336). Please cite this paper if you publish using *Koe*.
 
 It features tools for visualising, segmenting, measuring, classifying, data-filtering and exporting acoustic units, and analysing sequence structure (syntax). It is an end-to-end acoustic database solution, especially suitable for animal species with distinct acoustic units.
 
-You can use it on any device at [koe.io.ac.nz](https://koe.io.ac.nz), which makes it ideal for collaboration, education, and citizen science. 
+You can use it on any device at [koe.io.ac.nz](https://koe.io.ac.nz), which makes it ideal for collaboration, education, and citizen science. There is also a **standalone desktop version** for download: [https://github.com/fzyukio/koe-docker](https://github.com/fzyukio/koe-docker). 
+
+---
+**KNOWN ISSUES**
+
+ - Some users are having trouble running the standalone version; stay tuned for a fix.
+ 
+ - High/low/bandpass filtering when creating a dataset doesn't appear to be working. For now, please pre-filter your audio in other software prior to import, if required. 
+ - Some extracted features may not perform as expected:
+
+'spectral_flatness' and 'entropy' should yield the same measurements, but do not. The direction of effects is correct (comparing sin waves to white noise, for example), but the discrepancy needs investigating.
+
+![Comparing spectral_flatness_mean and entropy_mean](https://i.ibb.co/3Y9stN2/spectral-flatness-mean-and-entropy-mean-comparison.jpg)
+
+Fundamental frequency measurements appear accurate up to about 1000 Hz, but seem to fail at higher values. We suggest using dominant_frequency instead.
+
+![Fundamental Frequency test](https://i.ibb.co/vjsF8sv/Fundamental-Frequency-off.jpg)
+
+
+---
+
+**OVERVIEW VIDEO**
 
 For a quick overview and demonstration of program features, see [this video](https://www.youtube.com/watch?v=0RaLAJim_PA):
 
@@ -23,6 +42,14 @@ For a quick overview and demonstration of program features, see [this video](htt
 
 ***Click [here](https://drive.google.com/open?id=1fEyWtzjim-32KNtisl1cXWcilCgxdHLR) to download NZ bellbird song recordings to follow along with the user manual*** 
 
+---
+**KOE NEEDS YOUR CODING SKILLS!**
+
+_Koe_  was designed as an open-source gift to the bioacoustics community. We are currently 1 programmer and 1 biologist, who work on  _Koe_  for free in our (limited) spare time. This tool is now being used around the world (over 1000 databases) and there are lots of exciting ways that  _Koe_  could be developed for bioacoustics research—if only coders like you (or your coder friend) would come on board!
+
+If you can code in Python and/or JavaScript,  **please help develop Koe!**  Together let’s make this open-source software really rock.
+
+---
 
 Table of Contents
 =================

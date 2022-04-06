@@ -18,7 +18,9 @@ You can use it on any device at [koe.io.ac.nz](https://koe.io.ac.nz), which make
 **KNOWN ISSUES**
 
  - Some users are having trouble running the standalone version; stay tuned for a fix.
- 
+
+ - If a user has all permissions removed on the last database they viewed, they can't get in to Koe. This is because Koe will automatically direct to the last database viewed, which the user is now 'locked out' of. To prevent this, make sure you navigate to another database before your permissions are removed. If this happens to you, ask the collaborator to restore access to you so that you can navigate to another database, then have them remove permissions again.
+
  - High/low/bandpass filtering when creating a dataset doesn't appear to be working. For now, please pre-filter your audio in other software prior to import, if required. 
  - Some extracted features may not perform as expected:
 

@@ -16,6 +16,7 @@ You can use it on any device at [koe.io.ac.nz](https://koe.io.ac.nz), which make
 
 ---
 **KNOWN ISSUES**
+ - The Koe email system appears to have stopped working (perhaps due to high volumes, exceeding usage limits). To get in touch, use messenger [https://Facebook.com/KoeSoftware](https://Facebook.com/KoeSoftware) rather than the "contact us" button on the website. 
 
  - Some users are having trouble running the standalone version; stay tuned for a fix.
 
